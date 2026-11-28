@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T10:20+00:00",
+ "generated": "2026-11-28T17:10+00:00",
  "feeds_ok": 87,
  "feeds_total": 88,
  "companies": {
@@ -19,7 +19,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "open_jobs": 889,
+   "open_jobs": 888,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "databricks"
@@ -215,7 +215,7 @@
   },
   "Waymo": {
    "status": "ok",
-   "open_jobs": 352,
+   "open_jobs": 354,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "waymo"
@@ -292,7 +292,7 @@
   },
   "ElevenLabs": {
    "status": "ok",
-   "open_jobs": 108,
+   "open_jobs": 109,
    "matches": 0,
    "ats": "ashby",
    "slug": "elevenlabs"
@@ -612,8 +612,8 @@
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 321,
-   "matches": 321,
+   "open_jobs": 319,
+   "matches": 319,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }
