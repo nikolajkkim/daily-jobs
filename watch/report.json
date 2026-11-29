@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:20+00:00",
+ "generated": "2026-11-29T17:09+00:00",
  "feeds_ok": 87,
  "feeds_total": 88,
  "companies": {
@@ -110,7 +110,7 @@
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 316,
+   "open_jobs": 317,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
@@ -215,7 +215,7 @@
   },
   "Waymo": {
    "status": "ok",
-   "open_jobs": 352,
+   "open_jobs": 353,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "waymo"
