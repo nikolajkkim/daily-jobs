@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T17:10+00:00",
+ "generated": "2026-11-29T10:20+00:00",
  "feeds_ok": 87,
  "feeds_total": 88,
  "companies": {
@@ -19,7 +19,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "open_jobs": 888,
+   "open_jobs": 889,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "databricks"
@@ -68,7 +68,7 @@
   },
   "Pinterest": {
    "status": "ok",
-   "open_jobs": 165,
+   "open_jobs": 164,
    "matches": 2,
    "ats": "greenhouse",
    "slug": "pinterest"
@@ -82,7 +82,7 @@
   },
   "Coinbase": {
    "status": "ok",
-   "open_jobs": 256,
+   "open_jobs": 257,
    "matches": 2,
    "ats": "greenhouse",
    "slug": "coinbase"
@@ -110,7 +110,7 @@
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 297,
+   "open_jobs": 316,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
@@ -138,7 +138,7 @@
   },
   "Brex": {
    "status": "ok",
-   "open_jobs": 266,
+   "open_jobs": 262,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "brex"
@@ -166,7 +166,7 @@
   },
   "Toast": {
    "status": "ok",
-   "open_jobs": 298,
+   "open_jobs": 296,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "toast"
@@ -215,7 +215,7 @@
   },
   "Waymo": {
    "status": "ok",
-   "open_jobs": 354,
+   "open_jobs": 352,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "waymo"
@@ -605,15 +605,15 @@
   },
   "Oura": {
    "status": "ok",
-   "open_jobs": 100,
+   "open_jobs": 99,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "oura"
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 319,
-   "matches": 319,
+   "open_jobs": 310,
+   "matches": 310,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }
