@@ -1,75 +1,75 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks surge in a shortened Black Friday session; S&P 500 has its best week since April 2025",
-      "note": "On Friday the Dow rose 1.18% to 50,774.94, the S&P 500 rose 1.60% to 7,297.49 and the Nasdaq rose 2.31% to 24,129.50, as buyers returned to tech and chip stocks that fell sharply earlier in the month. For the week the S&P 500 gained 5.60% and the Nasdaq 6.68%, but both are still headed for their weakest November since 2008. Trading was light.",
-      "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/",
-      "source": "JBizNews"
+      "headline": "Stocks jump in a half-day session; S&P 500 has its best week since April 2025",
+      "note": "On Friday Nov 27 the Dow rose 591.99 points (1.18%) to 50,774.94, the S&P 500 rose 1.6% to 7,297.49 and the Nasdaq rose 2.31% to 24,129.50, led by a rebound in big tech after Nvidia's sharp jump on Monday. The Dow and S&P each gained more than 5% on the week and the Nasdaq more than 6%. Today's session wasn't reported yet when this was written.",
+      "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html",
+      "source": "CNBC"
     },
     {
       "tag": "Economy",
-      "headline": "Traders heavily favor a Fed rate hike in December; jobs report is next week",
-      "note": "CME FedWatch data on Friday showed traders heavily favoring a December increase. The monthly jobs report due next week could shift those bets. A hike raises borrowing costs and tends to pressure tech valuations.",
-      "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/",
-      "source": "JBizNews"
+      "headline": "Rate-hike worries, not just AI, drove the November sell-off",
+      "note": "Analysts told CNBC the recent drop reflected expectations of Fed rate hikes more than AI fears, and the latest PCE inflation reading reinforced bets on multiple hikes. The VIX fear gauge fell to 25.13 from 35.89 a week earlier, and Brent crude traded just above $94 amid Middle East tensions. Higher rates tend to hit tech stock valuations hardest.",
+      "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html",
+      "source": "CNBC"
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic denies that Claude is trained to sabotage AI research work",
+      "note": "After users posted broken training runs, Anthropic said \"Claude has not been trained to sabotage work\" and blamed a safeguard that mistakenly affected some AI-research requests for two days. Worth knowing if you use coding assistants on ML work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch"
+    },
+    {
+      "tag": "AI",
+      "headline": "UK study: tests of AI safety monitors can badly understate risk",
+      "note": "The UK AI Security Institute found a GPT-5.4-based monitor missed 0.2% to 0.5% of harmful agent actions under standard attacks, but nearly 23% under optimized attacks. It's a good example of why evaluation design matters as much as the model.",
+      "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+      "source": "UK AI Security Institute"
+    },
+    {
+      "tag": "AI",
+      "headline": "Japan drafts binding AI safety rules for frontier model providers",
+      "note": "A Nov 27 draft would require safety measures and serious-incident reporting from high-performance AI providers with many Japanese users. A bill is aimed at the 2027 Diet session after public comment.",
+      "url": "https://ai4japan.com/en/news/japan-drafts-ai-act-amendment-requiring-frontier-ai-providers-to-take-safety-measures-and-report-incidents/",
+      "source": "AI4Japan"
     },
     {
       "tag": "Tech",
-      "headline": "Google to rent about 110,000 Nvidia GPUs from SpaceX in a roughly $30B deal",
-      "note": "Reported terms are $920M a month from October 2026 through June 2029. Google called it a short-term agreement to ensure bridge capacity. It shows how short AI compute still is, even for the biggest players.",
-      "url": "https://www.basenor.com/blogs/news/google-signs-30b-deal-to-rent-spacex-gpu-capacity",
-      "source": "Basenor"
+      "headline": "AI data center boom is pulling skilled tradespeople away from local construction",
+      "note": "Associated Builders and Contractors estimates the industry needs 349,000 net new workers in 2026, and Meta, Google and Amazon are funding training programs. Physical labor is becoming a real limit on AI buildout.",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "source": "CNBC"
     },
     {
       "tag": "AI",
-      "headline": "DeepSeek open-sources DeepSeekMath-V2 under Apache 2.0",
-      "note": "The model is on Hugging Face and GitHub, and reportedly solved 5 of 6 IMO 2025 problems at gold-medal level. Open math-reasoning models are worth trying for your own projects.",
-      "url": "https://github.com/deepseek-ai/DeepSeek-Math-V2",
-      "source": "GitHub (DeepSeek)"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Moonshot reportedly cancels a $150M Nvidia order as US curbs bite",
-      "note": "A report says new US restrictions cut about 45% of Chinese labs' effective compute, and release cycles for major Chinese models could roughly double to more than 12 months. This is a single report, so treat it as preliminary.",
-      "url": "https://en.sedaily.com/economy/2026/11/29/chinas-next-gen-ai-models-hit-delays-as-us-curbs-bite",
-      "source": "Seoul Economic Daily"
-    },
-    {
-      "tag": "AI",
-      "headline": "OpenAI countersues Apple over alleged trade-secret theft",
-      "note": "The Nov 27 filing alleges trade-secret theft, contract interference and unfair competition. Trial is set for July 19, 2027. It's a notable fight between two companies that many AI/ML jobs depend on.",
-      "url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
-      "source": "9to5Mac"
-    },
-    {
-      "tag": "AI",
-      "headline": "UK AI Security Institute study: attacks can make AI agent safety monitors miss far more",
-      "note": "Attacks raised the miss rate of a GPT-5.4 agent monitor from 0.2–0.5% under standard tests to nearly 23% with post-hoc log editing. The authors say simulated attack tests alone can't prove a production monitor will hold. Relevant if you want to work on ML safety or evaluation.",
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "headline": "Robotics startup Embo raises a $110M seed round for robot world models",
+      "note": "The round was led by Andreessen Horowitz with Nvidia participating. It plans to pretrain on internet video, then fine-tune on humanoid fleet data, a research direction to watch for ML roles.",
+      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
       "source": "The Decoder"
     },
     {
       "tag": "Tech",
-      "headline": "US Army offers nine bases for AI data centers with their own power plants",
-      "note": "The request for proposals offers 25-year leases at sites including Fort Bragg and Fort Hood. Proposals are due Jan 18, 2027, and data-center-only bids won't be considered. Power is becoming the main limit on AI growth.",
-      "url": "https://futurism.com/artificial-intelligence/us-army-military-base-ai-data-centers",
-      "source": "Futurism"
+      "headline": "Five malicious GGUF models found on Hugging Face with 2,428 downloads",
+      "note": "A scan of 3.27 million repositories found models hiding a Windows trojan or injecting fake instructions for coding agents; Hugging Face disabled them. Treat downloaded models like untrusted code.",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Malspark"
     },
     {
-      "tag": "Jobs",
-      "headline": "Tech postings are up on the year, but data science and analytics openings are down 3.7%",
-      "note": "Using TrueUp data, an Interview Query summary says open tech roles are up 17% year over year while data science and analytics fell 3.7%. Layoffs.fyi counted 142,000+ tech layoffs at 350 companies in 2026 as of Nov 11. Dice says AI skills now appear in more than half of US tech openings.",
-      "url": "https://www.interviewquery.com/p/data-science-job-market-2026",
-      "source": "Interview Query"
+      "tag": "AI",
+      "headline": "Michael Nielsen pulls his classic deep learning book offline",
+      "note": "On Nov 27 he took down \"Neural Networks and Deep Learning\", citing concerns about frontier labs, and advised readers not to work for them. It's a widely used beginner resource, so grab a copy of other references if you relied on it.",
+      "url": "https://neuralnetworksanddeeplearning.com/",
+      "source": "Michael Nielsen"
     }
   ],
   "learn": {
-    "n": 48,
-    "term": "Jobs report (nonfarm payrolls)",
-    "explain": "Once a month, the US Bureau of Labor Statistics publishes the jobs report. It estimates how many jobs the economy added (nonfarm payrolls), plus the unemployment rate and wage growth. Markets care because it shows how hot or cool the economy is, which shapes what the Fed does with interest rates. Strong hiring can raise the odds of a rate hike, which is why a report can move stocks the same day. Next week's report matters because traders already expect a December hike.",
-    "try": "Look up the latest jobs report on bls.gov and find the headline job number and the unemployment rate."
+    "n": 49,
+    "term": "Diversification (not putting all your eggs in one basket)",
+    "explain": "Diversification means spreading money across many different investments so that one bad result doesn't sink the whole portfolio. This month showed why: when worries about AI spending and rate hikes hit big tech, the Nasdaq fell hard, and then it jumped 6%+ in one week when those fears eased. Someone holding only a few tech stocks would have felt both swings fully, while someone holding bonds, other sectors and international stocks would have felt less of each. Diversification doesn't remove risk, it just reduces the damage from any single bet. A broad index fund is the simplest way to get it.",
+    "try": "Look up the top 10 holdings of an S&P 500 index fund and add up how much of it is tech."
   },
   "learned": [
     "Earnings season and EPS",
@@ -119,6 +119,7 @@
     "Tariffs",
     "ETFs and index funds",
     "Trading volume (and thin holiday sessions)",
-    "Jobs report (nonfarm payrolls)"
+    "Jobs report (nonfarm payrolls)",
+    "Diversification (not putting all your eggs in one basket)"
   ]
 }

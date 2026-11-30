@@ -1,5 +1,42 @@
 {
- "generated": "2026-11-29T17:09+00:00",
+ "generated": "2026-11-30T10:20+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
- "candidates": []
+ "candidates": [
+  {
+   "title": "Data Science Leadership Development Program Intern",
+   "location": "Hartford, CT / St Paul, MN",
+   "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1",
+   "posted": "2026-11-30",
+   "company": "Travelers",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Product Development AI Intern",
+   "location": "Boise, ID",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871",
+   "posted": "2026-11-29",
+   "company": "Micron Technology",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
+  }
+ ]
 }
