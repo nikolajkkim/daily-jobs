@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T10:20+00:00",
+ "generated": "2026-11-30T21:39+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
   {
@@ -14,6 +14,39 @@
    "degrees": [
     "Master's",
     "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Analytics Intern - Commercial Banking",
+   "location": "United States",
+   "url": "https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801",
+   "posted": "2026-11-30",
+   "company": "S&T Bank",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Analytics Intern",
+   "location": "Newark, DE",
+   "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Analytics-Summer-Intern_R26_000738",
+   "posted": "2026-11-30",
+   "company": "Sallie Mae",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
    ],
    "category": "tech",
    "ats": "simplify",

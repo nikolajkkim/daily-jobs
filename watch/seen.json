@@ -14191,5 +14191,49 @@
   "ats": "simplify",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30"
+ },
+ "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1": {
+  "title": "Current Master's - Data Science Internship - Summer 2027",
+  "location": "8 Locations",
+  "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1",
+  "posted": "2026-11-30",
+  "company": "Capital One",
+  "category": "finance",
+  "ats": "workday",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30"
+ },
+ "https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801": {
+  "title": "Analytics Intern - Commercial Banking",
+  "location": "United States",
+  "url": "https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801",
+  "posted": "2026-11-30",
+  "company": "S&T Bank",
+  "terms": [
+   "Summer 2027"
+  ],
+  "degrees": [],
+  "category": "tech",
+  "ats": "simplify",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30"
+ },
+ "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Analytics-Summer-Intern_R26_000738": {
+  "title": "Analytics Intern",
+  "location": "Newark, DE",
+  "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Analytics-Summer-Intern_R26_000738",
+  "posted": "2026-11-30",
+  "company": "Sallie Mae",
+  "terms": [
+   "Summer 2027"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "category": "tech",
+  "ats": "simplify",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30"
  }
 }
