@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-11-30",
-    "found": 0,
-    "note": "0 new daily picks · 0 new reports · 6 old listings checked (Adobe, TikTok Product DS open; GM, Nissan, Kensho, Milwaukee Tool unverifiable) · Problem: no new role could be verified as open, Summer 2027 and master's-eligible: Travelers/Micron/Marvell pages wouldn't load, Artefact NYC listings state no term, Gallup/New York Life/Intuit searches found closed or gone postings"
+    "date": "2026-12-01",
+    "found": 1,
+    "note": "1 new role (thin day: most feed postings had no confirmed Summer 2027 term, were unfetchable, or were bachelor's/PhD/non-DS) · 1 more to browse · all 21 reports already handled · 6 checked, none closed"
   },
   "jobs": [
     {
@@ -2136,6 +2136,19 @@
       "found": "2026-11-26",
       "posted": "2026-11-20",
       "category": "tech"
+    },
+    {
+      "id": "thornton-tomasetti-ai-computer-vision-intern-2027",
+      "company": "Thornton Tomasetti",
+      "title": "AI & Computer Vision Intern",
+      "location": "New York, NY",
+      "source": "Workday",
+      "url": "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675",
+      "fit": "stretch",
+      "why": "Summer 2027 in NYC on the Forensics AI/ML team, accepting master's students. Your DistilBERT and quadcopter LiDAR work cover the modeling side, but the posting leans toward labeling and curating datasets (CVAT/Labelbox) for detection and segmentation, so it's lighter than your usual level. I couldn't load the page to confirm it's still open, so check before applying.",
+      "found": "2026-12-01",
+      "posted": "2026-11-30",
+      "category": "tech"
     }
   ],
   "browse": [
@@ -2783,6 +2796,19 @@
       "found": "2026-11-27",
       "posted": "2026-10-27",
       "category": "finance"
+    },
+    {
+      "id": "the-nuclear-company-data-science-intern-2027",
+      "company": "The Nuclear Company",
+      "title": "Summer 2027 Data Science Intern",
+      "location": "Washington, DC (on-site)",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383244008",
+      "fit": "good",
+      "why": "Summer 2027 and it wants a master's student graduating Dec 2027–Jun 2028, which matches your Dec 2027 date. You'd build forecasting, classification and anomaly models in scikit-learn and SQL, close to your XGBoost and bridge-damage work. It's on-site in DC and requires U.S. citizen or permanent resident status.",
+      "found": "2026-12-01",
+      "posted": "2026-08-07",
+      "category": "tech"
     }
   ]
 }

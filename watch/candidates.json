@@ -1,7 +1,37 @@
 {
- "generated": "2026-11-30T21:39+00:00",
+ "generated": "2026-12-01T10:20+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
+  {
+   "title": "Research Scientist Intern - Multimodal Agentic Post-Training",
+   "location": "Menlo Park, CA / NYC",
+   "url": "https://www.metacareers.com/jobs/4748097332169551",
+   "posted": "2026-12-01",
+   "company": "Meta",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
+   "title": "Data and Technology Assistant Intern",
+   "location": "Portland, OR",
+   "url": "https://psuf.bamboohr.com/careers/46/",
+   "posted": "2026-12-01",
+   "company": "Portland State University Foundation",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
   {
    "title": "Data Science Leadership Development Program Intern",
    "location": "Hartford, CT / St Paul, MN",
@@ -18,7 +48,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "title": "Analytics Intern - Commercial Banking",
@@ -33,7 +63,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "title": "Analytics Intern",
@@ -51,7 +81,176 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
+  },
+  {
+   "title": "Supply Chain Data & AI Intern",
+   "location": "Framingham, MA",
+   "url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77704",
+   "posted": "2026-11-30",
+   "company": "Staples",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
+   "title": "Applied AI Intern - RAG & Agents",
+   "location": "Santa Rosa, CA",
+   "url": "https://jobs.keysight.com/jobs/58554?icims=1&lang=en-us",
+   "posted": "2026-11-30",
+   "company": "Keysight Technologies",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
+   "title": "Payment Analytics Intern",
+   "location": "Atlanta, GA",
+   "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043",
+   "posted": "2026-11-30",
+   "company": "RaceTrac",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
+   "title": "Research Scientist Intern - Optical Metrology",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/1454731929468335",
+   "posted": "2026-11-30",
+   "company": "Meta",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
+   "title": "AI & Computer Vision Intern",
+   "location": "NYC",
+   "url": "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675",
+   "posted": "2026-11-30",
+   "company": "Thornton Tomasetti",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
+   "title": "Data Engineer Intern",
+   "location": "Colorado Springs, CO",
+   "url": "https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343",
+   "posted": "2026-11-30",
+   "company": "The Aerospace Corporation",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
+   "title": "Systems Engineer Intern - Edge AI",
+   "location": "Dallas, TX",
+   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
+   "posted": "2026-11-30",
+   "company": "Texas Instruments",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
+   "title": "Engineering AI Analytics for Robotics Intern",
+   "location": "Milpitas, CA",
+   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387",
+   "posted": "2026-11-30",
+   "company": "KLA",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
+   "title": "Hardware Applications Engineer Intern - Physical AI",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120",
+   "posted": "2026-11-30",
+   "company": "NVIDIA",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
+   "title": "Product Management Intern - Gen AI",
+   "location": "Holtsville, NY",
+   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655",
+   "posted": "2026-11-30",
+   "company": "Zebra Technologies",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   },
   {
    "title": "Product Development AI Intern",
@@ -69,7 +268,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   }
  ]
 }
