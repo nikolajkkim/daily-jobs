@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-01",
-    "found": 1,
-    "note": "1 new role (thin day: most feed postings had no confirmed Summer 2027 term, were unfetchable, or were bachelor's/PhD/non-DS) · 1 more to browse · all 21 reports already handled · 6 checked, none closed"
+    "date": "2026-12-02",
+    "found": 5,
+    "note": "5 new roles (posted Dec 1) · 0 to browse (discovery finds on Ashby/golf couldn't be verified) · no new reports (all 22 handled) · 6 checked, none closed (Tencent, KLA, Kensho pages unreadable)"
   },
   "jobs": [
     {
@@ -2149,6 +2149,71 @@
       "found": "2026-12-01",
       "posted": "2026-11-30",
       "category": "tech"
+    },
+    {
+      "id": "netflix-ml-ai-engineer-intern-masters-2027",
+      "company": "Netflix",
+      "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
+      "location": "Los Gatos, CA / Los Angeles, CA / New York, NY",
+      "source": "Company site",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
+      "fit": "strong",
+      "why": "Summer 2027, open to master's students, with an NYC option. Your LLaMA retrieval pipeline and DistilBERT fine-tuning are the kind of applied ML/LLM work this fits; the posting text is thin, so check the details when you apply.",
+      "found": "2026-12-02",
+      "category": "entertainment",
+      "posted": "2026-12-01"
+    },
+    {
+      "id": "moloco-mle-intern-2027",
+      "company": "Moloco",
+      "title": "Machine Learning Engineer Intern (2027 Summer U.S.)",
+      "location": "Menlo Park, CA / Seattle, WA",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
+      "fit": "good",
+      "why": "Summer 2027 (May–Sep), master's eligible, and your June 2028 cutoff covers your Dec 2027 graduation. Your XGBoost work on 14M+ readings and PyTorch/Hugging Face experience fit ad-tech ML; it is on-site in Menlo Park and leans on algorithms and systems skills.",
+      "found": "2026-12-02",
+      "category": "tech",
+      "posted": "2026-12-01"
+    },
+    {
+      "id": "grainger-applied-ml-intern-2027",
+      "company": "W.W. Grainger",
+      "title": "Applied Machine Learning Intern (GTG Intern, Summer 2027)",
+      "location": "Chicago, IL (hybrid)",
+      "source": "Company site",
+      "url": "https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors",
+      "fit": "strong",
+      "why": "Summer 2027, graduate students preferred, and the Dec 2027–Jun 2028 graduation window matches yours exactly. It asks for Python, SQL, Git, model evaluation and transformers, which is your stack from the DistilBERT and LLaMA work.",
+      "found": "2026-12-02",
+      "category": "tech",
+      "posted": "2026-12-01"
+    },
+    {
+      "id": "grainger-data-science-intern-2027",
+      "company": "W.W. Grainger",
+      "title": "Data Science Intern (Summer 2027)",
+      "location": "Lake Forest, IL (hybrid)",
+      "source": "Company site",
+      "url": "https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors",
+      "fit": "good",
+      "why": "Summer 2027, master's preferred, and the Dec 2027–Jun 2028 graduation window matches yours. It needs Python, SQL and basic stats, which you clear easily; it is more analytics-leaning than your RL/LLM work.",
+      "found": "2026-12-02",
+      "category": "tech",
+      "posted": "2026-12-01"
+    },
+    {
+      "id": "intuitive-product-analytics-ds-intern-2027",
+      "company": "Intuitive Surgical",
+      "title": "Product Analytics & Data Science Intern",
+      "location": "Sunnyvale, CA",
+      "source": "Simplify",
+      "url": "https://jobs.smartrecruiters.com/Intuitive/744000164650119",
+      "fit": "good",
+      "why": "Listed as Summer 2027 and open to master's students; the posting itself says May/June start without naming the year. It wants Python, SQL, stats and scikit-learn/Pandas, which you have, and your XGBoost IoT work on large data maps well; it is more product analytics than ML.",
+      "found": "2026-12-02",
+      "category": "tech",
+      "posted": "2026-12-01"
     }
   ],
   "browse": [
