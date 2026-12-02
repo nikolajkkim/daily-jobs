@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T05:57+00:00",
+ "generated": "2026-12-02T06:08+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
   {
@@ -118,81 +118,6 @@
     "Master's"
    ],
    "category": "finance",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "Applied Machine Learning Intern - Applied Machine Learning",
-   "location": "Chicago, IL",
-   "url": "https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors",
-   "posted": "2026-12-01",
-   "company": "W.W. Grainger",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "location": "Seattle, WA / Menlo Park, CA",
-   "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
-   "posted": "2026-12-01",
-   "company": "Moloco",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "Data Science Intern",
-   "location": "Lake Forest, IL",
-   "url": "https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors",
-   "posted": "2026-12-01",
-   "company": "W.W. Grainger",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "Product Analytics & Data Science Intern",
-   "location": "Sunnyvale, CA",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000164650119",
-   "posted": "2026-12-01",
-   "company": "Intuitive Surgical",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02"
@@ -372,24 +297,6 @@
    "degrees": [
     "Bachelor's",
     "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "location": "Los Gatos, CA / NYC",
-   "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
-   "posted": "2026-12-01",
-   "company": "Netflix",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
    ],
    "category": "tech",
    "ats": "simplify",

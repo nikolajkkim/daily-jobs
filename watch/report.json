@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T05:57+00:00",
+ "generated": "2026-12-02T06:08+00:00",
  "feeds_ok": 81,
  "feeds_total": 88,
  "companies": {
@@ -26,7 +26,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "open_jobs": 765,
+   "open_jobs": 764,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "stripe"
@@ -166,7 +166,7 @@
   },
   "Toast": {
    "status": "ok",
-   "open_jobs": 283,
+   "open_jobs": 282,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "toast"
@@ -221,9 +221,7 @@
    "slug": "waymo"
   },
   "Anduril": {
-   "status": "ok",
-   "open_jobs": 2621,
-   "matches": 1,
+   "status": "error: TimeoutError: The read operation timed out",
    "ats": "greenhouse",
    "slug": "andurilindustries"
   },
@@ -448,7 +446,9 @@
    "slug": "betterment"
   },
   "Capital One": {
-   "status": "http 429",
+   "status": "ok",
+   "open_jobs": 60,
+   "matches": 1,
    "ats": "workday",
    "slug": "capitalone"
   },
