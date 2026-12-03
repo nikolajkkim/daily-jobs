@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T10:20+00:00",
+ "generated": "2026-12-03T10:37+00:00",
  "feeds_ok": 81,
  "feeds_total": 88,
  "companies": {
@@ -103,7 +103,7 @@
   },
   "Cloudflare": {
    "status": "ok",
-   "open_jobs": 550,
+   "open_jobs": 548,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "cloudflare"
@@ -381,7 +381,7 @@
   },
   "DRW": {
    "status": "ok",
-   "open_jobs": 148,
+   "open_jobs": 149,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "drweng"

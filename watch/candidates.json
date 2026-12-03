@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T10:20+00:00",
+ "generated": "2026-12-03T10:37+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
   {
@@ -79,24 +79,6 @@
    "company": "Sony",
    "terms": [
     "N/A"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "AI Research Intern",
-   "location": "Pittsburgh, PA",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655",
-   "posted": "2026-12-02",
-   "company": "Bosch Home Comfort",
-   "terms": [
-    "Summer 2027"
    ],
    "degrees": [
     "Master's",
@@ -280,21 +262,6 @@
    "last_seen": "2026-12-03"
   },
   {
-   "title": "Data Science Intern",
-   "location": "Atlanta, GA",
-   "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1",
-   "posted": "2026-12-01",
-   "company": "RaceTrac",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
-  },
-  {
    "title": "Research Scientist Intern - Applied Perception Science",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1416472113892601",
@@ -377,24 +344,6 @@
    "last_seen": "2026-12-03"
   },
   {
-   "title": "Applied AI and Analytics Intern",
-   "location": "Miami, FL / Needham, MA",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006",
-   "posted": "2026-12-01",
-   "company": "SharkNinja",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
-  },
-  {
    "title": "Data Governance Intern",
    "location": "Rochester, NY / Chicago, IL",
    "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Governance_R-41818",
@@ -407,24 +356,6 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "Model & AI Risk Management Intern",
-   "location": "Hartford, CT",
-   "url": "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969",
-   "posted": "2026-12-01",
-   "company": "The Hartford",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "finance",
-   "ats": "simplify",
-   "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   }
  ]
