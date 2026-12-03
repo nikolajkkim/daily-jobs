@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:08+00:00",
+ "generated": "2026-12-03T10:20+00:00",
  "jobs": [
   {
    "id": "w-7a67e316323c",
@@ -33,6 +33,83 @@
    "category": "tech",
    "posted": "2026-12-02",
    "found": "2026-12-02"
+  },
+  {
+   "id": "w-3c96e091d0bf",
+   "company": "RaceTrac",
+   "title": "Operation Data and Analytics Intern",
+   "location": "Atlanta, GA",
+   "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-02",
+   "found": "2026-12-03"
+  },
+  {
+   "id": "w-6e5aa675c1f4",
+   "company": "Sony",
+   "title": "Research Intern on Generative and Protective AI for Content Creation",
+   "location": "California / Washington, DC / NYC",
+   "url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Remote---California/Research-Intern-on-Generative-and-Protective-AI-for-Content-Creation_JR-119975",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-02",
+   "found": "2026-12-03"
+  },
+  {
+   "id": "w-ace144d377e9",
+   "company": "Bosch Home Comfort",
+   "title": "AI Research Intern",
+   "location": "Pittsburgh, PA",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-02",
+   "found": "2026-12-03"
+  },
+  {
+   "id": "w-fdef02ddc0d4",
+   "company": "Raymond James Financial",
+   "title": "Enterprise Data Office Summer Associate Intern",
+   "location": "Pittsburgh, PA",
+   "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Enterprise-Data-Office-Summer-Associate---Pittsburgh--PA_R-0013980",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-02",
+   "found": "2026-12-03"
+  },
+  {
+   "id": "w-c803b74036e7",
+   "company": "KLA",
+   "title": "Computer Vision / Algorithm Engineering Intern",
+   "location": "Milpitas, CA",
+   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-02",
+   "found": "2026-12-03"
+  },
+  {
+   "id": "w-e889056e9bcf",
+   "company": "Mayo Clinic",
+   "title": "Computational Pathology and AI Intern",
+   "location": "Rochester, MN",
+   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-02",
+   "found": "2026-12-03"
+  },
+  {
+   "id": "w-0cc4c0c2bbf2",
+   "company": "Genentech",
+   "title": "Summer Intern - AI for Drug Discovery",
+   "location": "NYC",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-02",
+   "found": "2026-12-03"
   },
   {
    "id": "w-a17ed8ba8f5e",
@@ -101,17 +178,6 @@
    "found": "2026-12-02"
   },
   {
-   "id": "w-bbfb670970f4",
-   "company": "Centene",
-   "title": "Community Impact Data & Reporting Intern",
-   "location": "Remote in USA",
-   "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Intern--Undergraduate---Summer-_1674027",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-01",
-   "found": "2026-12-02"
-  },
-  {
    "id": "w-a3abf8b34816",
    "company": "RaceTrac",
    "title": "Data Science Intern",
@@ -167,17 +233,6 @@
    "found": "2026-12-02"
   },
   {
-   "id": "w-4223fbc72ccb",
-   "company": "Somnigroup",
-   "title": "Market Analytics Intern",
-   "location": "Lexington, KY",
-   "url": "https://tempurpedic.wd108.myworkdayjobs.com/Tempur-Sealy-Careers/job/Lexington-KY/Market-Analytics-Intern_JR102549",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-01",
-   "found": "2026-12-02"
-  },
-  {
    "id": "w-d01c7061aadb",
    "company": "Breeze Airways",
    "title": "Data Science Intern",
@@ -209,6 +264,17 @@
    "category": "tech",
    "posted": "2026-12-01",
    "found": "2026-12-02"
+  },
+  {
+   "id": "w-343ceb4be91a",
+   "company": "The Hartford",
+   "title": "Model & AI Risk Management Intern",
+   "location": "Hartford, CT",
+   "url": "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969",
+   "source": "Simplify list",
+   "category": "finance",
+   "posted": "2026-12-01",
+   "found": "2026-12-03"
   },
   {
    "id": "w-972bf25ac712",
@@ -326,17 +392,6 @@
    "title": "Hardware Applications Engineer Intern - Physical AI",
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-30",
-   "found": "2026-12-01"
-  },
-  {
-   "id": "w-6df54398b201",
-   "company": "Zebra Technologies",
-   "title": "Product Management Intern - Gen AI",
-   "location": "Holtsville, NY",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-11-30",
@@ -550,17 +605,6 @@
    "category": "tech",
    "posted": "2026-11-23",
    "found": "2026-11-25"
-  },
-  {
-   "id": "w-5689e90913c3",
-   "company": "Roche",
-   "title": "Service Data and Analytics Intern",
-   "location": "Indianapolis, IN",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Indianapolis/XMLNAME-2027-Summer-Intern---Service-Data-and-Analytics_202611-129686",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-23",
-   "found": "2026-11-28"
   },
   {
    "id": "w-61edab1b663b",
@@ -1608,17 +1652,6 @@
    "found": "2026-11-05"
   },
   {
-   "id": "w-5c1176145dd0",
-   "company": "Framatome",
-   "title": "AI and Software Innovation Intern",
-   "location": "Lynchburg, VA",
-   "url": "https://careers-framatome.icims.com/jobs/3385/job?mobile=true&needsRedirect=false",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-05",
-   "found": "2026-11-05"
-  },
-  {
    "id": "w-377406c3d96e",
    "company": "Vizient",
    "title": "Research Analytics & Insights Intern",
@@ -1701,17 +1734,6 @@
    "title": "Commercial Business Development Data Intern",
    "location": "North Kingstown, RI",
    "url": "https://jobs.ashbyhq.com/regent/c32af35c-d7bc-4124-834b-7d35cf51dc7b/application?embed=true",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-03",
-   "found": "2026-11-04"
-  },
-  {
-   "id": "w-738aaa3dd019",
-   "company": "Trimble",
-   "title": "AI Developer Intern",
-   "location": "Dayton, OH / Westminster, CO",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Developer-Intern_R58194",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-11-03",
@@ -2477,33 +2499,11 @@
    "found": "2026-10-20"
   },
   {
-   "id": "w-dee5df688f7b",
-   "company": "NVIDIA",
-   "title": "Product Manager MBA Intern - Enterprise AI",
-   "location": "Santa Clara, CA",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Manager-MBA-Intern--Enterprise-AI---Summer-2027_JR2026707",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-19",
-   "found": "2026-10-20"
-  },
-  {
    "id": "w-8852323503a0",
    "company": "Meta",
    "title": "Research Scientist Intern - Smart Glasses in Wearables AI",
    "location": "Burlingame, CA / Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1584033410435097",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-19",
-   "found": "2026-10-20"
-  },
-  {
-   "id": "w-935ef0c8493f",
-   "company": "Inversion Space",
-   "title": "AI & Internal Tools Software Engineer Intern",
-   "location": "Playa Vista, LA",
-   "url": "https://job-boards.greenhouse.io/inversionspace/jobs/4745076005",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-10-19",
@@ -2530,17 +2530,6 @@
    "category": "tech",
    "posted": "2026-10-19",
    "found": "2026-10-20"
-  },
-  {
-   "id": "w-d5374ebb0ea8",
-   "company": "Adobe",
-   "title": "AI & Architecture Intern",
-   "location": "San Jose, CA",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-19",
-   "found": "2026-10-24"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-02",
-    "found": 5,
-    "note": "5 new roles (posted Dec 1) · 0 to browse (discovery finds on Ashby/golf couldn't be verified) · no new reports (all 22 handled) · 6 checked, none closed (Tencent, KLA, Kensho pages unreadable)"
+    "date": "2026-12-03",
+    "found": 4,
+    "note": "4 new roles (posted Dec 1–2; only 4 were verifiable as Summer 2027 and not duplicates) · 0 to browse · no new reports (all handled) · 5 checked, none closed (GM page unreadable). Problem: Workday/Meta/Sony pages returned empty, so RaceTrac and Hartford rely on Simplify's term data."
   },
   "jobs": [
     {
@@ -2213,6 +2213,58 @@
       "why": "Listed as Summer 2027 and open to master's students; the posting itself says May/June start without naming the year. It wants Python, SQL, stats and scikit-learn/Pandas, which you have, and your XGBoost IoT work on large data maps well; it is more product analytics than ML.",
       "found": "2026-12-02",
       "category": "tech",
+      "posted": "2026-12-01"
+    },
+    {
+      "id": "bosch-ai-research-intern-2027",
+      "company": "Bosch Home Comfort",
+      "title": "AI Research Intern",
+      "location": "Pittsburgh, PA",
+      "source": "SmartRecruiters",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655",
+      "fit": "good",
+      "why": "Summer 2027 research internship for MS/PhD students that asks for strong ML foundations and PyTorch, which matches your PPO, DistilBERT and LLaMA retrieval work. Papers are preferred and you have none yet, so lead with your deployed retrieval pipeline.",
+      "found": "2026-12-03",
+      "category": "tech",
+      "posted": "2026-12-02"
+    },
+    {
+      "id": "sharkninja-applied-ai-analytics-intern-2027",
+      "company": "SharkNinja",
+      "title": "Applied AI and Analytics Intern",
+      "location": "Miami, FL / Needham, MA",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006",
+      "fit": "good",
+      "why": "Summer 2027 (June–August), open to master's students, and it wants SQL, Python, Tableau-style dashboards and hands-on LLM/agent building, all of which you have. It is onsite 3 days a week outside NYC, and it is a different role from the Data Science Intern you already applied to.",
+      "found": "2026-12-03",
+      "category": "tech",
+      "posted": "2026-12-01"
+    },
+    {
+      "id": "racetrac-data-science-intern-2027",
+      "company": "RaceTrac",
+      "title": "Data Science Intern",
+      "location": "Atlanta, GA",
+      "source": "Workday",
+      "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1",
+      "fit": "stretch",
+      "why": "Listed for Summer 2027 as a general data science internship, which fits your XGBoost and 14M-reading IoT project. The page would not load for me, so check degree level and the term on the posting before you apply.",
+      "found": "2026-12-03",
+      "category": "tech",
+      "posted": "2026-12-01"
+    },
+    {
+      "id": "hartford-model-ai-risk-intern-2027",
+      "company": "The Hartford",
+      "title": "Model & AI Risk Management Intern",
+      "location": "Hartford, CT",
+      "source": "Workday",
+      "url": "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969",
+      "fit": "stretch",
+      "why": "Summer 2027 listing for master's/PhD students working on model and AI risk, which draws on your ML modeling and evaluation (F1 thresholds, class imbalance). It is more governance than building, and the page would not load, so confirm details first.",
+      "found": "2026-12-03",
+      "category": "finance",
       "posted": "2026-12-01"
     }
   ],
