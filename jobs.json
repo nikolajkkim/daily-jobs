@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "found": 4,
-    "note": "4 new roles (posted Dec 1–2; only 4 were verifiable as Summer 2027 and not duplicates) · 0 to browse · no new reports (all handled) · 5 checked, none closed (GM page unreadable). Problem: Workday/Meta/Sony pages returned empty, so RaceTrac and Hartford rely on Simplify's term data."
+    "note": "4 new roles (posted Dec 2–4; the rest were N/A-term, analyst-only or unverifiable) · 0 to browse · no new reports · 4 checked, none closed. Problem: Keysight, Roche, Microsoft, Meta, Reyes, GM and Tencent pages returned 403/empty, so picks rely on Simplify term data."
   },
   "jobs": [
     {
@@ -2266,6 +2266,58 @@
       "found": "2026-12-03",
       "category": "finance",
       "posted": "2026-12-01"
+    },
+    {
+      "id": "keysight-mle-intern-2027",
+      "company": "Keysight Technologies",
+      "title": "Machine Learning Engineer Intern",
+      "location": "Santa Rosa, CA",
+      "source": "Simplify",
+      "url": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
+      "fit": "good",
+      "why": "Summer 2027, open to master's students per Simplify. Your PyTorch/XGBoost projects and the LLaMA retrieval pipeline map to applied ML here; I couldn't open the posting (403), so check the details before applying.",
+      "found": "2026-12-04",
+      "category": "tech",
+      "posted": "2026-12-04"
+    },
+    {
+      "id": "genentech-ai-drug-discovery-intern-2027",
+      "company": "Genentech",
+      "title": "Summer Intern - AI for Drug Discovery",
+      "location": "NYC",
+      "source": "Workday",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1",
+      "fit": "good",
+      "why": "Summer 2027 in NYC, open to master's students per Simplify. Your NSF damage-modeling work and deep learning projects transfer, though you have no biology background; the page didn't load for me, so confirm it's open.",
+      "found": "2026-12-04",
+      "category": "tech",
+      "posted": "2026-12-02"
+    },
+    {
+      "id": "microsoft-ai-digital-fabrication-intern-2027",
+      "company": "Microsoft",
+      "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
+      "location": "Redmond, WA",
+      "source": "Company site",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
+      "fit": "stretch",
+      "why": "Summer 2027, listed for master's and PhD students. A research role that leans on your ML modeling (GAMs, neural nets), but expect a research-heavy bar and no industry internship on your résumé; I couldn't read the posting body.",
+      "found": "2026-12-04",
+      "category": "tech",
+      "posted": "2026-12-03"
+    },
+    {
+      "id": "reyes-cocacola-ds-intern-2027",
+      "company": "Reyes Coca-Cola Bottling",
+      "title": "Data Science Intern",
+      "location": "Niles, IL",
+      "source": "Simplify",
+      "url": "https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us",
+      "fit": "good",
+      "why": "Summer 2027, accepts bachelor's and master's. Your XGBoost work on 14M+ IoT readings fits supply-chain/demand-style modeling; it's in Illinois, not NYC or CA, and the page returned 403 so I couldn't confirm it's open.",
+      "found": "2026-12-04",
+      "category": "tech",
+      "posted": "2026-12-03"
     }
   ],
   "browse": [

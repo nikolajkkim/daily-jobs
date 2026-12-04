@@ -1,7 +1,198 @@
 {
- "generated": "2026-12-03T10:37+00:00",
+ "generated": "2026-12-04T10:20+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
+  {
+   "title": "Machine Learning Engineer Intern",
+   "location": "Santa Rosa, CA",
+   "url": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
+   "posted": "2026-12-04",
+   "company": "Keysight Technologies",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "title": "Research Scientist Intern - Agentic Robot Policy",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/2145755106044175",
+   "posted": "2026-12-03",
+   "company": "Meta",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
+   "location": "Ann Arbor, MI",
+   "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1",
+   "posted": "2026-12-03",
+   "company": "KLA",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "title": "Research Scientist Intern - Robotics Sim-to-Real Learning",
+   "location": "Redmond, WA",
+   "url": "https://www.metacareers.com/jobs/2080894872740181",
+   "posted": "2026-12-03",
+   "company": "Meta",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "title": "Data Science Intern",
+   "location": "Niles, IL",
+   "url": "https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us",
+   "posted": "2026-12-03",
+   "company": "Reyes Coca-Cola",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "title": "Data Engineer Intern",
+   "location": "Mountain View, CA",
+   "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500380008",
+   "posted": "2026-12-03",
+   "company": "CARIAD",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
+   "posted": "2026-12-03",
+   "company": "Microsoft",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "title": "Data & Analytics Intern",
+   "location": "Chicago, IL",
+   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094",
+   "posted": "2026-12-03",
+   "company": "CME Group",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "title": "Healthcare Data Analytics & Cost Reporting Intern",
+   "location": "Hingham, MA",
+   "url": "https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112",
+   "posted": "2026-12-03",
+   "company": "Blue Cross Blue Shield of Massachusetts",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "title": "Systems Engineering Intern – Data Analytics",
+   "location": "Eden Prairie, MN",
+   "url": "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816",
+   "posted": "2026-12-03",
+   "company": "Starkey",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "title": "Data Analytics Intern - Information Services",
+   "location": "Maumee, OH",
+   "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474",
+   "posted": "2026-12-03",
+   "company": "The Andersons",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
   {
    "title": "Data Science & Analytics Engineering Intern",
    "location": "Sunnyvale, CA",
@@ -18,7 +209,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-04"
   },
   {
    "title": "AI Solutions Engineer Intern - Global Operations",
@@ -36,7 +227,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-04"
   },
   {
    "title": "Research Intern - AI-Assisted Hardware Design and Security",
@@ -54,7 +245,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-04"
   },
   {
    "title": "Operation Data and Analytics Intern",
@@ -69,7 +260,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-04"
   },
   {
    "title": "Research Intern on Generative and Protective AI for Content Creation",
@@ -87,7 +278,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-04"
   },
   {
    "title": "Enterprise Data Office Summer Associate Intern",
@@ -105,7 +296,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-04"
   },
   {
    "title": "Computer Vision / Algorithm Engineering Intern",
@@ -123,22 +314,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "Computational Pathology and AI Intern",
-   "location": "Rochester, MN",
-   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828",
-   "posted": "2026-12-02",
-   "company": "Mayo Clinic",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-04"
   },
   {
    "title": "Summer Intern - AI for Drug Discovery",
@@ -157,206 +333,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "Research Scientist Intern - Multimodal Agentic Post-Training",
-   "location": "Menlo Park, CA / NYC",
-   "url": "https://www.metacareers.com/jobs/4748097332169551",
-   "posted": "2026-12-01",
-   "company": "Meta",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "Data and Technology Assistant Intern",
-   "location": "Portland, OR",
-   "url": "https://psuf.bamboohr.com/careers/46/",
-   "posted": "2026-12-01",
-   "company": "Portland State University Foundation",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "Data Platform Engineer Intern",
-   "location": "Raleigh, NC",
-   "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223",
-   "posted": "2026-12-01",
-   "company": "Bandwidth",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations",
-   "location": "Boston, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735",
-   "posted": "2026-12-01",
-   "company": "State Street",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "finance",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "AI Intern",
-   "location": "Orlando, FL",
-   "url": "https://jobs-vincir.icims.com/jobs/11365/job?mobile=true&needsRedirect=false",
-   "posted": "2026-12-01",
-   "company": "By Light Professional IT Services",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "Data Analytics Intern - IT programs",
-   "location": "Lynnwood, WA",
-   "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977",
-   "posted": "2026-12-01",
-   "company": "Crane Co.",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "Research Scientist Intern - Applied Perception Science",
-   "location": "Redmond, WA",
-   "url": "https://www.metacareers.com/jobs/1416472113892601",
-   "posted": "2026-12-01",
-   "company": "Meta",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "Analytics Engineer Intern",
-   "location": "Indianapolis, IN",
-   "url": "https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645",
-   "posted": "2026-12-01",
-   "company": "Federal Home Loan Bank of Indianapolis",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "Product Manager Intern - Adobe.com - AI Acquisition Growth",
-   "location": "San Jose, CA",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408",
-   "posted": "2026-12-01",
-   "company": "Adobe",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "MBA"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "Data Engineering Intern",
-   "location": "Tempe, AZ",
-   "url": "https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12007",
-   "posted": "2026-12-01",
-   "company": "Sundt",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "Data Science Intern",
-   "location": "Cottonwood Heights, UT",
-   "url": "https://flybreeze.wd503.myworkdayjobs.com/breeze_airways/job/Cottonwood-Heights-UT-Corporate-Headquarters/Data-Science-Intern_JR100483",
-   "posted": "2026-12-01",
-   "company": "Breeze Airways",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "Data Governance Intern",
-   "location": "Rochester, NY / Chicago, IL",
-   "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Governance_R-41818",
-   "posted": "2026-12-01",
-   "company": "Constellation Brands",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-04"
   }
  ]
 }

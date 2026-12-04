@@ -1,61 +1,68 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Wall Street ends mixed Wednesday as Nvidia's slide offsets a Dow gain",
-      "note": "On Dec 2 the S&P 500 edged down less than 0.1% to 7,401.26, the Dow rose 0.6% to 51,257.32 and the Nasdaq fell 0.4% to 24,689.01. AP pointed to Nvidia's renewed slide and higher oil prices pushing up Treasury yields, though two-thirds of S&P 500 stocks still rose.",
-      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-2-2026",
+      "headline": "Stocks finish a choppy Thursday little changed, Nasdaq up 0.3%",
+      "note": "On Dec 3 the S&P 500 rose about 0.1% to 7,405.98, the Dow fell about 0.2% to 51,156.87 and the Nasdaq gained about 0.3% to 24,773.02. The S&P swung from an early 0.8% drop to a midday gain as Nvidia whipsawed after its CEO's Senate hearing, and Treasury yields moved up and down while oil eased.",
+      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-3-2026",
       "source": "AP via WTOP"
     },
     {
       "tag": "Chips",
-      "headline": "Nvidia falls again after lawmakers call its CEO's testimony evasive",
-      "note": "AP linked Nvidia's drop to criticism in Congress of its CEO after a long hearing the day before. Because Nvidia is so large, its moves can pull the whole Nasdaq, as they did today.",
-      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-2-2026",
-      "source": "AP via WTOP"
-    },
-    {
-      "tag": "AI",
-      "headline": "Jeff Dean's new startup Discovery Loop raises a $1.2B seed round",
-      "note": "Radical Ventures and Khosla led the round, with Alphabet among the investors. The company plans to use AI to run research experiments, has 43 staff and hasn't said what it will sell. It shows how much money is going into AI-for-science work.",
-      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "headline": "Nvidia's Jensen Huang grilled by senators over China chip smuggling",
+      "note": "In a roughly three-hour Senate Banking hearing, Huang acknowledged smuggling happens but denied Nvidia knowingly sold to diverters, and senators from both parties questioned his credibility. Export-control fights like this can swing Nvidia's stock and the AI chip supply chain.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch"
     },
     {
       "tag": "AI",
-      "headline": "AWS will let companies run Anthropic's Claude in their own data centers",
-      "note": "Announced at re:Invent, the offering runs through AWS AI Factories on Trainium chips, Nvidia GPUs or both. A new Nitro v7 design keeps prompts and outputs hidden from both AWS and Anthropic, aimed at regulated industries.",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "headline": "Baseten raises $3B at a $30B valuation for AI inference",
+      "note": "Sands Capital and Altimeter led the round, and Baseten says its annual revenue run rate has tripled. It sells infrastructure for running models in production, a growing area for ML engineers.",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
       "source": "TechCrunch"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI rolls out its Dots agent to ChatGPT Plus",
-      "note": "Dots is an agent with its own virtual computer that uses 10,000+ plug-ins to book tables, order groceries and monitor pages. It's the kind of tool-using agent system that ML teams are now building and testing.",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "headline": "Cognition, maker of the Devin coding agent, hits a $78B valuation",
+      "note": "It raised over $3B, three months after a $2B round at $48B, and says its run rate grew from nearly $900M to more than $1.4B. AI coding agents are one of the clearest paying uses of AI right now.",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
       "source": "TechCrunch"
     },
     {
       "tag": "Tech",
-      "headline": "Perplexity says it fended off an autonomous AI hacker",
-      "note": "A postmortem describes an AI-driven attack in early November that tried to take over its Amazon Bedrock account, and two other companies were targeted similarly. Security is becoming a bigger part of AI work.",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "headline": "Researchers find US banks sending applicants' Social Security numbers to Reddit and X",
+      "note": "Security researchers say more than half a dozen banks shared sign-up form data with ad platforms, sometimes before the form was submitted. Only one of eight notified banks removed the code; it's a data-privacy lesson for anyone building tracking or analytics pipelines.",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "source": "TechCrunch"
+    },
+    {
+      "tag": "Tech",
+      "headline": "Aikido's valuation quadruples to $4B, making it Europe's top cybersecurity startup",
+      "note": "Another sign that security companies are attracting big funding as AI raises the stakes on defense.",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "source": "TechCrunch"
+    },
+    {
+      "tag": "Tech",
+      "headline": "Tesla and SpaceX aren't merging yet, but won't rule it out",
+      "note": "The headline quote is 'We cannot guarantee that we will,' so no deal is set. Worth watching if you follow big tech and finance deals.",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
       "source": "TechCrunch"
     },
     {
       "tag": "Jobs",
-      "headline": "Flock to lay off 28% of staff, about 350 people",
-      "note": "The license-plate-reader company cited slower growth in 2026; an October buyout had already cut about 270 employees. It's a reminder that tech layoffs are still happening even while AI funding is huge.",
-      "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
-      "source": "TechCrunch"
+      "headline": "Tech layoffs remain high this year, but data roles are holding up better",
+      "note": "Layoffs.fyi counted 142,000+ tech layoffs at 350 companies as of Nov 11, and Indeed's data and analytics postings index was 61.8 on Oct 30, up from 59.4 a year earlier. This is a year-to-date snapshot, not a new report, but it fits the data-science internship search.",
+      "url": "https://www.interviewquery.com/p/data-science-job-market-2026",
+      "source": "Interview Query"
     }
   ],
   "learn": {
-    "n": 52,
-    "term": "Seed round (startup funding stages)",
-    "explain": "Startups raise money in stages. A seed round is usually the first big outside investment, often used to hire the first team and build a product, and later stages are called Series A, B and so on. Seed rounds are typically a few million dollars, so Discovery Loop's $1.2B seed, led by Radical Ventures and Khosla, is extraordinarily large. Investors get ownership shares in return, so each round gives up a slice of the company.",
-    "try": "Look up what typical seed and Series A round sizes are and compare them with $1.2B."
+    "n": 53,
+    "term": "Annual run rate (ARR)",
+    "explain": "A run rate takes a company's recent revenue and multiplies it up to a full year. If a startup earns $100M in a month, its annualized run rate is $1.2B, even if it hasn't earned that over a whole year yet. Cognition says its run rate rose from nearly $900M to more than $1.4B in three months, and Baseten says its tripled. Run rates are handy for fast-growing companies, but they can overstate things if sales are lumpy or customers leave.",
+    "try": "Look up how investors use revenue multiples (valuation divided by run rate) and work out Cognition's: $78B divided by $1.4B."
   },
   "learned": [
     "Earnings season and EPS",
@@ -109,6 +116,7 @@
     "Diversification (not putting all your eggs in one basket)",
     "Year-to-date (YTD) vs. monthly returns",
     "Small-cap stocks (the Russell 2000)",
-    "Seed round (startup funding stages)"
+    "Seed round (startup funding stages)",
+    "Annual run rate (ARR)"
   ]
 }
