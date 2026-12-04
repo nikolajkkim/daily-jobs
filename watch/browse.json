@@ -1,17 +1,6 @@
 {
- "generated": "2026-12-04T10:20+00:00",
+ "generated": "2026-12-04T17:24+00:00",
  "jobs": [
-  {
-   "id": "w-99c03c86519a",
-   "company": "Keysight Technologies",
-   "title": "Machine Learning Engineer Intern",
-   "location": "Santa Rosa, CA",
-   "url": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-04",
-   "found": "2026-12-04"
-  },
   {
    "id": "w-8e33cb10e5b5",
    "company": "Meta",
@@ -46,33 +35,11 @@
    "found": "2026-12-04"
   },
   {
-   "id": "w-5407503bc087",
-   "company": "Reyes Coca-Cola",
-   "title": "Data Science Intern",
-   "location": "Niles, IL",
-   "url": "https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-03",
-   "found": "2026-12-04"
-  },
-  {
    "id": "w-310e0e72311e",
    "company": "CARIAD",
    "title": "Data Engineer Intern",
    "location": "Mountain View, CA",
    "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500380008",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-03",
-   "found": "2026-12-04"
-  },
-  {
-   "id": "w-151e758308da",
-   "company": "Microsoft",
-   "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-03",
@@ -194,17 +161,6 @@
    "title": "Computer Vision / Algorithm Engineering Intern",
    "location": "Milpitas, CA",
    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-02",
-   "found": "2026-12-03"
-  },
-  {
-   "id": "w-0cc4c0c2bbf2",
-   "company": "Genentech",
-   "title": "Summer Intern - AI for Drug Discovery",
-   "location": "NYC",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-02",
