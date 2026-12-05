@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "found": 4,
-    "note": "4 new roles (posted Dec 2–4; the rest were N/A-term, analyst-only or unverifiable) · 0 to browse · no new reports · 4 checked, none closed. Problem: Keysight, Roche, Microsoft, Meta, Reyes, GM and Tencent pages returned 403/empty, so picks rely on Simplify term data."
+    "note": "4 new roles (posted Dec 4; only 4 eligible summer-2027 master's-OK ML/DS roles found) · 0 to browse · no new reports · 4 checked, none closed. Problem: NVIDIA, GM, Parsons, Keysight pages returned empty/403, so those rely on Simplify term data."
   },
   "jobs": [
     {
@@ -2318,6 +2318,58 @@
       "found": "2026-12-04",
       "category": "tech",
       "posted": "2026-12-03"
+    },
+    {
+      "id": "nvidia-agentic-ai-engineer-intern-2027",
+      "company": "NVIDIA",
+      "title": "Agentic AI Engineer Intern - Summer 2027",
+      "location": "Santa Clara, CA",
+      "source": "Workday",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+      "fit": "strong",
+      "why": "Summer 2027 role open to master's students; agentic LLM work lines up with your LLaMA 3.2 retrieval pipeline and few-shot prompting. The page didn't load for me, so confirm details when you apply.",
+      "found": "2026-12-05",
+      "category": "tech",
+      "posted": "2026-12-04"
+    },
+    {
+      "id": "general-motors-ai-acceleration-engineering-intern-2027",
+      "company": "General Motors",
+      "title": "AI Acceleration Engineering Intern",
+      "location": "Warren, MI",
+      "source": "Workday",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
+      "fit": "good",
+      "why": "Summer 2027, listed for master's students. Applied ML with PyTorch and your PPO and XGBoost projects is relevant; it's in Michigan and leans engineering. The page didn't load, so eligibility comes from Simplify.",
+      "found": "2026-12-05",
+      "category": "tech",
+      "posted": "2026-12-04"
+    },
+    {
+      "id": "parsons-data-science-intern-huntsville-2027",
+      "company": "Parsons",
+      "title": "Data Science Intern (Summer 2027)",
+      "location": "Huntsville, AL",
+      "source": "Workday",
+      "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304",
+      "fit": "good",
+      "why": "Summer 2027 data science role that fits your Python, SQL and scikit-learn work. It's in Huntsville and may involve defense work or clearance, and the page didn't load so check eligibility.",
+      "found": "2026-12-05",
+      "category": "tech",
+      "posted": "2026-12-04"
+    },
+    {
+      "id": "terrapower-ai-developer-intern-finance-2027",
+      "company": "TerraPower",
+      "title": "AI Developer Intern - Finance (Finance Technology)",
+      "location": "Bellevue, WA",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
+      "fit": "good",
+      "why": "Open, with May–June starts (summer 2027) and graduate pay listed. You'd build LLM agents and automation, which matches your LLaMA/embeddings pipeline and React/TypeScript. Final-year students are preferred, and you must state your citizenship or immigration status.",
+      "found": "2026-12-05",
+      "category": "tech",
+      "posted": "2026-12-04"
     }
   ],
   "browse": [

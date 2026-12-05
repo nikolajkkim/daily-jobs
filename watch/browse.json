@@ -1,6 +1,138 @@
 {
- "generated": "2026-12-04T17:24+00:00",
+ "generated": "2026-12-05T10:20+00:00",
  "jobs": [
+  {
+   "id": "w-7a18dbacb5d6",
+   "company": "TerraPower",
+   "title": "Operations Technical Data Intern",
+   "location": "Everett, WA",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-05",
+   "found": "2026-12-05"
+  },
+  {
+   "id": "w-cd7026b888f4",
+   "company": "Jones Lang LaSalle",
+   "title": "Data Analytics Intern",
+   "location": "Atlanta, GA",
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-04",
+   "found": "2026-12-05"
+  },
+  {
+   "id": "w-48f26af748c5",
+   "company": "RaceTrac",
+   "title": "Data Governance Intern",
+   "location": "Atlanta, GA",
+   "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-04",
+   "found": "2026-12-05"
+  },
+  {
+   "id": "w-541c1e32f3c2",
+   "company": "TikTok",
+   "title": "Product Operations Project Intern - Search Model Data",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7715241627905100037",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-04",
+   "found": "2026-12-05"
+  },
+  {
+   "id": "w-ff6a515eec54",
+   "company": "Parsons",
+   "title": "Data Science Intern",
+   "location": "Huntsville, AL",
+   "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-04",
+   "found": "2026-12-05"
+  },
+  {
+   "id": "w-64f9ddf2b79e",
+   "company": "General Motors",
+   "title": "AI Acceleration Engineering Intern",
+   "location": "Warren, MI",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-04",
+   "found": "2026-12-05"
+  },
+  {
+   "id": "w-f721f87f53df",
+   "company": "Lazard",
+   "title": "Data Governance Intern",
+   "location": "NYC",
+   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-04",
+   "found": "2026-12-05"
+  },
+  {
+   "id": "w-a07acee38995",
+   "company": "T-Mobile",
+   "title": "Software Engineering AI & Data Intelligence Intern",
+   "location": "Bellevue, WA",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-04",
+   "found": "2026-12-05"
+  },
+  {
+   "id": "w-ec7b00b1bb95",
+   "company": "Skanska",
+   "title": "Data Intern",
+   "location": "Charlotte, NC",
+   "url": "https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-04",
+   "found": "2026-12-05"
+  },
+  {
+   "id": "w-dd22377a9727",
+   "company": "Honeywell",
+   "title": "Data Engineer Intern - Data Engineering",
+   "location": "Atlanta, GA",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-04",
+   "found": "2026-12-05"
+  },
+  {
+   "id": "w-cf49376278a2",
+   "company": "TerraPower",
+   "title": "AI Developer Intern - Finance",
+   "location": "Bellevue, WA",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-04",
+   "found": "2026-12-05"
+  },
+  {
+   "id": "w-76f1c1ddf2f4",
+   "company": "NVIDIA",
+   "title": "Agentic AI Engineer Intern - Summer 2027",
+   "location": "Santa Clara, CA / United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-04",
+   "found": "2026-12-05"
+  },
   {
    "id": "w-8e33cb10e5b5",
    "company": "Meta",
@@ -539,6 +671,17 @@
    "category": "tech",
    "posted": "2026-11-24",
    "found": "2026-11-28"
+  },
+  {
+   "id": "w-5e89da9841f5",
+   "company": "TikTok",
+   "title": "Client Security & Data Foundation Software Engineer Intern - BRIC",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7705023349533346101",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-23",
+   "found": "2026-11-23"
   },
   {
    "id": "w-54feae73ad8c",
@@ -1465,17 +1608,6 @@
    "found": "2026-11-06"
   },
   {
-   "id": "w-05105474589b",
-   "company": "Trimble",
-   "title": "AI Automation Intern",
-   "location": "Dayton, OH / Westminster, CO",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/AI-Automation-Intern_R58148",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-06",
-   "found": "2026-11-07"
-  },
-  {
    "id": "w-607b6f45233b",
    "company": "Niural",
    "title": "AI Product Operator Intern",
@@ -1892,17 +2024,6 @@
    "category": "tech",
    "posted": "2026-10-28",
    "found": "2026-10-28"
-  },
-  {
-   "id": "w-e50003ab61ed",
-   "company": "FormFactor",
-   "title": "Electrical Design Automation Intern - AI & EDA Automation",
-   "location": "Livermore, CA",
-   "url": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Electrical-Design-Automation-Intern---AI---EDA-Automation_JR101304",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-28",
-   "found": "2026-10-29"
   },
   {
    "id": "w-ec404f83c7e9",
@@ -2332,50 +2453,6 @@
    "category": "tech",
    "posted": "2026-10-22",
    "found": "2026-11-05"
-  },
-  {
-   "id": "w-5c3b251bc61c",
-   "company": "Minerals Technologies",
-   "title": "Finance Intern - Data Analysis",
-   "location": "Bethlehem, PA",
-   "url": "https://careers-mineralstech.icims.com/jobs/4896/job?mobile=true&needsRedirect=false",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-21",
-   "found": "2026-11-05"
-  },
-  {
-   "id": "w-86f77eaa29b7",
-   "company": "RoboForce",
-   "title": "AI Resident",
-   "location": "Milpitas, CA",
-   "url": "https://job-boards.greenhouse.io/roboforce/jobs/5459229008",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-21",
-   "found": "2026-11-24"
-  },
-  {
-   "id": "w-8ebe0772f7d1",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Multimodal Behavioral AI",
-   "location": "Redmond, WA",
-   "url": "https://www.metacareers.com/jobs/1428978125312655",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-20",
-   "found": "2026-10-21"
-  },
-  {
-   "id": "w-4eccf937ec24",
-   "company": "K1",
-   "title": "AI Intern",
-   "location": "Manhattan Beach, CA",
-   "url": "https://k1im.applytojob.com/apply/mCBPNVUJu4/AI-Intern",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-20",
-   "found": "2026-10-21"
   }
  ]
 }
