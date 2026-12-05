@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-05T10:20+00:00",
+ "generated": "2026-12-05T17:28+00:00",
  "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
   "Anthropic": {
    "status": "ok",
-   "open_jobs": 668,
+   "open_jobs": 667,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "anthropic"
@@ -68,7 +68,7 @@
   },
   "Pinterest": {
    "status": "ok",
-   "open_jobs": 144,
+   "open_jobs": 145,
    "matches": 2,
    "ats": "greenhouse",
    "slug": "pinterest"
@@ -89,7 +89,7 @@
   },
   "Robinhood": {
    "status": "ok",
-   "open_jobs": 182,
+   "open_jobs": 181,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "robinhood"
@@ -110,7 +110,7 @@
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 298,
+   "open_jobs": 292,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
@@ -145,7 +145,7 @@
   },
   "Affirm": {
    "status": "ok",
-   "open_jobs": 226,
+   "open_jobs": 225,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "affirm"
@@ -276,7 +276,7 @@
   },
   "Harvey": {
    "status": "ok",
-   "open_jobs": 367,
+   "open_jobs": 366,
    "matches": 0,
    "ats": "ashby",
    "slug": "harvey"

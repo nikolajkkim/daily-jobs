@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:20+00:00",
+ "generated": "2026-12-05T17:28+00:00",
  "jobs": [
   {
    "id": "w-7a18dbacb5d6",
@@ -7,6 +7,17 @@
    "title": "Operations Technical Data Intern",
    "location": "Everett, WA",
    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-05",
+   "found": "2026-12-05"
+  },
+  {
+   "id": "w-20a44d2bae2f",
+   "company": "Seven Research",
+   "title": "Machine Learning Engineer Intern",
+   "location": "NYC",
+   "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-05",
@@ -40,28 +51,6 @@
    "title": "Product Operations Project Intern - Search Model Data",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7715241627905100037",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-04",
-   "found": "2026-12-05"
-  },
-  {
-   "id": "w-ff6a515eec54",
-   "company": "Parsons",
-   "title": "Data Science Intern",
-   "location": "Huntsville, AL",
-   "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-04",
-   "found": "2026-12-05"
-  },
-  {
-   "id": "w-64f9ddf2b79e",
-   "company": "General Motors",
-   "title": "AI Acceleration Engineering Intern",
-   "location": "Warren, MI",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-04",
@@ -106,28 +95,6 @@
    "title": "Data Engineer Intern - Data Engineering",
    "location": "Atlanta, GA",
    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-04",
-   "found": "2026-12-05"
-  },
-  {
-   "id": "w-cf49376278a2",
-   "company": "TerraPower",
-   "title": "AI Developer Intern - Finance",
-   "location": "Bellevue, WA",
-   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-04",
-   "found": "2026-12-05"
-  },
-  {
-   "id": "w-76f1c1ddf2f4",
-   "company": "NVIDIA",
-   "title": "Agentic AI Engineer Intern - Summer 2027",
-   "location": "Santa Clara, CA / United States",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-04",
