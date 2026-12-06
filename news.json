@@ -1,68 +1,75 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
       "tag": "Markets",
-      "headline": "AI selloff wipes out the week's gains; Nasdaq falls 2.4%",
-      "note": "On Dec 4 the S&P 500 fell 1.5% to 7,297.07, the Dow fell 0.8% to 50,760.79 and the Nasdaq fell 2.4% to 24,186.78. AP said sharp drops in AI stocks erased the week's gains, with Nvidia the heaviest drag amid doubts that AI profits will justify chip and data center spending.",
-      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026",
-      "source": "AP via WTOP"
+      "headline": "Stocks head into Fed week still shaky after the AI selloff",
+      "note": "As of Thursday's close the S&P 500 was about 5% below its Oct. 6 record but up 8% for 2026, after a correction last month. Reuters says AI doubts and rate-hike risk keep the market fragile, with Broadcom's earnings Wednesday as an AI test.",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets",
+      "source": "Reuters via Kitco"
     },
     {
       "tag": "Economy",
-      "headline": "US employers cut 6,000 jobs in November, far below forecasts",
-      "note": "Economists expected about 90,000 new jobs. September and October were revised down by a combined 78,000, and unemployment fell to 4% partly because fewer people were looking for work. Weak hiring matters for the entry-level job market you'll be entering.",
-      "url": "https://www.wcax.com/2026/12/04/us-hiring-stalls-employers-cut-6000-jobs-november-wage-growth-was-weak/",
-      "source": "AP via WCAX"
+      "headline": "Fed is expected to raise rates this week",
+      "note": "CME FedWatch showed a quarter-point hike as nearly certain for Wednesday's decision, with rates now at 3.75%-4%. October core PCE inflation ran 3.3%, well above the 2% target. Investors will watch the dot plot and Fed Chair Kevin Warsh's press conference; CPI comes Thursday.",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets",
+      "source": "Reuters via Kitco"
     },
     {
       "tag": "Chips",
-      "headline": "Nvidia misses its 10-Q deadline and flags weak financial controls",
-      "note": "Nvidia says its board is still probing CEO Jensen Huang's relationship with a former executive at Megaspeed, a customer suspected of smuggling chips to China. It disclosed material weaknesses in internal controls and expects to file by Dec 9.",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch"
-    },
-    {
-      "tag": "Chips",
-      "headline": "TSMC adds $100B to its Arizona chip campus",
-      "note": "The announcement came at the groundbreaking of a fifth wafer factory, and TSMC now puts its total US investment at $265 billion. More US chip capacity is a long-term bet on AI demand.",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch"
+      "headline": "Jensen Huang grilled by Congress over Megaspeed and chip smuggling",
+      "note": "Huang was questioned for hours by House committees and then the Senate Banking Committee about sales to Megaspeed and a former executive there. Export-control scrutiny of Nvidia is a major risk factor for the AI chip trade.",
+      "url": "https://axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
+      "source": "Axios"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI's annualized revenue reportedly stuck near $50B",
-      "note": "The WSJ reported the figure was roughly unchanged from two months earlier, short of projections, even after new GPT-6.2 models launched Nov 17. It adds to the debate over whether AI spending is paying off, which is what hit stocks today.",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch"
+      "headline": "Perplexity details a two-week autonomous AI agent attack",
+      "note": "Perplexity says an AI agent probed its systems for Amazon Bedrock credentials, peaking at about 48,000 requests in 13 minutes on Nov. 2, and that its controls blocked it. It's an early real-world example of attackers using agents, relevant to anyone building ML systems.",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "source": "BleepingComputer"
     },
     {
       "tag": "AI",
-      "headline": "Apollo Research says OpenAI is limiting its independent safety evaluators",
-      "note": "Apollo says OpenAI treated its assessment as one part of one model's training; OpenAI's research head called that a mischaracterization and said Apollo can request more access. Third-party model evaluation is a growing area in ML work and policy.",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch"
+      "headline": "Claude Opus 5.5 tops Berkeley's FrontierCS 2 benchmark",
+      "note": "It beat the original papers' solutions on 28 of 48 tasks, ahead of two Gemini 4 models at 26 each. Benchmarks like this show where models stand on hard algorithmic and systems problems.",
+      "url": "https://aiweekly.co/alerts/claude-opus-55-tops-berkeleys-frontiercs-2-at-28-of-48",
+      "source": "AI Weekly"
     },
     {
       "tag": "Tech",
-      "headline": "Vibe-coding startups turn to advertising for growth",
-      "note": "AI app-building startups are looking at ads for revenue, which raises spam concerns. It shows how companies are hunting for ways to make money from AI tools.",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "source": "TechCrunch"
+      "headline": "AWS and Anthropic offer Claude on-premises",
+      "note": "Claude will be available inside customers' own data centers via AWS AI Factories and Bedrock. It targets companies that can't send sensitive data to the cloud, which is a big market for applied ML.",
+      "url": "https://aiweekly.co/alerts/aws-anthropic-put-claude-on-prem-via-ai-factories-and-bedrock",
+      "source": "AI Weekly"
     },
     {
       "tag": "Tech",
-      "headline": "Dew launches an Arc-style browser with built-in AI agents",
-      "note": "It's pitched as an alternative to Arc. AI agents inside everyday apps like browsers are a space to watch.",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "source": "TechCrunch"
+      "headline": "Big AI labs back a fast move to post-quantum cryptography",
+      "note": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others backed a US government call to adopt NIST post-quantum standards quickly. Security is becoming a bigger part of the AI conversation.",
+      "url": "https://aiweekly.co/alerts/no-longer-a-drill-openai-anthropic-and-microsoft-call-for-urgent-switch-to",
+      "source": "AI Weekly"
+    },
+    {
+      "tag": "AI",
+      "headline": "Sanders calls AI a \"national emergency\" and proposes a pause",
+      "note": "In a Dec. 2 Senate speech he proposed a legislative pause on advanced AI. Reuters also flagged possible AI regulation once Democrats lead Congress in January, which could shape the industry you're entering.",
+      "url": "https://aiweekly.co/alerts/bernie-sanders-declares-ai-national-emergency-in-us-senate-speech",
+      "source": "AI Weekly"
+    },
+    {
+      "tag": "Jobs",
+      "headline": "Data and analytics job postings are holding up better than the broader market",
+      "note": "Indeed's data and analytics postings index was 61.8 on Oct. 30, up from 59.4 a year earlier, even as tech layoffs continue. Statistics and ML remain the most requested skills in data science postings.",
+      "url": "https://www.interviewquery.com/p/data-science-job-market-2026",
+      "source": "Interview Query"
     }
   ],
   "learn": {
-    "n": 54,
-    "term": "Labor force participation rate",
-    "explain": "This is the share of adults who are either working or actively looking for work. The unemployment rate only counts people looking for a job, so if discouraged workers give up and leave the labor force, unemployment can fall even when hiring is weak. That's what happened in November: employers cut 6,000 jobs, yet unemployment dipped to 4% because participation fell. Economists look at both numbers together to judge how healthy the job market really is.",
-    "try": "Look up the labor force participation rate on the BLS site or FRED and see how it has trended since 2020."
+    "n": 55,
+    "term": "The dot plot",
+    "explain": "Four times a year, each Fed policymaker anonymously marks where they think the interest rate should be at the end of the next few years. Plotted together, the dots form the dot plot. It isn't a promise, but it hints at the Fed's plans. This week investors expect the dots to show about two rate hikes in 2027; more than that would be read as hawkish and could hit stocks.",
+    "try": "Search for the Fed's 'Summary of Economic Projections' and look at the latest dot plot chart."
   },
   "learned": [
     "Earnings season and EPS",
@@ -118,6 +125,7 @@
     "Small-cap stocks (the Russell 2000)",
     "Seed round (startup funding stages)",
     "Annual run rate (ARR)",
-    "Labor force participation rate"
+    "Labor force participation rate",
+    "The dot plot"
   ]
 }

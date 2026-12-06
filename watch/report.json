@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T17:28+00:00",
+ "generated": "2026-12-06T10:20+00:00",
  "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
@@ -19,7 +19,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "open_jobs": 847,
+   "open_jobs": 846,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "databricks"
@@ -89,7 +89,7 @@
   },
   "Robinhood": {
    "status": "ok",
-   "open_jobs": 181,
+   "open_jobs": 179,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "robinhood"
@@ -110,7 +110,7 @@
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 292,
+   "open_jobs": 291,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
@@ -138,14 +138,14 @@
   },
   "Brex": {
    "status": "ok",
-   "open_jobs": 262,
+   "open_jobs": 260,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "brex"
   },
   "Affirm": {
    "status": "ok",
-   "open_jobs": 225,
+   "open_jobs": 226,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "affirm"
@@ -166,7 +166,7 @@
   },
   "Toast": {
    "status": "ok",
-   "open_jobs": 293,
+   "open_jobs": 294,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "toast"
@@ -588,22 +588,22 @@
   },
   "Peloton": {
    "status": "ok",
-   "open_jobs": 48,
+   "open_jobs": 46,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "peloton"
   },
   "Oura": {
    "status": "ok",
-   "open_jobs": 98,
+   "open_jobs": 97,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "oura"
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 310,
-   "matches": 310,
+   "open_jobs": 307,
+   "matches": 307,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }

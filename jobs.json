@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-05",
-    "found": 4,
-    "note": "4 new roles (posted Dec 4; only 4 eligible summer-2027 master's-OK ML/DS roles found) · 0 to browse · no new reports · 4 checked, none closed. Problem: NVIDIA, GM, Parsons, Keysight pages returned empty/403, so those rely on Simplify term data."
+    "date": "2026-12-06",
+    "found": 2,
+    "note": "2 new roles (posted Dec 4–5; only 2 clearly eligible summer-2027 master's-OK ML/DS roles verified) · 0 to browse · no new reports · 6 checked, none closed. Problem: Keysight, Sony, Travelers pages returned 403/empty so those were left out as term unverified; discovery searches found nothing new."
   },
   "jobs": [
     {
@@ -2370,6 +2370,32 @@
       "found": "2026-12-05",
       "category": "tech",
       "posted": "2026-12-04"
+    },
+    {
+      "id": "seven-research-mle-intern-2027",
+      "company": "Seven Research",
+      "title": "Machine Learning Engineer Intern",
+      "location": "New York, NY",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
+      "fit": "good",
+      "why": "Summer 2027 role in NYC, open to master's students, building training infrastructure for ML research (distributed training, throughput, large-scale data). Your PyTorch work and the 14M-row XGBoost pipeline fit the scale side; the infra focus is a gap versus your modeling projects.",
+      "found": "2026-12-06",
+      "posted": "2026-12-05",
+      "category": "finance"
+    },
+    {
+      "id": "tiktok-search-model-data-project-intern-2027",
+      "company": "TikTok",
+      "title": "Product Operations Project Intern - Search Model Data",
+      "location": "San Jose, CA",
+      "source": "Company site",
+      "url": "https://lifeattiktok.com/search/7715241627905100037",
+      "fit": "stretch",
+      "why": "Summer 2027 role for graduate students, centered on designing and running AI agent evaluations and curating eval data. It echoes your few-shot prompting and retrieval accuracy measurement at UCI, but it is more evaluation/ops than modeling.",
+      "found": "2026-12-06",
+      "posted": "2026-12-04",
+      "category": "tech"
     }
   ],
   "browse": [
