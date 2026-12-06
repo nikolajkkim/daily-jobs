@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:20+00:00",
+ "generated": "2026-12-06T17:26+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
   {
@@ -12,25 +12,6 @@
     "Summer 2027"
    ],
    "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06"
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "location": "NYC",
-   "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
-   "posted": "2026-12-05",
-   "company": "Seven Research",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-05",
@@ -62,23 +43,6 @@
    ],
    "degrees": [
     "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06"
-  },
-  {
-   "title": "Product Operations Project Intern - Search Model Data",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7715241627905100037",
-   "posted": "2026-12-04",
-   "company": "TikTok",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
     "Master's"
    ],
    "category": "tech",

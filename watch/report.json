@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:20+00:00",
+ "generated": "2026-12-06T17:26+00:00",
  "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
@@ -19,7 +19,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "open_jobs": 846,
+   "open_jobs": 845,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "databricks"
@@ -47,7 +47,7 @@
   },
   "DoorDash": {
    "status": "ok",
-   "open_jobs": 401,
+   "open_jobs": 402,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "doordashusa"
@@ -103,14 +103,14 @@
   },
   "Cloudflare": {
    "status": "ok",
-   "open_jobs": 539,
+   "open_jobs": 540,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "cloudflare"
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 291,
+   "open_jobs": 297,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
@@ -450,7 +450,7 @@
   "Capital One": {
    "status": "ok",
    "open_jobs": 60,
-   "matches": 1,
+   "matches": 0,
    "ats": "workday",
    "slug": "capitalone"
   },
@@ -480,7 +480,7 @@
   },
   "Roblox": {
    "status": "ok",
-   "open_jobs": 257,
+   "open_jobs": 259,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "roblox"
@@ -602,8 +602,8 @@
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 307,
-   "matches": 307,
+   "open_jobs": 306,
+   "matches": 306,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }
