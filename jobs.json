@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-06",
-    "found": 2,
-    "note": "2 new roles (posted Dec 4–5; only 2 clearly eligible summer-2027 master's-OK ML/DS roles verified) · 0 to browse · no new reports · 6 checked, none closed. Problem: Keysight, Sony, Travelers pages returned 403/empty so those were left out as term unverified; discovery searches found nothing new."
+    "date": "2026-12-07",
+    "found": 1,
+    "note": "1 new role (Solventum, posted Dec 6; only one verifiable Summer 2027 master's-eligible DS/ML role in the feeds) · 0 to browse · no new reports · IMC and EA checked, both open. Problem: most Workday/Meta/Keysight pages returned empty or 403 so RTX, KLA, Intuitive, T-Mobile, Breeze, Travelers were left out as term unverified; only 2 of 6 closure checks completed; discovery searches found nothing new."
   },
   "jobs": [
     {
@@ -2395,6 +2395,19 @@
       "why": "Summer 2027 role for graduate students, centered on designing and running AI agent evaluations and curating eval data. It echoes your few-shot prompting and retrieval accuracy measurement at UCI, but it is more evaluation/ops than modeling.",
       "found": "2026-12-06",
       "posted": "2026-12-04",
+      "category": "tech"
+    },
+    {
+      "id": "solventum-data-science-intern-2027",
+      "company": "Solventum",
+      "title": "Data Science Intern",
+      "location": "Eagan, MN",
+      "source": "Workday",
+      "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
+      "fit": "good",
+      "why": "Summer 2027 data science internship that accepts master's students (per the Simplify listing); your XGBoost and scikit-learn work on 14M+ IoT readings maps well. Catch: it's in Minnesota rather than NYC/California, and the Workday page wouldn't load for me, so check that it's still open and the term before applying.",
+      "found": "2026-12-07",
+      "posted": "2026-12-06",
       "category": "tech"
     }
   ],

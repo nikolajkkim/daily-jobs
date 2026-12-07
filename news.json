@@ -1,75 +1,68 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks head into Fed week still shaky after the AI selloff",
-      "note": "As of Thursday's close the S&P 500 was about 5% below its Oct. 6 record but up 8% for 2026, after a correction last month. Reuters says AI doubts and rate-hike risk keep the market fragile, with Broadcom's earnings Wednesday as an AI test.",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets",
-      "source": "Reuters via Kitco"
+      "headline": "Chip-led selloff wipes out the week's gains on Friday",
+      "note": "The S&P 500 fell about 1.5% to 7,297.07, the Nasdaq 100 fell 2.6% and the Dow fell about 0.7%. Nvidia and other chip stocks led the drop, along with a weak jobs report and reports that OpenAI missed internal sales goals.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN",
+      "source": "Stocktwits"
     },
     {
       "tag": "Economy",
-      "headline": "Fed is expected to raise rates this week",
-      "note": "CME FedWatch showed a quarter-point hike as nearly certain for Wednesday's decision, with rates now at 3.75%-4%. October core PCE inflation ran 3.3%, well above the 2% target. Investors will watch the dot plot and Fed Chair Kevin Warsh's press conference; CPI comes Thursday.",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets",
-      "source": "Reuters via Kitco"
+      "headline": "US lost 6,000 jobs in November, but unemployment dipped to 4%",
+      "note": "Economists expected a gain of about 90,000, and September and October were revised down by 78,000 combined. Wage growth was 3% over the past year. A weak labor market matters for anyone entering the job market.",
+      "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026",
+      "source": "Fox Business"
+    },
+    {
+      "tag": "Economy",
+      "headline": "Fed still expected to hike rates this week despite the jobs miss",
+      "note": "CME FedWatch put the odds of a quarter-point hike at 96.9%, which would move the target range to 4%-4.25%. Citi's chief US economist said weak jobs data alone may not stop the Fed because inflation is above target.",
+      "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026",
+      "source": "Fox Business"
     },
     {
       "tag": "Chips",
-      "headline": "Jensen Huang grilled by Congress over Megaspeed and chip smuggling",
-      "note": "Huang was questioned for hours by House committees and then the Senate Banking Committee about sales to Megaspeed and a former executive there. Export-control scrutiny of Nvidia is a major risk factor for the AI chip trade.",
-      "url": "https://axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
-      "source": "Axios"
+      "headline": "Nvidia reportedly delays its quarterly 10-Q filing; chip stocks sink",
+      "note": "An official indicated after hours Friday that Nvidia would miss the filing deadline. Semiconductor ETFs fell about 6% as Nvidia, Micron, Broadcom and AMD led the decline. CBS also reported that a Southeast Asian Nvidia distributor is partly Chinese state-owned.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN",
+      "source": "Stocktwits"
     },
     {
       "tag": "AI",
-      "headline": "Perplexity details a two-week autonomous AI agent attack",
-      "note": "Perplexity says an AI agent probed its systems for Amazon Bedrock credentials, peaking at about 48,000 requests in 13 minutes on Nov. 2, and that its controls blocked it. It's an early real-world example of attackers using agents, relevant to anyone building ML systems.",
-      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "source": "BleepingComputer"
+      "headline": "Reports say OpenAI missed internal sales projections",
+      "note": "The reports added to worries about how much money AI spending will return and hit AI-linked stocks Friday. Funding and revenue pressure at the big labs can affect hiring and projects in the field.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN",
+      "source": "Stocktwits"
     },
     {
       "tag": "AI",
-      "headline": "Claude Opus 5.5 tops Berkeley's FrontierCS 2 benchmark",
-      "note": "It beat the original papers' solutions on 28 of 48 tasks, ahead of two Gemini 4 models at 26 each. Benchmarks like this show where models stand on hard algorithmic and systems problems.",
-      "url": "https://aiweekly.co/alerts/claude-opus-55-tops-berkeleys-frontiercs-2-at-28-of-48",
-      "source": "AI Weekly"
+      "headline": "Anthropic's market value reportedly passes Tesla's at about $1.7 trillion",
+      "note": "Stocktwits listed Anthropic at about $1.7 trillion versus Tesla at about $1.62 trillion. It shows how much value investors are putting on AI model companies.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN",
+      "source": "Stocktwits"
     },
     {
       "tag": "Tech",
-      "headline": "AWS and Anthropic offer Claude on-premises",
-      "note": "Claude will be available inside customers' own data centers via AWS AI Factories and Bedrock. It targets companies that can't send sensitive data to the cloud, which is a big market for applied ML.",
-      "url": "https://aiweekly.co/alerts/aws-anthropic-put-claude-on-prem-via-ai-factories-and-bedrock",
-      "source": "AI Weekly"
-    },
-    {
-      "tag": "Tech",
-      "headline": "Big AI labs back a fast move to post-quantum cryptography",
-      "note": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others backed a US government call to adopt NIST post-quantum standards quickly. Security is becoming a bigger part of the AI conversation.",
-      "url": "https://aiweekly.co/alerts/no-longer-a-drill-openai-anthropic-and-microsoft-call-for-urgent-switch-to",
-      "source": "AI Weekly"
-    },
-    {
-      "tag": "AI",
-      "headline": "Sanders calls AI a \"national emergency\" and proposes a pause",
-      "note": "In a Dec. 2 Senate speech he proposed a legislative pause on advanced AI. Reuters also flagged possible AI regulation once Democrats lead Congress in January, which could shape the industry you're entering.",
-      "url": "https://aiweekly.co/alerts/bernie-sanders-declares-ai-national-emergency-in-us-senate-speech",
-      "source": "AI Weekly"
+      "headline": "NSA and big tech urge faster move to post-quantum cryptography; Bitcoin falls",
+      "note": "Bitcoin dropped to its lowest level since early 2024 after the push to adopt quantum-resistant security faster. Security upgrades are becoming a bigger part of tech work.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN",
+      "source": "Stocktwits"
     },
     {
       "tag": "Jobs",
-      "headline": "Data and analytics job postings are holding up better than the broader market",
-      "note": "Indeed's data and analytics postings index was 61.8 on Oct. 30, up from 59.4 a year earlier, even as tech layoffs continue. Statistics and ML remain the most requested skills in data science postings.",
+      "headline": "Data and analytics postings were holding up better than the broader tech market",
+      "note": "Indeed's data and analytics postings index was 61.8 on Oct. 30, up from 59.4 a year earlier. That was before November's job losses, so watch whether it holds up.",
       "url": "https://www.interviewquery.com/p/data-science-job-market-2026",
       "source": "Interview Query"
     }
   ],
   "learn": {
-    "n": 55,
-    "term": "The dot plot",
-    "explain": "Four times a year, each Fed policymaker anonymously marks where they think the interest rate should be at the end of the next few years. Plotted together, the dots form the dot plot. It isn't a promise, but it hints at the Fed's plans. This week investors expect the dots to show about two rate hikes in 2027; more than that would be read as hawkish and could hit stocks.",
-    "try": "Search for the Fed's 'Summary of Economic Projections' and look at the latest dot plot chart."
+    "n": 56,
+    "term": "10-Q and 10-K filings",
+    "explain": "Public companies in the US must file reports with the SEC. A 10-Q covers each of the first three quarters, and a 10-K is the audited annual report. They contain the full financial statements, risks and legal issues, and are more detailed than the earnings press release. Filing late is unusual and investors tend to read it as a warning sign. Nvidia reportedly delaying its 10-Q is why traders paid attention on Friday.",
+    "try": "Go to sec.gov's EDGAR search and open the latest 10-Q for a company you know, then read the 'Risk Factors' section."
   },
   "learned": [
     "Earnings season and EPS",
@@ -126,6 +119,7 @@
     "Seed round (startup funding stages)",
     "Annual run rate (ARR)",
     "Labor force participation rate",
-    "The dot plot"
+    "The dot plot",
+    "10-Q and 10-K filings"
   ]
 }

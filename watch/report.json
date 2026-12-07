@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-06T17:26+00:00",
- "feeds_ok": 82,
+ "generated": "2026-12-07T10:20+00:00",
+ "feeds_ok": 83,
  "feeds_total": 88,
  "companies": {
   "Anthropic": {
    "status": "ok",
-   "open_jobs": 667,
+   "open_jobs": 668,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "anthropic"
@@ -19,21 +19,21 @@
   },
   "Databricks": {
    "status": "ok",
-   "open_jobs": 845,
+   "open_jobs": 844,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "databricks"
   },
   "Stripe": {
    "status": "ok",
-   "open_jobs": 750,
+   "open_jobs": 751,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "stripe"
   },
   "Airbnb": {
    "status": "ok",
-   "open_jobs": 191,
+   "open_jobs": 192,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "airbnb"
@@ -96,7 +96,7 @@
   },
   "Datadog": {
    "status": "ok",
-   "open_jobs": 392,
+   "open_jobs": 391,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "datadog"
@@ -110,14 +110,14 @@
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 297,
+   "open_jobs": 299,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
   },
   "MongoDB": {
    "status": "ok",
-   "open_jobs": 432,
+   "open_jobs": 433,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "mongodb"
@@ -138,7 +138,7 @@
   },
   "Brex": {
    "status": "ok",
-   "open_jobs": 260,
+   "open_jobs": 258,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "brex"
@@ -166,7 +166,7 @@
   },
   "Toast": {
    "status": "ok",
-   "open_jobs": 294,
+   "open_jobs": 290,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "toast"
@@ -222,7 +222,7 @@
   },
   "Anduril": {
    "status": "ok",
-   "open_jobs": 2603,
+   "open_jobs": 2600,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "andurilindustries"
@@ -243,7 +243,7 @@
   },
   "OpenAI": {
    "status": "ok",
-   "open_jobs": 884,
+   "open_jobs": 886,
    "matches": 0,
    "ats": "ashby",
    "slug": "openai"
@@ -257,7 +257,7 @@
   },
   "Perplexity": {
    "status": "ok",
-   "open_jobs": 143,
+   "open_jobs": 142,
    "matches": 0,
    "ats": "ashby",
    "slug": "perplexity"
@@ -276,21 +276,21 @@
   },
   "Harvey": {
    "status": "ok",
-   "open_jobs": 366,
+   "open_jobs": 368,
    "matches": 0,
    "ats": "ashby",
    "slug": "harvey"
   },
   "Cohere": {
    "status": "ok",
-   "open_jobs": 113,
+   "open_jobs": 112,
    "matches": 0,
    "ats": "ashby",
    "slug": "cohere"
   },
   "ElevenLabs": {
    "status": "ok",
-   "open_jobs": 95,
+   "open_jobs": 93,
    "matches": 0,
    "ats": "ashby",
    "slug": "elevenlabs"
@@ -304,7 +304,7 @@
   },
   "Replit": {
    "status": "ok",
-   "open_jobs": 38,
+   "open_jobs": 36,
    "matches": 0,
    "ats": "ashby",
    "slug": "replit"
@@ -332,7 +332,7 @@
   },
   "Spotify": {
    "status": "ok",
-   "open_jobs": 110,
+   "open_jobs": 109,
    "matches": 0,
    "ats": "lever",
    "slug": "spotify"
@@ -353,21 +353,21 @@
   },
   "IMC Trading": {
    "status": "ok",
-   "open_jobs": 142,
+   "open_jobs": 143,
    "matches": 2,
    "ats": "greenhouse",
    "slug": "imc"
   },
   "Point72": {
    "status": "ok",
-   "open_jobs": 206,
+   "open_jobs": 207,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "point72"
   },
   "Jump Trading": {
    "status": "ok",
-   "open_jobs": 80,
+   "open_jobs": 79,
    "matches": 4,
    "ats": "greenhouse",
    "slug": "jumptrading"
@@ -381,7 +381,7 @@
   },
   "DRW": {
    "status": "ok",
-   "open_jobs": 148,
+   "open_jobs": 149,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "drweng"
@@ -450,7 +450,7 @@
   "Capital One": {
    "status": "ok",
    "open_jobs": 60,
-   "matches": 0,
+   "matches": 1,
    "ats": "workday",
    "slug": "capitalone"
   },
@@ -460,13 +460,15 @@
    "slug": "blackrock"
   },
   "Morgan Stanley": {
-   "status": "http 429",
+   "status": "ok",
+   "open_jobs": 55,
+   "matches": 0,
    "ats": "workday",
    "slug": "ms"
   },
   "Riot Games": {
    "status": "ok",
-   "open_jobs": 193,
+   "open_jobs": 191,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "riotgames"
@@ -602,8 +604,8 @@
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 306,
-   "matches": 306,
+   "open_jobs": 290,
+   "matches": 290,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }

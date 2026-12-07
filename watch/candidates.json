@@ -1,7 +1,43 @@
 {
- "generated": "2026-12-06T17:26+00:00",
+ "generated": "2026-12-07T10:20+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
+  {
+   "title": "Data Science Intern",
+   "location": "Eagan, MN",
+   "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
+   "posted": "2026-12-06",
+   "company": "Solventum",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "Statistics & Data Analytics Intern",
+   "location": "East Hartford, CT",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
+   "posted": "2026-12-06",
+   "company": "RTX",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
+  },
   {
    "title": "Operations Technical Data Intern",
    "location": "Everett, WA",
@@ -15,109 +51,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06"
-  },
-  {
-   "title": "Data Analytics Intern",
-   "location": "Atlanta, GA",
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413",
-   "posted": "2026-12-04",
-   "company": "Jones Lang LaSalle",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06"
-  },
-  {
-   "title": "Data Governance Intern",
-   "location": "Atlanta, GA",
-   "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042",
-   "posted": "2026-12-04",
-   "company": "RaceTrac",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06"
-  },
-  {
-   "title": "Data Governance Intern",
-   "location": "NYC",
-   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894",
-   "posted": "2026-12-04",
-   "company": "Lazard",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06"
-  },
-  {
-   "title": "Software Engineering AI & Data Intelligence Intern",
-   "location": "Bellevue, WA",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
-   "posted": "2026-12-04",
-   "company": "T-Mobile",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06"
-  },
-  {
-   "title": "Data Intern",
-   "location": "Charlotte, NC",
-   "url": "https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false",
-   "posted": "2026-12-04",
-   "company": "Skanska",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06"
-  },
-  {
-   "title": "Data Engineer Intern - Data Engineering",
-   "location": "Atlanta, GA",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289",
-   "posted": "2026-12-04",
-   "company": "Honeywell",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   }
  ]
 }

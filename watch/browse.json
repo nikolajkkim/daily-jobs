@@ -1,6 +1,28 @@
 {
- "generated": "2026-12-06T17:26+00:00",
+ "generated": "2026-12-07T10:20+00:00",
  "jobs": [
+  {
+   "id": "w-40fe5d1f9ff9",
+   "company": "Solventum",
+   "title": "Data Science Intern",
+   "location": "Eagan, MN",
+   "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-06",
+   "found": "2026-12-07"
+  },
+  {
+   "id": "w-3955326419fc",
+   "company": "RTX",
+   "title": "Statistics & Data Analytics Intern",
+   "location": "East Hartford, CT",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-06",
+   "found": "2026-12-07"
+  },
   {
    "id": "w-7a18dbacb5d6",
    "company": "TerraPower",
@@ -1443,17 +1465,6 @@
    "found": "2026-11-10"
   },
   {
-   "id": "w-ca829f366b59",
-   "company": "AstraZeneca",
-   "title": "Network Planning & Data Analytics Intern",
-   "location": "Tarzana, LA",
-   "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Tarzana--CA/Network-Planning---Data-Analytics-Intern_R-263845",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-09",
-   "found": "2026-11-10"
-  },
-  {
    "id": "w-2f5f80e2a2a9",
    "company": "Meta",
    "title": "Research Scientist Intern - Computational Photography & Computer Vision",
@@ -1672,6 +1683,28 @@
    "category": "tech",
    "posted": "2026-11-05",
    "found": "2026-11-06"
+  },
+  {
+   "id": "w-20466d92237a",
+   "company": "PayPal",
+   "title": "Data Scientist Intern",
+   "location": "San Jose, CA",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-05",
+   "found": "2026-11-29"
+  },
+  {
+   "id": "w-349abe72c22c",
+   "company": "PayPal",
+   "title": "Machine Learning Engineer Intern",
+   "location": "San Jose, CA",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-05",
+   "found": "2026-11-29"
   },
   {
    "id": "w-dca91bbe777d",
@@ -2158,17 +2191,6 @@
    "found": "2026-10-26"
   },
   {
-   "id": "w-708aece8fcb9",
-   "company": "Amazon",
-   "title": "Data Science Intern",
-   "location": "Seattle, WA",
-   "url": "https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-23",
-   "found": "2026-10-23"
-  },
-  {
    "id": "w-24948c71f671",
    "company": "Robert Bosch Venture Capital",
    "title": "Agentic AI Intern",
@@ -2224,17 +2246,6 @@
    "found": "2026-10-24"
   },
   {
-   "id": "w-c5495087af03",
-   "company": "KLA Corporation",
-   "title": "Software Engineer Intern - AI/ML for Diagnostics & Calibration",
-   "location": "Milpitas, CA",
-   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-23",
-   "found": "2026-10-24"
-  },
-  {
    "id": "w-a3bc75ab7de0",
    "company": "Meta",
    "title": "Research Scientist Intern - AI Core Machine Learning",
@@ -2257,17 +2268,6 @@
    "found": "2026-10-24"
   },
   {
-   "id": "w-8661fc8291bc",
-   "company": "Scout AI",
-   "title": "AI Engineer Intern - Fury Team",
-   "location": "Sunnyvale, CA",
-   "url": "https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99/application?embed=true",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-23",
-   "found": "2026-10-28"
-  },
-  {
    "id": "w-592c305346a7",
    "company": "Intercontinental Exchange",
    "title": "Quantitative Financial Analytics Intern",
@@ -2277,105 +2277,6 @@
    "category": "finance",
    "posted": "2026-10-23",
    "found": "2026-10-31"
-  },
-  {
-   "id": "w-fd4e569b7bd9",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Central Applied Science",
-   "location": "Menlo Park, CA / NYC",
-   "url": "https://www.metacareers.com/jobs/1582569213186235",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-22",
-   "found": "2026-10-23"
-  },
-  {
-   "id": "w-8b04cb9ba1a7",
-   "company": "OpenSesame",
-   "title": "AI Product Builder Intern",
-   "location": "Austin, TX",
-   "url": "https://boards.greenhouse.io/opensesame/jobs/8313424",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-22",
-   "found": "2026-10-23"
-  },
-  {
-   "id": "w-c097cd9a0277",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Feed Recommendations",
-   "location": "Bellevue, WA",
-   "url": "https://www.metacareers.com/jobs/29044546168568671",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-22",
-   "found": "2026-10-23"
-  },
-  {
-   "id": "w-cbc35b19900f",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Physical Engineering AI",
-   "location": "Seattle, WA / NYC",
-   "url": "https://www.metacareers.com/jobs/1081255008061721",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-22",
-   "found": "2026-10-23"
-  },
-  {
-   "id": "w-0ad5436df018",
-   "company": "Meta",
-   "title": "Research Scientist Intern - AI Alignment",
-   "location": "Boston, MA / Seattle, WA / Menlo Park, CA / NYC",
-   "url": "https://www.metacareers.com/jobs/2356892281747003",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-22",
-   "found": "2026-10-23"
-  },
-  {
-   "id": "w-d6837b1c9468",
-   "company": "Databricks",
-   "title": "Data Science Intern",
-   "location": "Mountain View, CA",
-   "url": "https://boards.greenhouse.io/embed/job_app?token=6866538002",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-22",
-   "found": "2026-10-23"
-  },
-  {
-   "id": "w-de64ee73d242",
-   "company": "Meta",
-   "title": "Research Scientist Intern - FAIR - Multimodal Foundations",
-   "location": "Boston, MA / Menlo Park, CA / NYC / Bellevue, WA",
-   "url": "https://www.metacareers.com/jobs/2322361288548512",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-22",
-   "found": "2026-10-24"
-  },
-  {
-   "id": "w-11c8c0896849",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Multi-Agent Systems and Memory",
-   "location": "Seattle, WA / NYC / Bellevue, WA",
-   "url": "https://www.metacareers.com/jobs/2615214025585454",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-22",
-   "found": "2026-10-24"
-  },
-  {
-   "id": "w-e04ba20c820e",
-   "company": "Constellation Energy",
-   "title": "Data & Digital Transformation Intern - Geysers",
-   "location": "Middletown, CA",
-   "url": "https://jobs.constellationenergy.com/jobs/140352?icims=1&lang=en-us",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-22",
-   "found": "2026-11-05"
   }
  ]
 }
