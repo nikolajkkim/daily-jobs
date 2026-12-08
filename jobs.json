@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-07",
-    "found": 1,
-    "note": "1 new role (Solventum, posted Dec 6; only one verifiable Summer 2027 master's-eligible DS/ML role in the feeds) · 0 to browse · no new reports · IMC and EA checked, both open. Problem: most Workday/Meta/Keysight pages returned empty or 403 so RTX, KLA, Intuitive, T-Mobile, Breeze, Travelers were left out as term unverified; only 2 of 6 closure checks completed; discovery searches found nothing new."
+    "date": "2026-12-08",
+    "found": 5,
+    "note": "5 new roles (posted Dec 4–7; only Bosch and Synopsys pages loaded, BMS/UL/AeroVironment rely on feed term/degree data) · 0 to browse · no new reports (all 21 already handled). Problem: Workday/Keysight/Sony/Staples fetches returned empty or 403, no closure checks run, and discovery searches found nothing verifiable."
   },
   "jobs": [
     {
@@ -2409,6 +2409,71 @@
       "found": "2026-12-07",
       "posted": "2026-12-06",
       "category": "tech"
+    },
+    {
+      "id": "bosch-ai-embedded-system-intern-2027",
+      "company": "Robert Bosch Research",
+      "title": "AI for Embedded System Intern",
+      "location": "Pittsburgh, PA",
+      "source": "SmartRecruiters",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165828909",
+      "fit": "good",
+      "why": "Summer 2027 is one of the accepted terms (spring/summer/fall), and it targets MS students with ML and LLM experience in Python. Your LLaMA retrieval pipeline and PyTorch work fit; the embedded/automotive side is a gap.",
+      "found": "2026-12-08",
+      "category": "tech",
+      "posted": "2026-12-07"
+    },
+    {
+      "id": "synopsys-ai-fpga-rd-intern-2027",
+      "company": "Synopsys",
+      "title": "R&D Intern - AI-Driven FPGA",
+      "location": "Sunnyvale, CA",
+      "source": "Company site",
+      "url": "https://synopsys.avature.net/careers/JobDetail/20005",
+      "fit": "stretch",
+      "why": "Summer 2027 (May start), master's-only, 3 months in Sunnyvale. It wants graph algorithms, C++ and EDA basics, which you lack, but the hands-on AI-agent angle matches your LLM work.",
+      "found": "2026-12-08",
+      "category": "tech",
+      "posted": "2026-12-04"
+    },
+    {
+      "id": "bms-ds-pharmacometric-intern-2027",
+      "company": "Bristol Myers Squibb",
+      "title": "Data Science Intern - Data Science - Pharmacometric Programming",
+      "location": "Cambridge, MA / Princeton, NJ",
+      "source": "Workday",
+      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303",
+      "fit": "good",
+      "why": "Summer 2027, master's-eligible per the listing feed. Your GAMs/LASSO modeling from the NSF fellowship and R/Python stats carry over; the pharmacometrics domain is new. The page wouldn't load for me, so confirm the term when you apply.",
+      "found": "2026-12-08",
+      "category": "tech",
+      "posted": "2026-12-07"
+    },
+    {
+      "id": "ul-data-science-intern-fsri-2027",
+      "company": "Underwriters Laboratories",
+      "title": "Data Science Intern - Fire Safety Research Institute",
+      "location": "Remote (USA)",
+      "source": "Workday",
+      "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
+      "fit": "good",
+      "why": "Summer 2027 in the title, open to master's students and remote. Your damage-risk modeling for bridges and XGBoost leak-risk work map well onto safety-risk data science. The page wouldn't load for me, so check details when you apply.",
+      "found": "2026-12-08",
+      "category": "tech",
+      "posted": "2026-12-07"
+    },
+    {
+      "id": "aerovironment-data-analytics-genai-intern-simi-valley-2027",
+      "company": "AeroVironment",
+      "title": "Data Analytics and Generative AI Intern",
+      "location": "Simi Valley, CA",
+      "source": "Workday",
+      "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
+      "fit": "good",
+      "why": "Summer 2027, bachelor's and master's accepted, in California. Your LLM retrieval pipeline and Pandas/SQL work fit the GenAI side; it's defense-industry, so check any citizenship requirement. Page not verified by me.",
+      "found": "2026-12-08",
+      "category": "tech",
+      "posted": "2026-12-07"
     }
   ],
   "browse": [

@@ -1,7 +1,61 @@
 {
- "generated": "2026-12-07T22:06+00:00",
+ "generated": "2026-12-08T10:20+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
+  {
+   "title": "R&D Intern - AI-Driven FPGA",
+   "location": "Sunnyvale, CA",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20005",
+   "posted": "2026-12-08",
+   "company": "Synopsys",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion",
+   "location": "Palo Alto, CA",
+   "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply",
+   "posted": "2026-12-08",
+   "company": "Woven",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Generative AI Software Engineer Intern",
+   "location": "San Jose, CA",
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+   "posted": "2026-12-08",
+   "company": "Samsung",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
   {
    "title": "Software Engineer Intern, AI Enablement (USA)",
    "location": "San Francisco, CA, US; Seattle, WA, US",
@@ -11,7 +65,7 @@
    "category": "tech",
    "ats": "greenhouse",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-08"
   },
   {
    "title": "AI and Machine Learning Engineering Intern - Multiple Teams",
@@ -30,7 +84,233 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Embodied AI Intern - Advanced Manufacturing",
+   "location": "Seattle, WA",
+   "url": "https://www.metacareers.com/jobs/1788979895518004",
+   "posted": "2026-12-07",
+   "company": "Meta",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Groundwater Quality Data & Visualization Intern",
+   "location": "Raleigh, NC",
+   "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687",
+   "posted": "2026-12-07",
+   "company": "State of North Carolina",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "AI for Embedded System Intern",
+   "location": "Pittsburgh, PA",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165828909",
+   "posted": "2026-12-07",
+   "company": "Robert Bosch Venture Capital",
+   "terms": [
+    "Spring 2027",
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Computer Vision Engineer Intern",
+   "location": "Sunnyvale, CA",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
+   "posted": "2026-12-07",
+   "company": "Intuitive Surgical",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Insights & Analytics Intern",
+   "location": "Santa Fe Springs, CA",
+   "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Manual/job/USA-California-Santa-Fe-Springs-90670/Intern--Insights---Analytics_R203969-2",
+   "posted": "2026-12-07",
+   "company": "Maersk",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Research Scientist Intern - Multiple Teams",
+   "location": "Santa Clara, CA",
+   "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002",
+   "posted": "2026-12-07",
+   "company": "XPENG Motors",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Data Analytics and GenAI Intern",
+   "location": "Albuquerque, NM",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515",
+   "posted": "2026-12-07",
+   "company": "AeroVironment",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Data Analytics and Generative AI Intern",
+   "location": "Simi Valley, CA",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
+   "posted": "2026-12-07",
+   "company": "AeroVironment",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Product Management Intern - AI Experiences Team",
+   "location": "Bellevue, WA",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673",
+   "posted": "2026-12-07",
+   "company": "Smartsheet",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Deep Learning & Foundation Models for Drug Discovery Intern",
+   "location": "Cambridge, MA",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297",
+   "posted": "2026-12-07",
+   "company": "Bristol Myers Squibb",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Data Science Intern - Data Science - Pharmacometric Programming",
+   "location": "Cambridge, MA / Princeton, NJ",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303",
+   "posted": "2026-12-07",
+   "company": "Bristol Myers Squibb",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Data Science Intern",
+   "location": "Remote in USA",
+   "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
+   "posted": "2026-12-07",
+   "company": "Underwriters Laboratories",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Spatial Omics Data Platform & AI Agents Intern",
+   "location": "Cambridge, MA / Princeton, NJ",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335",
+   "posted": "2026-12-07",
+   "company": "Bristol Myers Squibb",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
   },
   {
    "title": "Statistics & Data Analytics Intern",
@@ -48,22 +328,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07"
-  },
-  {
-   "title": "Operations Technical Data Intern",
-   "location": "Everett, WA",
-   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009",
-   "posted": "2026-12-05",
-   "company": "TerraPower",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-08"
   }
  ]
 }

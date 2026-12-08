@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Chip-led selloff wipes out the week's gains on Friday",
-      "note": "The S&P 500 fell about 1.5% to 7,297.07, the Nasdaq 100 fell 2.6% and the Dow fell about 0.7%. Nvidia and other chip stocks led the drop, along with a weak jobs report and reports that OpenAI missed internal sales goals.",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN",
-      "source": "Stocktwits"
+      "headline": "Nvidia and Tesla lead a second day of tech selling ahead of the Fed",
+      "note": "On Monday the Nasdaq closed about 1.5% lower, with the S&P 500 down roughly 1% and the Dow down about 0.7%, according to same-day reports. Nvidia and Tesla led the drop as traders waited for Wednesday's Fed decision.",
+      "url": "https://invezz.com/news/2026/12/07/nasdaq-closes-1-5-lower-as-nvidia-and-tesla-lead-selloff-ahead-of-fed-rate-decision/",
+      "source": "Invezz"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Nvidia falls again as its late 10-Q filing deadline nears",
+      "note": "Nvidia fell more than 5% Monday and has until Wednesday to file its quarterly report after citing 'material weaknesses' in internal controls. Reuters, as cited by Finimize, says it has lost about $2.5 trillion in market value since its October peak.",
+      "url": "https://finimize.com/content/nvidias-slide-kept-wall-street-on-edge-ahead-of-the-fed",
+      "source": "Finimize (citing Reuters)"
+    },
+    {
+      "tag": "Chips",
+      "headline": "How the Nvidia filing delay first surfaced",
+      "note": "Semafor reported Friday that Nvidia would delay its 10-Q, and the stock fell about 7% in pre-market trading from a $150.57 close. The reason wasn't known at the time, and the CFO had earlier said the filing was nearly done.",
+      "url": "https://investinglive.com/stocks/nvidia-shares-tumble-on-a-report-they-will-delay-10-q-filing/",
+      "source": "investingLive"
+    },
+    {
+      "tag": "Economy",
+      "headline": "Fed expected to raise rates a quarter point on Wednesday",
+      "note": "Markets broadly expect a 25-basis-point hike, and investors are watching for signs that rates stay higher for longer. Higher rates tend to hit growth and AI stocks hardest.",
+      "url": "https://finimize.com/content/nvidias-slide-kept-wall-street-on-edge-ahead-of-the-fed",
+      "source": "Finimize"
     },
     {
       "tag": "Economy",
       "headline": "US lost 6,000 jobs in November, but unemployment dipped to 4%",
-      "note": "Economists expected a gain of about 90,000, and September and October were revised down by 78,000 combined. Wage growth was 3% over the past year. A weak labor market matters for anyone entering the job market.",
+      "note": "Economists expected a gain of about 90,000, and September and October were revised down by 78,000 combined. A weak labor market matters for anyone entering the job market.",
       "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026",
       "source": "Fox Business"
     },
     {
-      "tag": "Economy",
-      "headline": "Fed still expected to hike rates this week despite the jobs miss",
-      "note": "CME FedWatch put the odds of a quarter-point hike at 96.9%, which would move the target range to 4%-4.25%. Citi's chief US economist said weak jobs data alone may not stop the Fed because inflation is above target.",
-      "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026",
-      "source": "Fox Business"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Nvidia reportedly delays its quarterly 10-Q filing; chip stocks sink",
-      "note": "An official indicated after hours Friday that Nvidia would miss the filing deadline. Semiconductor ETFs fell about 6% as Nvidia, Micron, Broadcom and AMD led the decline. CBS also reported that a Southeast Asian Nvidia distributor is partly Chinese state-owned.",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN",
-      "source": "Stocktwits"
+      "tag": "AI",
+      "headline": "NSA weighs tighter oversight of AI cryptography research",
+      "note": "Reuters reported that Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the NSA's request. Proposals include security clearances for researchers, and nothing is final yet.",
+      "url": "https://americanbazaaronline.com/2026/12/07/google-openai-and-anthropic-pause-ai-encryption-research-493973/",
+      "source": "American Bazaar (citing Reuters)"
     },
     {
       "tag": "AI",
-      "headline": "Reports say OpenAI missed internal sales projections",
-      "note": "The reports added to worries about how much money AI spending will return and hit AI-linked stocks Friday. Funding and revenue pressure at the big labs can affect hiring and projects in the field.",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN",
-      "source": "Stocktwits"
-    },
-    {
-      "tag": "AI",
-      "headline": "Anthropic's market value reportedly passes Tesla's at about $1.7 trillion",
-      "note": "Stocktwits listed Anthropic at about $1.7 trillion versus Tesla at about $1.62 trillion. It shows how much value investors are putting on AI model companies.",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN",
-      "source": "Stocktwits"
-    },
-    {
-      "tag": "Tech",
-      "headline": "NSA and big tech urge faster move to post-quantum cryptography; Bitcoin falls",
-      "note": "Bitcoin dropped to its lowest level since early 2024 after the push to adopt quantum-resistant security faster. Security upgrades are becoming a bigger part of tech work.",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN",
-      "source": "Stocktwits"
+      "headline": "OpenAI and Anthropic add safeguards against crypto attacks",
+      "note": "In a joint statement they said they are adding safeguards so models can't help build new attacks on widely used cryptography. They warned that US-only limits wouldn't stop other countries from making similar discoveries.",
+      "url": "https://americanbazaaronline.com/2026/12/07/google-openai-and-anthropic-pause-ai-encryption-research-493973/",
+      "source": "American Bazaar (citing Reuters)"
     },
     {
       "tag": "Jobs",
-      "headline": "Data and analytics postings were holding up better than the broader tech market",
-      "note": "Indeed's data and analytics postings index was 61.8 on Oct. 30, up from 59.4 a year earlier. That was before November's job losses, so watch whether it holds up.",
-      "url": "https://www.interviewquery.com/p/data-science-job-market-2026",
-      "source": "Interview Query"
+      "headline": "Dice: tech job postings reportedly fell sharply in November",
+      "note": "A Dice snapshot dated Dec 3 reportedly shows tech postings down 24% month over month after a small rise in October. It is a single monthly data point, so don't read too much into it, but it fits the soft labor market.",
+      "url": "https://www.dice.com/hiring/?p=999887351",
+      "source": "Dice"
     }
   ],
   "learn": {
-    "n": 56,
-    "term": "10-Q and 10-K filings",
-    "explain": "Public companies in the US must file reports with the SEC. A 10-Q covers each of the first three quarters, and a 10-K is the audited annual report. They contain the full financial statements, risks and legal issues, and are more detailed than the earnings press release. Filing late is unusual and investors tend to read it as a warning sign. Nvidia reportedly delaying its 10-Q is why traders paid attention on Friday.",
-    "try": "Go to sec.gov's EDGAR search and open the latest 10-Q for a company you know, then read the 'Risk Factors' section."
+    "n": 57,
+    "term": "Material weakness (internal controls)",
+    "explain": "Companies have internal controls, which are the checks that keep their financial numbers accurate. A 'material weakness' is a flaw serious enough that a significant error in the financial statements could go undetected. Companies must disclose it in filings like the 10-Q. It doesn't prove the numbers are wrong, but investors treat it as a red flag about reliability. Nvidia citing material weaknesses is a big part of why its stock has fallen this week.",
+    "try": "Search 'material weakness' on sec.gov EDGAR full-text search and read how one company described its fix."
   },
   "learned": [
     "Earnings season and EPS",
@@ -120,6 +120,7 @@
     "Annual run rate (ARR)",
     "Labor force participation rate",
     "The dot plot",
-    "10-Q and 10-K filings"
+    "10-Q and 10-K filings",
+    "Material weakness (internal controls)"
   ]
 }
