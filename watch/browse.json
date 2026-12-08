@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-08T10:20+00:00",
+ "generated": "2026-12-08T20:50+00:00",
  "jobs": [
   {
-   "id": "w-27f8e33f819c",
-   "company": "Synopsys",
-   "title": "R&D Intern - AI-Driven FPGA",
-   "location": "Sunnyvale, CA",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20005",
-   "source": "Simplify list",
+   "id": "w-6ef5d4f811d1",
+   "company": "Waymo",
+   "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+   "location": "Mountain View, California",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+   "source": "Greenhouse",
    "category": "tech",
    "posted": "2026-12-08",
    "found": "2026-12-08"
@@ -29,6 +29,50 @@
    "title": "Generative AI Software Engineer Intern",
    "location": "San Jose, CA",
    "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-08",
+   "found": "2026-12-08"
+  },
+  {
+   "id": "w-cb5555126fc0",
+   "company": "National Life",
+   "title": "Data Science Intern - Summer 2027",
+   "location": "Montpelier, VT / Addison, TX",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-08",
+   "found": "2026-12-08"
+  },
+  {
+   "id": "w-623c0ff306ca",
+   "company": "Innovative Defense Technologies",
+   "title": "AI Software Engineer Intern",
+   "location": "Mt Laurel Township, NJ / Arlington County, Arlington, VA",
+   "url": "https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-08",
+   "found": "2026-12-08"
+  },
+  {
+   "id": "w-a58ac82918e3",
+   "company": "Marmon Holdings",
+   "title": "ERP Data Reporting Intern",
+   "location": "Chicago, IL",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-08",
+   "found": "2026-12-08"
+  },
+  {
+   "id": "w-8ba32b92fb51",
+   "company": "Marmon Holdings",
+   "title": "AI Development Intern - Data Services",
+   "location": "Chicago, IL",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-08",
@@ -79,17 +123,6 @@
    "found": "2026-12-08"
   },
   {
-   "id": "w-2a86d860570a",
-   "company": "Robert Bosch Venture Capital",
-   "title": "AI for Embedded System Intern",
-   "location": "Pittsburgh, PA",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165828909",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-07",
-   "found": "2026-12-08"
-  },
-  {
    "id": "w-e90a9a2e6c5c",
    "company": "Intuitive Surgical",
    "title": "Computer Vision Engineer Intern",
@@ -134,17 +167,6 @@
    "found": "2026-12-08"
   },
   {
-   "id": "w-d25eb3770d26",
-   "company": "AeroVironment",
-   "title": "Data Analytics and Generative AI Intern",
-   "location": "Simi Valley, CA",
-   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-07",
-   "found": "2026-12-08"
-  },
-  {
    "id": "w-0a3d463c9059",
    "company": "Smartsheet",
    "title": "Product Management Intern - AI Experiences Team",
@@ -161,28 +183,6 @@
    "title": "Deep Learning & Foundation Models for Drug Discovery Intern",
    "location": "Cambridge, MA",
    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-07",
-   "found": "2026-12-08"
-  },
-  {
-   "id": "w-76dd08db9644",
-   "company": "Bristol Myers Squibb",
-   "title": "Data Science Intern - Data Science - Pharmacometric Programming",
-   "location": "Cambridge, MA / Princeton, NJ",
-   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-07",
-   "found": "2026-12-08"
-  },
-  {
-   "id": "w-737e14b5f443",
-   "company": "Underwriters Laboratories",
-   "title": "Data Science Intern",
-   "location": "Remote in USA",
-   "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-07",
@@ -1514,6 +1514,17 @@
    "title": "AI/ML Business Intelligence Development Intern",
    "location": "Bossier City, LA",
    "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Business-Intelligence-Development-Internship_RQ228935",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-10",
+   "found": "2026-11-11"
+  },
+  {
+   "id": "w-d4e5593131eb",
+   "company": "International",
+   "title": "Artificial Intelligence/Machine Learning Intern",
+   "location": "Lisle, IL",
+   "url": "https://careers.international.com/jobs/60456?icims=1&lang=en-us",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-11-10",

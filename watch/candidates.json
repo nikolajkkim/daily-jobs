@@ -1,21 +1,15 @@
 {
- "generated": "2026-12-08T10:20+00:00",
+ "generated": "2026-12-08T20:50+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
   {
-   "title": "R&D Intern - AI-Driven FPGA",
-   "location": "Sunnyvale, CA",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20005",
+   "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+   "location": "Mountain View, California",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
    "posted": "2026-12-08",
-   "company": "Synopsys",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's"
-   ],
+   "company": "Waymo",
    "category": "tech",
-   "ats": "simplify",
+   "ats": "greenhouse",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
@@ -50,6 +44,79 @@
     "Bachelor's",
     "Master's",
     "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "Data Science Intern - Summer 2027",
+   "location": "Montpelier, VT / Addison, TX",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009",
+   "posted": "2026-12-08",
+   "company": "National Life",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "AI Software Engineer Intern",
+   "location": "Mt Laurel Township, NJ / Arlington County, Arlington, VA",
+   "url": "https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq",
+   "posted": "2026-12-08",
+   "company": "Innovative Defense Technologies",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "ERP Data Reporting Intern",
+   "location": "Chicago, IL",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1",
+   "posted": "2026-12-08",
+   "company": "Marmon Holdings",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "AI Development Intern - Data Services",
+   "location": "Chicago, IL",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
+   "posted": "2026-12-08",
+   "company": "Marmon Holdings",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
    ],
    "category": "tech",
    "ats": "simplify",
@@ -111,26 +178,6 @@
     "Summer 2027"
    ],
    "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "title": "AI for Embedded System Intern",
-   "location": "Pittsburgh, PA",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165828909",
-   "posted": "2026-12-07",
-   "company": "Robert Bosch Venture Capital",
-   "terms": [
-    "Spring 2027",
-    "Summer 2027",
-    "Fall 2027"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
@@ -209,24 +256,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "title": "Data Analytics and Generative AI Intern",
-   "location": "Simi Valley, CA",
-   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
-   "posted": "2026-12-07",
-   "company": "AeroVironment",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
    "title": "Product Management Intern - AI Experiences Team",
    "location": "Bellevue, WA",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673",
@@ -253,41 +282,6 @@
    "degrees": [
     "Master's",
     "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "title": "Data Science Intern - Data Science - Pharmacometric Programming",
-   "location": "Cambridge, MA / Princeton, NJ",
-   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303",
-   "posted": "2026-12-07",
-   "company": "Bristol Myers Squibb",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "title": "Data Science Intern",
-   "location": "Remote in USA",
-   "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
-   "posted": "2026-12-07",
-   "company": "Underwriters Laboratories",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
    ],
    "category": "tech",
    "ats": "simplify",
