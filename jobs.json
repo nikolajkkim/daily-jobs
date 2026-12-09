@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "found": 5,
-    "note": "5 new roles (posted Dec 4–7; only Bosch and Synopsys pages loaded, BMS/UL/AeroVironment rely on feed term/degree data) · 0 to browse · no new reports (all 21 already handled). Problem: Workday/Keysight/Sony/Staples fetches returned empty or 403, no closure checks run, and discovery searches found nothing verifiable."
+    "note": "5 new roles (posted Dec 7–8; Absci relies on feed term data, page didn't load) · 0 to browse · no new reports · checked 6 old listings, none closed. Problem: golf and Ashby discovery searches found nothing verifiable; EA page was a search listing so couldn't be checked."
   },
   "jobs": [
     {
@@ -2474,6 +2474,71 @@
       "found": "2026-12-08",
       "category": "tech",
       "posted": "2026-12-07"
+    },
+    {
+      "id": "samsung-research-america-ml-ai-agent-security-intern-2027",
+      "company": "Samsung Research America",
+      "title": "Machine Learning Research Engineer Intern - AI Agent Security",
+      "location": "Mountain View, CA",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+      "fit": "strong",
+      "why": "Summer 2027 (May–Aug), MS/PhD. You'd fine-tune and use reinforcement learning to train a detector for collusion among on-device AI agents, which lines up with your PPO work and LLM pipeline. The posting favors first-author publications, so that's the gap.",
+      "found": "2026-12-09",
+      "posted": "2026-12-09",
+      "category": "tech"
+    },
+    {
+      "id": "waymo-ml-engineer-intern-bs-ms-2027",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+      "location": "Mountain View, CA",
+      "source": "Company site",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+      "fit": "strong",
+      "why": "Summer 2027, open to Master's students. Building data curation pipelines and post-training ML models, with RL and imitation learning preferred, fits your PPO quadcopter project. It asks for C++ and Python, and C++ is the gap.",
+      "found": "2026-12-09",
+      "posted": "2026-12-08",
+      "category": "tech"
+    },
+    {
+      "id": "absci-ai-research-intern-antibody-design-2027",
+      "company": "Absci",
+      "title": "AI Research Intern - Antibody Design",
+      "location": "New York, NY",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7",
+      "fit": "good",
+      "why": "Summer 2027 role in NYC (term from the feed; I couldn't load the page). Applied deep learning on protein data uses your PyTorch and Hugging Face skills. Biology is new for you.",
+      "found": "2026-12-09",
+      "posted": "2026-12-08",
+      "category": "tech"
+    },
+    {
+      "id": "lucid-motors-it-ai-engineering-intern-2027",
+      "company": "Lucid Motors",
+      "title": "IT AI Engineering Intern",
+      "location": "Newark, CA",
+      "source": "Company site",
+      "url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007",
+      "fit": "good",
+      "why": "Summer 2027, Master's students welcome. You'd build AI-agent features with knowledge-base retrieval and evaluation sets, which matches your LLaMA retrieval pipeline and few-shot prompting work. It leans toward software engineering.",
+      "found": "2026-12-09",
+      "posted": "2026-12-08",
+      "category": "tech"
+    },
+    {
+      "id": "intuitive-computer-vision-engineer-intern-2027",
+      "company": "Intuitive Surgical",
+      "title": "Computer Vision Engineer Intern",
+      "location": "Sunnyvale, CA",
+      "source": "SmartRecruiters",
+      "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
+      "fit": "stretch",
+      "why": "Summer 2027 (May/June start). Computer vision on endoscopic video with foundation and diffusion models. The posting targets PhD students, with Master's considered case by case, and you have no direct CV research, so it's a stretch. Your deep learning projects are the angle.",
+      "found": "2026-12-09",
+      "posted": "2026-12-07",
+      "category": "tech"
     }
   ],
   "browse": [

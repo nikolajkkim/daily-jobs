@@ -1,6 +1,28 @@
 {
- "generated": "2026-12-08T20:50+00:00",
+ "generated": "2026-12-09T10:20+00:00",
  "jobs": [
+  {
+   "id": "w-874d41e8b21b",
+   "company": "Samsung Research America",
+   "title": "Machine Learning Research Engineer Intern - AI Agent Security",
+   "location": "Mountain View, CA",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-09",
+   "found": "2026-12-09"
+  },
+  {
+   "id": "w-26b10fbb45c7",
+   "company": "EPRI",
+   "title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
+   "location": "Remote in USA / Charlotte, NC",
+   "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-09",
+   "found": "2026-12-09"
+  },
   {
    "id": "w-6ef5d4f811d1",
    "company": "Waymo",
@@ -79,6 +101,50 @@
    "found": "2026-12-08"
   },
   {
+   "id": "w-07bdcdf99856",
+   "company": "Lucid Motors",
+   "title": "IT AI Engineering Intern",
+   "location": "Newark, CA",
+   "url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-08",
+   "found": "2026-12-09"
+  },
+  {
+   "id": "w-8cf4cb82e308",
+   "company": "Leidos",
+   "title": "Data Engineer Intern",
+   "location": "Fort Belvoir, VA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-08",
+   "found": "2026-12-09"
+  },
+  {
+   "id": "w-6a64cc58676e",
+   "company": "Absci",
+   "title": "AI Research Intern - Antibody Design",
+   "location": "NYC",
+   "url": "https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-08",
+   "found": "2026-12-09"
+  },
+  {
+   "id": "w-1a6c7270fc8c",
+   "company": "GEICO",
+   "title": "TDP Software and AI Intern",
+   "location": "Palo Alto, CA / NYC / Bethesda, MD",
+   "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-08",
+   "found": "2026-12-09"
+  },
+  {
    "id": "w-426826ad25aa",
    "company": "Pinterest",
    "title": "Software Engineer Intern, AI Enablement (USA)",
@@ -112,33 +178,11 @@
    "found": "2026-12-08"
   },
   {
-   "id": "w-c5d7a0694e18",
-   "company": "State of North Carolina",
-   "title": "Groundwater Quality Data & Visualization Intern",
-   "location": "Raleigh, NC",
-   "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-07",
-   "found": "2026-12-08"
-  },
-  {
    "id": "w-e90a9a2e6c5c",
    "company": "Intuitive Surgical",
    "title": "Computer Vision Engineer Intern",
    "location": "Sunnyvale, CA",
    "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-07",
-   "found": "2026-12-08"
-  },
-  {
-   "id": "w-e5fd14d04f71",
-   "company": "Maersk",
-   "title": "Insights & Analytics Intern",
-   "location": "Santa Fe Springs, CA",
-   "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Manual/job/USA-California-Santa-Fe-Springs-90670/Intern--Insights---Analytics_R203969-2",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-07",
@@ -304,17 +348,6 @@
    "title": "Research Scientist Intern - Robotics Sim-to-Real Learning",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/2080894872740181",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-03",
-   "found": "2026-12-04"
-  },
-  {
-   "id": "w-eab737b1067e",
-   "company": "CME Group",
-   "title": "Data & Analytics Intern",
-   "location": "Chicago, IL",
-   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-03",
@@ -715,17 +748,6 @@
    "category": "tech",
    "posted": "2026-11-24",
    "found": "2026-11-28"
-  },
-  {
-   "id": "w-5e89da9841f5",
-   "company": "TikTok",
-   "title": "Client Security & Data Foundation Software Engineer Intern - BRIC",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7705023349533346101",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-23",
-   "found": "2026-11-23"
   },
   {
    "id": "w-54feae73ad8c",
@@ -1355,17 +1377,6 @@
    "found": "2026-12-02"
   },
   {
-   "id": "w-2c436a24a488",
-   "company": "Riot Games",
-   "title": "Data Engineer Intern",
-   "location": "Remote in USA",
-   "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716",
-   "source": "Greenhouse",
-   "category": "gaming",
-   "posted": "2026-11-11",
-   "found": "2026-11-11"
-  },
-  {
    "id": "w-2995518af49d",
    "company": "Bask Health",
    "title": "AI Product Intern",
@@ -1419,6 +1430,17 @@
    "category": "tech",
    "posted": "2026-11-11",
    "found": "2026-11-12"
+  },
+  {
+   "id": "w-2c436a24a488",
+   "company": "Riot Games",
+   "title": "Data Engineering Intern - Summer 2027",
+   "location": "Los Angeles, USA",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716",
+   "source": "Greenhouse",
+   "category": "gaming",
+   "posted": "2026-11-10",
+   "found": "2026-11-11"
   },
   {
    "id": "w-3c411ad553a9",
@@ -1679,17 +1701,6 @@
    "title": "AI Product Operator Intern",
    "location": "NYC",
    "url": "https://jobs.ashbyhq.com/niural/0daacf58-a15d-4c6f-bfa0-0fc069e4956e/application?embed=true",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-06",
-   "found": "2026-11-07"
-  },
-  {
-   "id": "w-1612b7f7a619",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Synthetic Data for Computer Use Agents",
-   "location": "Menlo Park, CA",
-   "url": "https://www.metacareers.com/jobs/1667187061776108",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-11-06",
@@ -2255,28 +2266,6 @@
    "category": "tech",
    "posted": "2026-10-26",
    "found": "2026-11-05"
-  },
-  {
-   "id": "w-778b6fd3ca9e",
-   "company": "Dell Technologies",
-   "title": "Data Science Intern",
-   "location": "Round Rock, TX",
-   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/301413",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-25",
-   "found": "2026-10-25"
-  },
-  {
-   "id": "w-a0df101e850e",
-   "company": "Hewlett Packard Enterprise",
-   "title": "AI/ML Developer Intern",
-   "location": "San Jose, CA",
-   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/San-Jose-California/AI-ML-Developer-Intern_1217413",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-25",
-   "found": "2026-10-26"
   }
  ]
 }

@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Nvidia and Tesla lead a second day of tech selling ahead of the Fed",
-      "note": "On Monday the Nasdaq closed about 1.5% lower, with the S&P 500 down roughly 1% and the Dow down about 0.7%, according to same-day reports. Nvidia and Tesla led the drop as traders waited for Wednesday's Fed decision.",
-      "url": "https://invezz.com/news/2026/12/07/nasdaq-closes-1-5-lower-as-nvidia-and-tesla-lead-selloff-ahead-of-fed-rate-decision/",
-      "source": "Invezz"
+      "headline": "Tech selling continues as Nvidia and Tesla drag stocks ahead of the Fed",
+      "note": "On Monday the S&P 500 fell about 1% to 7,222.54, the Nasdaq fell about 1.5% and the Dow about 0.7%, per AP figures. Anadolu reports stocks closed lower again Tuesday on the same Nvidia and Tesla news, but its numbers don't match Monday's closes, so treat the size of that move as unconfirmed.",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/",
+      "source": "AP (via La Nación)"
     },
     {
       "tag": "Chips",
-      "headline": "Nvidia falls again as its late 10-Q filing deadline nears",
-      "note": "Nvidia fell more than 5% Monday and has until Wednesday to file its quarterly report after citing 'material weaknesses' in internal controls. Reuters, as cited by Finimize, says it has lost about $2.5 trillion in market value since its October peak.",
-      "url": "https://finimize.com/content/nvidias-slide-kept-wall-street-on-edge-ahead-of-the-fed",
-      "source": "Finimize (citing Reuters)"
+      "headline": "Nvidia's late 10-Q is due today, with control weaknesses tied to a board probe",
+      "note": "Nvidia said senior managers didn't disclose conflict-of-interest relationships and didn't set the right 'tone at the top'. It's the first late quarterly filing since 2006, per CNBC as cited by TNW. Shares closed down 7.8% Friday at $138.81. Nvidia says past financial statements weren't misstated.",
+      "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
+      "source": "The Next Web"
     },
     {
-      "tag": "Chips",
-      "headline": "How the Nvidia filing delay first surfaced",
-      "note": "Semafor reported Friday that Nvidia would delay its 10-Q, and the stock fell about 7% in pre-market trading from a $150.57 close. The reason wasn't known at the time, and the CFO had earlier said the filing was nearly done.",
-      "url": "https://investinglive.com/stocks/nvidia-shares-tumble-on-a-report-they-will-delay-10-q-filing/",
-      "source": "investingLive"
-    },
-    {
-      "tag": "Economy",
-      "headline": "Fed expected to raise rates a quarter point on Wednesday",
-      "note": "Markets broadly expect a 25-basis-point hike, and investors are watching for signs that rates stay higher for longer. Higher rates tend to hit growth and AI stocks hardest.",
-      "url": "https://finimize.com/content/nvidias-slide-kept-wall-street-on-edge-ahead-of-the-fed",
-      "source": "Finimize"
+      "tag": "Tech",
+      "headline": "Tesla and SpaceX end merger talks over valuation",
+      "note": "Tesla's 8-K said special committees couldn't agree on terms, including valuation, for a possible all-stock combination. Tesla fell about 8% premarket Monday and SpaceX rose about 3%. It shows how much of the market's mood hangs on Musk-linked stocks.",
+      "url": "https://finviz.com/news/430679/tesla-shares-fall-8-as-merger-discussions-with-spacex-end-without-agreement",
+      "source": "Finviz"
     },
     {
       "tag": "Economy",
-      "headline": "US lost 6,000 jobs in November, but unemployment dipped to 4%",
-      "note": "Economists expected a gain of about 90,000, and September and October were revised down by 78,000 combined. A weak labor market matters for anyone entering the job market.",
-      "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026",
-      "source": "Fox Business"
+      "headline": "Fed decision today: a quarter-point hike is widely expected",
+      "note": "Morningstar's preview says a hike is widely expected at this final 2026 meeting, with attention shifting to 2027. Market odds and some analysts see two more hikes next year. Higher rates tend to pressure growth and AI stocks.",
+      "url": "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026",
+      "source": "Morningstar"
     },
     {
       "tag": "AI",
-      "headline": "NSA weighs tighter oversight of AI cryptography research",
-      "note": "Reuters reported that Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the NSA's request. Proposals include security clearances for researchers, and nothing is final yet.",
-      "url": "https://americanbazaaronline.com/2026/12/07/google-openai-and-anthropic-pause-ai-encryption-research-493973/",
-      "source": "American Bazaar (citing Reuters)"
+      "headline": "NSA weighs curbs on AI cryptography research as three labs pause work",
+      "note": "Reuters, citing two people familiar, reported that Google, OpenAI and Anthropic have complied with NSA requests to pause the work. Possible rules include security clearances and showing the agency code-breaking findings first. Nothing is final and the companies haven't confirmed details.",
+      "url": "https://techstartups.com/2026/12/06/google-openai-and-anthropic-pause-ai-cryptography-research-at-nsas-request-as-u-s-weighs-sweeping-restrictions/",
+      "source": "TechStartups (citing Reuters)"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI and Anthropic add safeguards against crypto attacks",
-      "note": "In a joint statement they said they are adding safeguards so models can't help build new attacks on widely used cryptography. They warned that US-only limits wouldn't stop other countries from making similar discoveries.",
-      "url": "https://americanbazaaronline.com/2026/12/07/google-openai-and-anthropic-pause-ai-encryption-research-493973/",
-      "source": "American Bazaar (citing Reuters)"
+      "headline": "Labs say their AI models are advancing fast on the math behind encryption",
+      "note": "Axios reported that at least three frontier labs told US officials they're making faster-than-expected progress on math that could help break encryption. OpenAI and Anthropic said in a joint statement that unreleased models found weaknesses in some internet cryptography.",
+      "url": "https://axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+      "source": "Axios"
     },
     {
       "tag": "Jobs",
-      "headline": "Dice: tech job postings reportedly fell sharply in November",
-      "note": "A Dice snapshot dated Dec 3 reportedly shows tech postings down 24% month over month after a small rise in October. It is a single monthly data point, so don't read too much into it, but it fits the soft labor market.",
+      "headline": "Dice: tech job postings fell about 24% in November",
+      "note": "Dice's November report shows postings down 24% from October, which had risen 4%. It's one month of data, but it fits a soft hiring market.",
       "url": "https://www.dice.com/hiring/?p=999887351",
       "source": "Dice"
+    },
+    {
+      "tag": "Jobs",
+      "headline": "Data and analytics postings are still above last year's level",
+      "note": "Indeed's data and analytics postings index read 61.8 on Oct 30, versus 59.4 a year earlier, per Interview Query's table. Data roles look steadier than tech overall, though this figure is from late October.",
+      "url": "https://www.interviewquery.com/p/data-science-job-market-2026",
+      "source": "Interview Query (citing Indeed)"
     }
   ],
   "learn": {
-    "n": 57,
-    "term": "Material weakness (internal controls)",
-    "explain": "Companies have internal controls, which are the checks that keep their financial numbers accurate. A 'material weakness' is a flaw serious enough that a significant error in the financial statements could go undetected. Companies must disclose it in filings like the 10-Q. It doesn't prove the numbers are wrong, but investors treat it as a red flag about reliability. Nvidia citing material weaknesses is a big part of why its stock has fallen this week.",
-    "try": "Search 'material weakness' on sec.gov EDGAR full-text search and read how one company described its fix."
+    "n": 58,
+    "term": "Premarket trading",
+    "explain": "US stocks officially trade 9:30am to 4:00pm Eastern, but many brokers let you trade earlier, from about 4:00am. That early window is called premarket trading. Fewer people take part, so prices can swing more and may differ from where the stock opens. When big news lands overnight, premarket is where you first see the reaction: Tesla was down about 8% premarket Monday after its SpaceX merger talks ended. A premarket move is a hint, not a guarantee, because the regular open can look different.",
+    "try": "Pull up any big stock on your broker or Google Finance before 9:30am ET and compare its premarket price with the prior close."
   },
   "learned": [
     "Earnings season and EPS",
@@ -121,6 +121,7 @@
     "Labor force participation rate",
     "The dot plot",
     "10-Q and 10-K filings",
-    "Material weakness (internal controls)"
+    "Material weakness (internal controls)",
+    "Premarket trading"
   ]
 }

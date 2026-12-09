@@ -1,7 +1,40 @@
 {
- "generated": "2026-12-08T20:50+00:00",
+ "generated": "2026-12-09T10:20+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
+  {
+   "title": "Machine Learning Research Engineer Intern - AI Agent Security",
+   "location": "Mountain View, CA",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+   "posted": "2026-12-09",
+   "company": "Samsung Research America",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
+   "location": "Remote in USA / Charlotte, NC",
+   "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209",
+   "posted": "2026-12-09",
+   "company": "EPRI",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
   {
    "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
    "location": "Mountain View, California",
@@ -11,7 +44,7 @@
    "category": "tech",
    "ats": "greenhouse",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "title": "Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion",
@@ -29,7 +62,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "title": "Generative AI Software Engineer Intern",
@@ -48,7 +81,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "title": "Data Science Intern - Summer 2027",
@@ -66,7 +99,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "title": "AI Software Engineer Intern",
@@ -85,7 +118,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "title": "ERP Data Reporting Intern",
@@ -103,7 +136,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "title": "AI Development Intern - Data Services",
@@ -121,7 +154,73 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
+  },
+  {
+   "title": "IT AI Engineering Intern",
+   "location": "Newark, CA",
+   "url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007",
+   "posted": "2026-12-08",
+   "company": "Lucid Motors",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "title": "Data Engineer Intern",
+   "location": "Fort Belvoir, VA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704",
+   "posted": "2026-12-08",
+   "company": "Leidos",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "title": "AI Research Intern - Antibody Design",
+   "location": "NYC",
+   "url": "https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true",
+   "posted": "2026-12-08",
+   "company": "Absci",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "title": "TDP Software and AI Intern",
+   "location": "Palo Alto, CA / NYC / Bethesda, MD",
+   "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024",
+   "posted": "2026-12-08",
+   "company": "GEICO",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
   },
   {
    "title": "Software Engineer Intern, AI Enablement (USA)",
@@ -132,7 +231,7 @@
    "category": "tech",
    "ats": "greenhouse",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "title": "AI and Machine Learning Engineering Intern - Multiple Teams",
@@ -151,7 +250,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "title": "Embodied AI Intern - Advanced Manufacturing",
@@ -166,22 +265,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "title": "Groundwater Quality Data & Visualization Intern",
-   "location": "Raleigh, NC",
-   "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687",
-   "posted": "2026-12-07",
-   "company": "State of North Carolina",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "title": "Computer Vision Engineer Intern",
@@ -199,25 +283,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "title": "Insights & Analytics Intern",
-   "location": "Santa Fe Springs, CA",
-   "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Manual/job/USA-California-Santa-Fe-Springs-90670/Intern--Insights---Analytics_R203969-2",
-   "posted": "2026-12-07",
-   "company": "Maersk",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "title": "Research Scientist Intern - Multiple Teams",
@@ -235,7 +301,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "title": "Data Analytics and GenAI Intern",
@@ -253,7 +319,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "title": "Product Management Intern - AI Experiences Team",
@@ -268,7 +334,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "title": "Deep Learning & Foundation Models for Drug Discovery Intern",
@@ -286,7 +352,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "title": "Spatial Omics Data Platform & AI Agents Intern",
@@ -304,25 +370,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "title": "Statistics & Data Analytics Intern",
-   "location": "East Hartford, CT",
-   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
-   "posted": "2026-12-06",
-   "company": "RTX",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   }
  ]
 }
