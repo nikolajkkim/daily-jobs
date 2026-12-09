@@ -10960,10 +10960,10 @@
   "last_seen": "2026-12-09"
  },
  "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716": {
-  "title": "Data Engineering Intern - Summer 2027",
-  "location": "Los Angeles, USA",
+  "title": "Data Engineer Intern",
+  "location": "Remote in USA",
   "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716",
-  "posted": "2026-11-10",
+  "posted": "2026-11-11",
   "company": "Riot Games",
   "category": "gaming",
   "ats": "greenhouse",
@@ -14661,7 +14661,7 @@
   "category": "tech",
   "ats": "simplify",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "https://www.metacareers.com/jobs/1416472113892601": {
   "title": "Research Scientist Intern - Applied Perception Science",
@@ -16063,6 +16063,141 @@
   "company": "EPRI",
   "terms": [
    "Summer 2027"
+  ],
+  "degrees": [],
+  "category": "tech",
+  "ats": "simplify",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ "https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true": {
+  "title": "Data Collection Engineer Intern",
+  "location": "Houston, TX",
+  "url": "https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true",
+  "posted": "2026-12-09",
+  "company": "Persona AI",
+  "terms": [
+   "Spring 2027",
+   "Summer 2027",
+   "Fall 2027"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "category": "tech",
+  "ats": "simplify",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ "https://careers-lowesfoods.icims.com/jobs/144326/job?mobile=true&needsRedirect=false": {
+  "title": "Data Analytics & Analytics Intern",
+  "location": "Winston-Salem, NC",
+  "url": "https://careers-lowesfoods.icims.com/jobs/144326/job?mobile=true&needsRedirect=false",
+  "posted": "2026-12-09",
+  "company": "Lowes Foods Grocery Stores",
+  "terms": [
+   "N/A"
+  ],
+  "degrees": [],
+  "category": "tech",
+  "ats": "simplify",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270": {
+  "title": "AI & Business Process Improvement Intern",
+  "location": "Highland Park, MI",
+  "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270",
+  "posted": "2026-12-09",
+  "company": "Magna",
+  "terms": [
+   "N/A"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "category": "tech",
+  "ats": "simplify",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ "https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application?embed=true": {
+  "title": "AI Research Scientist Intern",
+  "location": "Palo Alto, CA",
+  "url": "https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application?embed=true",
+  "posted": "2026-12-09",
+  "company": "Goaly",
+  "terms": [
+   "Summer 2027"
+  ],
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "category": "tech",
+  "ats": "simplify",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true": {
+  "title": "Applied AI Engineer Intern",
+  "location": "Palo Alto, CA",
+  "url": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true",
+  "posted": "2026-12-09",
+  "company": "Goaly",
+  "terms": [
+   "Summer 2027"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "category": "tech",
+  "ats": "simplify",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ "https://www.metacareers.com/jobs/2317716962106354": {
+  "title": "Research Scientist Intern - Image Sensor Design and Characterization",
+  "location": "Redmond, WA",
+  "url": "https://www.metacareers.com/jobs/2317716962106354",
+  "posted": "2026-12-09",
+  "company": "Meta",
+  "terms": [
+   "N/A"
+  ],
+  "degrees": [],
+  "category": "tech",
+  "ats": "simplify",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ "https://www.metacareers.com/jobs/1816476056131136": {
+  "title": "Research Scientist Intern - Display Optics & Photonics",
+  "location": "Redmond, WA",
+  "url": "https://www.metacareers.com/jobs/1816476056131136",
+  "posted": "2026-12-09",
+  "company": "Meta",
+  "terms": [
+   "N/A"
+  ],
+  "degrees": [],
+  "category": "tech",
+  "ats": "simplify",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ "https://www.metacareers.com/jobs/1837238490757659": {
+  "title": "Research Scientist Intern - Optical System Researcher",
+  "location": "Redmond, WA",
+  "url": "https://www.metacareers.com/jobs/1837238490757659",
+  "posted": "2026-12-09",
+  "company": "Meta",
+  "terms": [
+   "N/A"
   ],
   "degrees": [],
   "category": "tech",
