@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Tech selling continues as Nvidia and Tesla drag stocks ahead of the Fed",
-      "note": "On Monday the S&P 500 fell about 1% to 7,222.54, the Nasdaq fell about 1.5% and the Dow about 0.7%, per AP figures. Anadolu reports stocks closed lower again Tuesday on the same Nvidia and Tesla news, but its numbers don't match Monday's closes, so treat the size of that move as unconfirmed.",
-      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/",
-      "source": "AP (via La Nación)"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Nvidia's late 10-Q is due today, with control weaknesses tied to a board probe",
-      "note": "Nvidia said senior managers didn't disclose conflict-of-interest relationships and didn't set the right 'tone at the top'. It's the first late quarterly filing since 2006, per CNBC as cited by TNW. Shares closed down 7.8% Friday at $138.81. Nvidia says past financial statements weren't misstated.",
-      "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
-      "source": "The Next Web"
-    },
-    {
-      "tag": "Tech",
-      "headline": "Tesla and SpaceX end merger talks over valuation",
-      "note": "Tesla's 8-K said special committees couldn't agree on terms, including valuation, for a possible all-stock combination. Tesla fell about 8% premarket Monday and SpaceX rose about 3%. It shows how much of the market's mood hangs on Musk-linked stocks.",
-      "url": "https://finviz.com/news/430679/tesla-shares-fall-8-as-merger-discussions-with-spacex-end-without-agreement",
-      "source": "Finviz"
+      "headline": "Stocks end flat after a wild Fed-day swing",
+      "note": "The S&P 500 closed flat at 7,257.99, the Dow flat at 50,734.94 and the Nasdaq up 0.2% at 24,063.38 on Wednesday. The S&P had been down as much as 1.4% and the Nasdaq 1.5% after the Fed press conference before a late recovery. It ends a rough start to the week.",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
+      "source": "Investing.com"
     },
     {
       "tag": "Economy",
-      "headline": "Fed decision today: a quarter-point hike is widely expected",
-      "note": "Morningstar's preview says a hike is widely expected at this final 2026 meeting, with attention shifting to 2027. Market odds and some analysts see two more hikes next year. Higher rates tend to pressure growth and AI stocks.",
-      "url": "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026",
-      "source": "Morningstar"
+      "headline": "Fed hikes a quarter point to 4.00%-4.25% and signals more in 2027",
+      "note": "The vote was unanimous, 12-0. The median projection for end-2027 is 4.6%, up from 4.1% in September, which implies at least two more hikes. Chair Kevin Warsh said the Fed is 'on our front foot' and that inflation isn't deteriorating. Higher rates tend to weigh on growth and AI stocks.",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
+      "source": "Investing.com"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Nvidia files its late 10-Q with under an hour to spare",
+      "note": "Filed at 4:41 p.m. ET Wednesday, it says possible export fines are 'reasonably possible and could be material' and that disclosure controls weren't effective. Revenue doubled to $115.8 billion, and Nvidia says no past numbers were misstated. Shares closed at $132.82 and swung between $125.87 and $136.00 after hours.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html",
+      "source": "Yahoo Finance"
     },
     {
       "tag": "AI",
-      "headline": "NSA weighs curbs on AI cryptography research as three labs pause work",
-      "note": "Reuters, citing two people familiar, reported that Google, OpenAI and Anthropic have complied with NSA requests to pause the work. Possible rules include security clearances and showing the agency code-breaking findings first. Nothing is final and the companies haven't confirmed details.",
-      "url": "https://techstartups.com/2026/12/06/google-openai-and-anthropic-pause-ai-cryptography-research-at-nsas-request-as-u-s-weighs-sweeping-restrictions/",
-      "source": "TechStartups (citing Reuters)"
+      "headline": "Anthropic and OpenAI say their models found weaknesses in some internet cryptography",
+      "note": "Per the NYT as relayed by The Block, Anthropic found it in October and OpenAI replicated it in November. In a Dec. 5 joint statement the labs said it doesn't affect NIST's post-quantum standards and isn't an immediate public threat. Severity is still unclear. Reuters also reported the NSA asked labs to pause related research. It shows AI math skill now matters for security policy.",
+      "url": "https://theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+      "source": "The Block"
     },
     {
-      "tag": "AI",
-      "headline": "Labs say their AI models are advancing fast on the math behind encryption",
-      "note": "Axios reported that at least three frontier labs told US officials they're making faster-than-expected progress on math that could help break encryption. OpenAI and Anthropic said in a joint statement that unreleased models found weaknesses in some internet cryptography.",
-      "url": "https://axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
-      "source": "Axios"
+      "tag": "Markets",
+      "headline": "Bitcoin climbs back above $50,000",
+      "note": "It was the first time since last week's sell-off, per Yahoo Finance's live blog. The Block put the recent low near $41,000, a 21% drop over seven days, tied to the cryptography news. Crypto is a good example of how fast sentiment can swing prices.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
+      "source": "Yahoo Finance"
     },
     {
-      "tag": "Jobs",
-      "headline": "Dice: tech job postings fell about 24% in November",
-      "note": "Dice's November report shows postings down 24% from October, which had risen 4%. It's one month of data, but it fits a soft hiring market.",
-      "url": "https://www.dice.com/hiring/?p=999887351",
-      "source": "Dice"
+      "tag": "Chips",
+      "headline": "Micron jumps more than 8% after a buyback restriction expires",
+      "note": "Yahoo's live blog attributes the move to the end of a restriction on share buybacks. A buyback lets a company repurchase its own stock, which can support the share price.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
+      "source": "Yahoo Finance"
     },
     {
-      "tag": "Jobs",
-      "headline": "Data and analytics postings are still above last year's level",
-      "note": "Indeed's data and analytics postings index read 61.8 on Oct 30, versus 59.4 a year earlier, per Interview Query's table. Data roles look steadier than tech overall, though this figure is from late October.",
-      "url": "https://www.interviewquery.com/p/data-science-job-market-2026",
-      "source": "Interview Query (citing Indeed)"
+      "tag": "Economy",
+      "headline": "Existing home sales fall to the lowest pace since 2010",
+      "note": "Sales dropped 14.7% from a year earlier to a 3.49 million annual pace, the lowest since July 2010. Hikes that push mortgage rates up are a big reason housing is hurting, which matters if you plan to rent or buy in NYC someday.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
+      "source": "Yahoo Finance"
+    },
+    {
+      "tag": "Markets",
+      "headline": "JPMorgan plans to spend $116–117 billion in 2027",
+      "note": "That is above the $114 billion analysts expected, per Yahoo's live blog. Big banks' budgets are a clue to how much they invest in tech and data talent.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
+      "source": "Yahoo Finance"
     }
   ],
   "learn": {
-    "n": 58,
-    "term": "Premarket trading",
-    "explain": "US stocks officially trade 9:30am to 4:00pm Eastern, but many brokers let you trade earlier, from about 4:00am. That early window is called premarket trading. Fewer people take part, so prices can swing more and may differ from where the stock opens. When big news lands overnight, premarket is where you first see the reaction: Tesla was down about 8% premarket Monday after its SpaceX merger talks ended. A premarket move is a hint, not a guarantee, because the regular open can look different.",
-    "try": "Pull up any big stock on your broker or Google Finance before 9:30am ET and compare its premarket price with the prior close."
+    "n": 59,
+    "term": "Share buybacks",
+    "explain": "A buyback is when a company uses its cash to purchase its own shares from the market. Fewer shares outstanding means each remaining share owns a bigger slice of the company, so earnings per share rises even if profit stays flat. Companies often do it instead of, or alongside, paying dividends. Some deals restrict buybacks for a period, and Micron rose more than 8% Wednesday after such a restriction expired, per Yahoo Finance.",
+    "try": "Look up a big company's latest buyback announcement and compare its size to its market cap."
   },
   "learned": [
     "Earnings season and EPS",
@@ -122,6 +122,7 @@
     "The dot plot",
     "10-Q and 10-K filings",
     "Material weakness (internal controls)",
-    "Premarket trading"
+    "Premarket trading",
+    "Share buybacks"
   ]
 }

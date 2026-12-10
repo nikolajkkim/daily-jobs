@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T23:41+00:00",
+ "generated": "2026-12-10T10:20+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
   {
@@ -15,7 +15,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Data Collection Engineer Intern",
@@ -36,7 +36,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Data Analytics & Analytics Intern",
@@ -51,7 +51,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "AI & Business Process Improvement Intern",
@@ -69,7 +69,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "AI Research Scientist Intern",
@@ -87,7 +87,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Applied AI Engineer Intern",
@@ -105,7 +105,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Research Scientist Intern - Image Sensor Design and Characterization",
@@ -120,7 +120,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Research Scientist Intern - Display Optics & Photonics",
@@ -135,7 +135,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Research Scientist Intern - Optical System Researcher",
@@ -150,7 +150,94 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "Data Science Intern",
+   "location": "Remote in USA",
+   "url": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true",
+   "posted": "2026-12-09",
+   "company": "Bayesian Health",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "Edge AI Engineer Intern",
+   "location": "Plantation, FL",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568",
+   "posted": "2026-12-09",
+   "company": "Motorola Solutions",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "Artificial Intelligence Intern - AI",
+   "location": "Las Vegas, NV",
+   "url": "https://job-boards.greenhouse.io/redapt/jobs/5507059008",
+   "posted": "2026-12-09",
+   "company": "Redapt",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "AI Engineering Intern",
+   "location": "Santa Clara, CA",
+   "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003",
+   "posted": "2026-12-09",
+   "company": "Forward Networks",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "Algorithm/Deep Learning Intern",
+   "location": "San Jose, CA",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297",
+   "posted": "2026-12-09",
+   "company": "ASML",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion",
@@ -168,7 +255,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Generative AI Software Engineer Intern",
@@ -187,7 +274,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Data Science Intern - Summer 2027",
@@ -205,7 +292,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "AI Software Engineer Intern",
@@ -224,7 +311,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "ERP Data Reporting Intern",
@@ -242,7 +329,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "AI Development Intern - Data Services",
@@ -260,7 +347,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Data Engineer Intern",
@@ -275,7 +362,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "TDP Software and AI Intern",
@@ -293,139 +380,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "Software Engineer Intern, AI Enablement (USA)",
-   "location": "San Francisco, CA, US; Seattle, WA, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
-   "posted": "2026-12-07",
-   "company": "Pinterest",
-   "category": "tech",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "AI and Machine Learning Engineering Intern - Multiple Teams",
-   "location": "Milpitas, CA",
-   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389",
-   "posted": "2026-12-07",
-   "company": "KLA",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "Embodied AI Intern - Advanced Manufacturing",
-   "location": "Seattle, WA",
-   "url": "https://www.metacareers.com/jobs/1788979895518004",
-   "posted": "2026-12-07",
-   "company": "Meta",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "Research Scientist Intern - Multiple Teams",
-   "location": "Santa Clara, CA",
-   "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002",
-   "posted": "2026-12-07",
-   "company": "XPENG Motors",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "Data Analytics and GenAI Intern",
-   "location": "Albuquerque, NM",
-   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515",
-   "posted": "2026-12-07",
-   "company": "AeroVironment",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "Product Management Intern - AI Experiences Team",
-   "location": "Bellevue, WA",
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673",
-   "posted": "2026-12-07",
-   "company": "Smartsheet",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "Deep Learning & Foundation Models for Drug Discovery Intern",
-   "location": "Cambridge, MA",
-   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297",
-   "posted": "2026-12-07",
-   "company": "Bristol Myers Squibb",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "Spatial Omics Data Platform & AI Agents Intern",
-   "location": "Cambridge, MA / Princeton, NJ",
-   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335",
-   "posted": "2026-12-07",
-   "company": "Bristol Myers Squibb",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   }
  ]
 }

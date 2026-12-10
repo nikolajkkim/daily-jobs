@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T23:41+00:00",
+ "generated": "2026-12-10T10:20+00:00",
  "jobs": [
   {
    "id": "w-26b10fbb45c7",
@@ -99,6 +99,61 @@
    "category": "tech",
    "posted": "2026-12-09",
    "found": "2026-12-09"
+  },
+  {
+   "id": "w-3d0323133134",
+   "company": "Bayesian Health",
+   "title": "Data Science Intern",
+   "location": "Remote in USA",
+   "url": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-09",
+   "found": "2026-12-10"
+  },
+  {
+   "id": "w-280adb7a6404",
+   "company": "Motorola Solutions",
+   "title": "Edge AI Engineer Intern",
+   "location": "Plantation, FL",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-09",
+   "found": "2026-12-10"
+  },
+  {
+   "id": "w-6025f39b6edf",
+   "company": "Redapt",
+   "title": "Artificial Intelligence Intern - AI",
+   "location": "Las Vegas, NV",
+   "url": "https://job-boards.greenhouse.io/redapt/jobs/5507059008",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-09",
+   "found": "2026-12-10"
+  },
+  {
+   "id": "w-3b1921418c4a",
+   "company": "Forward Networks",
+   "title": "AI Engineering Intern",
+   "location": "Santa Clara, CA",
+   "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-09",
+   "found": "2026-12-10"
+  },
+  {
+   "id": "w-7c817fbad759",
+   "company": "ASML",
+   "title": "Algorithm/Deep Learning Intern",
+   "location": "San Jose, CA",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-09",
+   "found": "2026-12-10"
   },
   {
    "id": "w-6676f87527b4",
@@ -398,17 +453,6 @@
    "found": "2026-12-04"
   },
   {
-   "id": "w-e784cabe322a",
-   "company": "The Andersons",
-   "title": "Data Analytics Intern - Information Services",
-   "location": "Maumee, OH",
-   "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-03",
-   "found": "2026-12-04"
-  },
-  {
    "id": "w-9e5aafd5598f",
    "company": "Microsoft",
    "title": "Research Intern - AI-Assisted Hardware Design and Security",
@@ -539,6 +583,17 @@
    "category": "tech",
    "posted": "2026-12-01",
    "found": "2026-12-02"
+  },
+  {
+   "id": "w-263052bbc01b",
+   "company": "OpenSesame",
+   "title": "AI Intern",
+   "location": "Remote in USA",
+   "url": "https://boards.greenhouse.io/opensesame/jobs/8435502",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-01",
+   "found": "2026-12-10"
   },
   {
    "id": "w-972bf25ac712",
@@ -860,17 +915,6 @@
    "found": "2026-11-28"
   },
   {
-   "id": "w-08422c6c3d33",
-   "company": "FormFactor",
-   "title": "AI/ML Engineering Intern",
-   "location": "Livermore, CA",
-   "url": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/AI-ML-Engineering-Intern_JR101434",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-23",
-   "found": "2026-11-28"
-  },
-  {
    "id": "w-4135c841cd1b",
    "company": "Federal Home Loan Bank of Indianapolis",
    "title": "Data Platform Engineer Intern",
@@ -1144,6 +1188,17 @@
    "category": "tech",
    "posted": "2026-11-18",
    "found": "2026-11-23"
+  },
+  {
+   "id": "w-1da03cc50d82",
+   "company": "State Street",
+   "title": "AI Engineer Intern",
+   "location": "Cambridge, MA",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-18",
+   "found": "2026-11-28"
   },
   {
    "id": "w-f1537c46244b",
@@ -1569,17 +1624,6 @@
    "title": "AI/ML Business Intelligence Development Intern",
    "location": "Bossier City, LA",
    "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Business-Intelligence-Development-Internship_RQ228935",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-10",
-   "found": "2026-11-11"
-  },
-  {
-   "id": "w-d4e5593131eb",
-   "company": "International",
-   "title": "Artificial Intelligence/Machine Learning Intern",
-   "location": "Lisle, IL",
-   "url": "https://careers.international.com/jobs/60456?icims=1&lang=en-us",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-11-10",
@@ -2235,17 +2279,6 @@
    "found": "2026-10-28"
   },
   {
-   "id": "w-275bc59cddcd",
-   "company": "Highmark Health",
-   "title": "Enterprise Data Governance Intern",
-   "location": "Pittsburgh, PA",
-   "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Governance-enGen-Undergraduate-Internship_J289807",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-26",
-   "found": "2026-10-27"
-  },
-  {
    "id": "w-f833929f9a33",
    "company": "Meta",
    "title": "Research Scientist Intern - Generative Recommendation Systems",
@@ -2266,39 +2299,6 @@
    "category": "tech",
    "posted": "2026-10-26",
    "found": "2026-10-27"
-  },
-  {
-   "id": "w-0008a083a353",
-   "company": "Arizona State University",
-   "title": "Student Assistant Intern - Data Science",
-   "location": "Scottsdale, AZ",
-   "url": "https://asuep.wd5.myworkdayjobs.com/ASUEP/job/Scottsdale-AZ/Student-Assistant---Data-Science_R1568",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-26",
-   "found": "2026-10-27"
-  },
-  {
-   "id": "w-d2e4e5816b07",
-   "company": "Highmark Health",
-   "title": "Enterprise Master Data Management Analyst Graduate Intern",
-   "location": "California / Washington, DC / Texas / NYC",
-   "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Enterprise-Master-Data-Management-Analyst-Graduate-Intern_J289856",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-26",
-   "found": "2026-10-27"
-  },
-  {
-   "id": "w-4d70a40a544e",
-   "company": "Atlassian",
-   "title": "AI Researcher Intern",
-   "location": "Seattle, WA",
-   "url": "https://campus-americas.icims.com/jobs/26246/ai-researcher-%28phd%29%2c-2027-graduate-u.s./job",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-26",
-   "found": "2026-11-05"
   }
  ]
 }
