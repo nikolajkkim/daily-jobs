@@ -1,7 +1,183 @@
 {
- "generated": "2026-12-10T10:20+00:00",
+ "generated": "2026-12-11T01:58+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
+  {
+   "title": "Student Data Science and Engineering Intern - Data Science and Engineering",
+   "location": "Urbandale, IA / Ames, IA",
+   "url": "https://johndeere.eightfold.ai/careers/job/137484901046",
+   "posted": "2026-12-10",
+   "company": "John Deere",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Data Science, Omics Intern",
+   "location": "Somerset County, NJ",
+   "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762567005",
+   "posted": "2026-12-10",
+   "company": "Legend Biotech",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Artificial Intelligence/Machine Learning Intern - Defense Agencies",
+   "location": "Falls Church, VA",
+   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275-3",
+   "posted": "2026-12-10",
+   "company": "General Dynamics Information Technology",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "Associate's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Master Data Management & Governance Intern",
+   "location": "Raritan, NJ",
+   "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762592005",
+   "posted": "2026-12-10",
+   "company": "Legend Biotech",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "AI for Biology Fellow",
+   "location": "Boston, MA",
+   "url": "https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application?embed=true",
+   "posted": "2026-12-10",
+   "company": "Basecamp Research",
+   "terms": [
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "AI Integration Intern",
+   "location": "Albion, IN",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166533729",
+   "posted": "2026-12-10",
+   "company": "Bosch Home Comfort",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Hardware-Assisted Verification & Agentic AI Intern",
+   "location": "Sunnyvale, CA",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20029",
+   "posted": "2026-12-10",
+   "company": "Synopsys",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Data Product Management Intern",
+   "location": "Kansas City, MO",
+   "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1",
+   "posted": "2026-12-10",
+   "company": "UMB",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Artificial Intelligence/Machine Learning Associate Intern",
+   "location": "Chantilly, VA",
+   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852",
+   "posted": "2026-12-10",
+   "company": "General Dynamics Information Technology",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "Associate's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Data Analytics Associate Internship",
+   "location": "Chantilly, VA",
+   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857",
+   "posted": "2026-12-10",
+   "company": "General Dynamics Information Technology",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "Associate's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
   {
    "title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
    "location": "Remote in USA / Charlotte, NC",
@@ -15,7 +191,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Data Collection Engineer Intern",
@@ -36,7 +212,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Data Analytics & Analytics Intern",
@@ -51,7 +227,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "AI & Business Process Improvement Intern",
@@ -69,43 +245,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "AI Research Scientist Intern",
-   "location": "Palo Alto, CA",
-   "url": "https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application?embed=true",
-   "posted": "2026-12-09",
-   "company": "Goaly",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "Applied AI Engineer Intern",
-   "location": "Palo Alto, CA",
-   "url": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true",
-   "posted": "2026-12-09",
-   "company": "Goaly",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Research Scientist Intern - Image Sensor Design and Characterization",
@@ -120,7 +260,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Research Scientist Intern - Display Optics & Photonics",
@@ -135,7 +275,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Research Scientist Intern - Optical System Researcher",
@@ -150,25 +290,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "Data Science Intern",
-   "location": "Remote in USA",
-   "url": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true",
-   "posted": "2026-12-09",
-   "company": "Bayesian Health",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Edge AI Engineer Intern",
@@ -186,7 +308,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Artificial Intelligence Intern - AI",
@@ -204,22 +326,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "AI Engineering Intern",
-   "location": "Santa Clara, CA",
-   "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003",
-   "posted": "2026-12-09",
-   "company": "Forward Networks",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Algorithm/Deep Learning Intern",
@@ -237,150 +344,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion",
-   "location": "Palo Alto, CA",
-   "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply",
-   "posted": "2026-12-08",
-   "company": "Woven",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "Generative AI Software Engineer Intern",
-   "location": "San Jose, CA",
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
-   "posted": "2026-12-08",
-   "company": "Samsung",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "Data Science Intern - Summer 2027",
-   "location": "Montpelier, VT / Addison, TX",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009",
-   "posted": "2026-12-08",
-   "company": "National Life",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "AI Software Engineer Intern",
-   "location": "Mt Laurel Township, NJ / Arlington County, Arlington, VA",
-   "url": "https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq",
-   "posted": "2026-12-08",
-   "company": "Innovative Defense Technologies",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "ERP Data Reporting Intern",
-   "location": "Chicago, IL",
-   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1",
-   "posted": "2026-12-08",
-   "company": "Marmon Holdings",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "AI Development Intern - Data Services",
-   "location": "Chicago, IL",
-   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
-   "posted": "2026-12-08",
-   "company": "Marmon Holdings",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "Data Engineer Intern",
-   "location": "Fort Belvoir, VA",
-   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704",
-   "posted": "2026-12-08",
-   "company": "Leidos",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "TDP Software and AI Intern",
-   "location": "Palo Alto, CA / NYC / Bethesda, MD",
-   "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024",
-   "posted": "2026-12-08",
-   "company": "GEICO",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   }
  ]
 }

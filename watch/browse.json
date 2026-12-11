@@ -1,6 +1,116 @@
 {
- "generated": "2026-12-10T10:20+00:00",
+ "generated": "2026-12-11T01:58+00:00",
  "jobs": [
+  {
+   "id": "w-b21a1e964e57",
+   "company": "John Deere",
+   "title": "Student Data Science and Engineering Intern - Data Science and Engineering",
+   "location": "Urbandale, IA / Ames, IA",
+   "url": "https://johndeere.eightfold.ai/careers/job/137484901046",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-10",
+   "found": "2026-12-11"
+  },
+  {
+   "id": "w-b7916da8a11c",
+   "company": "Legend Biotech",
+   "title": "Data Science, Omics Intern",
+   "location": "Somerset County, NJ",
+   "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762567005",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-10",
+   "found": "2026-12-11"
+  },
+  {
+   "id": "w-6a3bbeec7e87",
+   "company": "General Dynamics Information Technology",
+   "title": "Artificial Intelligence/Machine Learning Intern - Defense Agencies",
+   "location": "Falls Church, VA",
+   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275-3",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-10",
+   "found": "2026-12-11"
+  },
+  {
+   "id": "w-2faaf8057df3",
+   "company": "Legend Biotech",
+   "title": "Master Data Management & Governance Intern",
+   "location": "Raritan, NJ",
+   "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762592005",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-10",
+   "found": "2026-12-11"
+  },
+  {
+   "id": "w-1e310bbc7ed8",
+   "company": "Basecamp Research",
+   "title": "AI for Biology Fellow",
+   "location": "Boston, MA",
+   "url": "https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application?embed=true",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-10",
+   "found": "2026-12-11"
+  },
+  {
+   "id": "w-cbbfe7991858",
+   "company": "Bosch Home Comfort",
+   "title": "AI Integration Intern",
+   "location": "Albion, IN",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166533729",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-10",
+   "found": "2026-12-11"
+  },
+  {
+   "id": "w-04b72d6a7c2b",
+   "company": "Synopsys",
+   "title": "Hardware-Assisted Verification & Agentic AI Intern",
+   "location": "Sunnyvale, CA",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20029",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-10",
+   "found": "2026-12-11"
+  },
+  {
+   "id": "w-8224e9f1154c",
+   "company": "UMB",
+   "title": "Data Product Management Intern",
+   "location": "Kansas City, MO",
+   "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-10",
+   "found": "2026-12-11"
+  },
+  {
+   "id": "w-94e4dea16f68",
+   "company": "General Dynamics Information Technology",
+   "title": "Artificial Intelligence/Machine Learning Associate Intern",
+   "location": "Chantilly, VA",
+   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-10",
+   "found": "2026-12-11"
+  },
+  {
+   "id": "w-a473f7e1757c",
+   "company": "General Dynamics Information Technology",
+   "title": "Data Analytics Associate Internship",
+   "location": "Chantilly, VA",
+   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-10",
+   "found": "2026-12-11"
+  },
   {
    "id": "w-26b10fbb45c7",
    "company": "EPRI",
@@ -46,28 +156,6 @@
    "found": "2026-12-09"
   },
   {
-   "id": "w-ab30234903ec",
-   "company": "Goaly",
-   "title": "AI Research Scientist Intern",
-   "location": "Palo Alto, CA",
-   "url": "https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application?embed=true",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-09",
-   "found": "2026-12-09"
-  },
-  {
-   "id": "w-d44d95b7e3f3",
-   "company": "Goaly",
-   "title": "Applied AI Engineer Intern",
-   "location": "Palo Alto, CA",
-   "url": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-09",
-   "found": "2026-12-09"
-  },
-  {
    "id": "w-9bd300fb562d",
    "company": "Meta",
    "title": "Research Scientist Intern - Image Sensor Design and Characterization",
@@ -101,17 +189,6 @@
    "found": "2026-12-09"
   },
   {
-   "id": "w-3d0323133134",
-   "company": "Bayesian Health",
-   "title": "Data Science Intern",
-   "location": "Remote in USA",
-   "url": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-09",
-   "found": "2026-12-10"
-  },
-  {
    "id": "w-280adb7a6404",
    "company": "Motorola Solutions",
    "title": "Edge AI Engineer Intern",
@@ -128,17 +205,6 @@
    "title": "Artificial Intelligence Intern - AI",
    "location": "Las Vegas, NV",
    "url": "https://job-boards.greenhouse.io/redapt/jobs/5507059008",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-09",
-   "found": "2026-12-10"
-  },
-  {
-   "id": "w-3b1921418c4a",
-   "company": "Forward Networks",
-   "title": "AI Engineering Intern",
-   "location": "Santa Clara, CA",
-   "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-09",
@@ -172,17 +238,6 @@
    "title": "Generative AI Software Engineer Intern",
    "location": "San Jose, CA",
    "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-08",
-   "found": "2026-12-08"
-  },
-  {
-   "id": "w-cb5555126fc0",
-   "company": "National Life",
-   "title": "Data Science Intern - Summer 2027",
-   "location": "Montpelier, VT / Addison, TX",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-08",
@@ -2136,17 +2191,6 @@
    "found": "2026-10-31"
   },
   {
-   "id": "w-ac9fb3bda1e1",
-   "company": "Meta",
-   "title": "Research Scientist Intern - ML Innovation for Products",
-   "location": "Menlo Park, CA / Sunnyvale, CA",
-   "url": "https://www.metacareers.com/jobs/1060093353751700",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-29",
-   "found": "2026-11-04"
-  },
-  {
    "id": "w-625bb39291c0",
    "company": "Meta",
    "title": "Research Scientist Intern - Ads Recommendations",
@@ -2178,17 +2222,6 @@
    "category": "tech",
    "posted": "2026-10-28",
    "found": "2026-10-29"
-  },
-  {
-   "id": "w-8901d9d89b60",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Search",
-   "location": "Menlo Park, CA",
-   "url": "https://www.metacareers.com/jobs/2171476533578976",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-27",
-   "found": "2026-10-27"
   },
   {
    "id": "w-ba9451d7554f",
@@ -2277,28 +2310,6 @@
    "category": "tech",
    "posted": "2026-10-27",
    "found": "2026-10-28"
-  },
-  {
-   "id": "w-f833929f9a33",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Generative Recommendation Systems",
-   "location": "Menlo Park, CA",
-   "url": "https://www.metacareers.com/jobs/3265378000517806",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-26",
-   "found": "2026-10-27"
-  },
-  {
-   "id": "w-63e5c2d68824",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Audio AI",
-   "location": "Menlo Park, CA / Bellevue, WA",
-   "url": "https://www.metacareers.com/jobs/1160814043168431",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-26",
-   "found": "2026-10-27"
   }
  ]
 }
