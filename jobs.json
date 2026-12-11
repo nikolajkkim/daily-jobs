@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-10",
-    "found": 4,
-    "note": "4 new roles (posted Dec 8–9; Ashby ones rely on feed data) · 1 to browse · no new reports · checked 6 old listings, none closed. Problem: only 4 eligible new roles found (Redapt skipped, 1 summer left before graduation); golf and Ashby searches found nothing verifiable."
+    "date": "2026-12-11",
+    "found": 5,
+    "note": "5 new roles (2 posted Dec 11, 3 Dec 9–10; Motorola relies on feed data) · no new reports · checked 6 old listings, none closed. Problem: only 4 summer/ML-fit roles were clearly strong, so 3 are stretch; golf and Ashby searches found nothing new, Woven/KLA/GDIT pages not verifiable."
   },
   "jobs": [
     {
@@ -2604,6 +2604,71 @@
       "found": "2026-12-10",
       "category": "tech",
       "posted": "2026-12-09"
+    },
+    {
+      "id": "tiktok-mle-intern-privacy-security-2027",
+      "company": "TikTok",
+      "title": "Machine Learning Engineer Intern - TikTok Privacy and Security",
+      "location": "San Jose, CA",
+      "source": "Company site",
+      "url": "https://lifeattiktok.com/search/7717552744619428101",
+      "fit": "strong",
+      "why": "Master's-only role for Summer 2027 that asks for LLM fine-tuning, NLP and RL, which lines up with your LLaMA retrieval pipeline, DistilBERT fine-tune and PPO work. Posting says \"2027 start\" without exact dates, so confirm summer when you apply.",
+      "found": "2026-12-11",
+      "category": "tech",
+      "posted": "2026-12-11"
+    },
+    {
+      "id": "redapt-ai-intern-2027",
+      "company": "Redapt",
+      "title": "Artificial Intelligence Intern - AI",
+      "location": "Las Vegas, NV",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/redapt/jobs/5507059008",
+      "fit": "good",
+      "why": "Summer 2027 (June–Sept), open to master's students, building Python ML models and deploying them on Azure ML/PySpark. Your XGBoost leak model and AWS background fit, but you haven't used Azure and it's in Las Vegas.",
+      "found": "2026-12-11",
+      "category": "tech",
+      "posted": "2026-12-09"
+    },
+    {
+      "id": "motorola-edge-ai-engineer-intern-2027",
+      "company": "Motorola Solutions",
+      "title": "Edge AI Engineer Intern",
+      "location": "Plantation, FL",
+      "source": "Workday",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568",
+      "fit": "stretch",
+      "why": "Summer 2027, bachelor's and master's eligible (per feed; I couldn't open the page). Your PyTorch and simulated-LiDAR PPO work is relevant, but edge deployment is new for you and it's in Florida.",
+      "found": "2026-12-11",
+      "category": "tech",
+      "posted": "2026-12-09"
+    },
+    {
+      "id": "synopsys-hav-agentic-ai-intern-2027",
+      "company": "Synopsys",
+      "title": "Hardware-Assisted Verification & Agentic AI Intern",
+      "location": "Sunnyvale, CA",
+      "source": "Company site",
+      "url": "https://synopsys.avature.net/careers/JobDetail/20029",
+      "fit": "stretch",
+      "why": "Summer 2027 (May start, 12 weeks) in California, open to MS students, and it values applying agentic AI/LLMs to debug workflows, which echoes your LLM pipeline. It also expects SystemVerilog and digital design, which you don't have.",
+      "found": "2026-12-11",
+      "category": "tech",
+      "posted": "2026-12-10"
+    },
+    {
+      "id": "lucid-adas-benchmarking-analytics-intern-2027",
+      "company": "Lucid Motors",
+      "title": "ADAS Product Benchmarking & Analytics Intern",
+      "location": "Newark, CA",
+      "source": "Company site",
+      "url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
+      "fit": "stretch",
+      "why": "Summer 2027 in California, accepts incoming MS students. Python, SQL, statistics and multi-sensor vehicle data match your skills and your LiDAR project, but it's analytics and dashboards rather than ML, and wants ADAS knowledge.",
+      "found": "2026-12-11",
+      "category": "tech",
+      "posted": "2026-12-11"
     }
   ],
   "browse": [

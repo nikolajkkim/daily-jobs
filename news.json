@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks end flat after a wild Fed-day swing",
-      "note": "The S&P 500 closed flat at 7,257.99, the Dow flat at 50,734.94 and the Nasdaq up 0.2% at 24,063.38 on Wednesday. The S&P had been down as much as 1.4% and the Nasdaq 1.5% after the Fed press conference before a late recovery. It ends a rough start to the week.",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
-      "source": "Investing.com"
-    },
-    {
-      "tag": "Economy",
-      "headline": "Fed hikes a quarter point to 4.00%-4.25% and signals more in 2027",
-      "note": "The vote was unanimous, 12-0. The median projection for end-2027 is 4.6%, up from 4.1% in September, which implies at least two more hikes. Chair Kevin Warsh said the Fed is 'on our front foot' and that inflation isn't deteriorating. Higher rates tend to weigh on growth and AI stocks.",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
-      "source": "Investing.com"
+      "headline": "Stocks suffer their worst day in months as nearly every sector falls",
+      "note": "The S&P 500 fell 2.9% to 7,046.57, the Dow 3.1% to 49,148.59 and the Nasdaq 3% to 23,334.34 on Thursday. AP said the drop followed a reminder that inflation is too high and worries about more Fed rate hikes; nearly 95% of S&P 500 stocks fell. The S&P is now about 9.9% below its Oct. 6 high.",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
+      "source": "AP via Yahoo Finance"
     },
     {
       "tag": "Chips",
-      "headline": "Nvidia files its late 10-Q with under an hour to spare",
-      "note": "Filed at 4:41 p.m. ET Wednesday, it says possible export fines are 'reasonably possible and could be material' and that disclosure controls weren't effective. Revenue doubled to $115.8 billion, and Nvidia says no past numbers were misstated. Shares closed at $132.82 and swung between $125.87 and $136.00 after hours.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html",
-      "source": "Yahoo Finance"
+      "headline": "Chip stocks lead the slide; the semiconductor index drops 4.7%",
+      "note": "The PHLX Semiconductor index fell 4.69%, Nvidia fell 5.46% to $125.57, AMD 6.94% and Applied Materials 8.92%. The VIX, Wall Street's fear gauge, jumped 26.5% to 26.23. Broadcom was a rare gainer, up 1.99%.",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-10",
+      "source": "CEO Economy"
+    },
+    {
+      "tag": "Economy",
+      "headline": "Fed raised rates to 4.00%-4.25% on Wednesday and projects two more hikes in 2027",
+      "note": "The vote was 12-0 and was Kevin Warsh's first meeting as chair. The median projection for end-2027 is 4.6%, up from 4.1% in September, and PCE inflation rose 3.8% in the 12 months through October. Higher-for-longer rates are the backdrop for this week's sell-off.",
+      "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+      "source": "StockAnalysis"
     },
     {
       "tag": "AI",
-      "headline": "Anthropic and OpenAI say their models found weaknesses in some internet cryptography",
-      "note": "Per the NYT as relayed by The Block, Anthropic found it in October and OpenAI replicated it in November. In a Dec. 5 joint statement the labs said it doesn't affect NIST's post-quantum standards and isn't an immediate public threat. Severity is still unclear. Reuters also reported the NSA asked labs to pause related research. It shows AI math skill now matters for security policy.",
-      "url": "https://theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
-      "source": "The Block"
-    },
-    {
-      "tag": "Markets",
-      "headline": "Bitcoin climbs back above $50,000",
-      "note": "It was the first time since last week's sell-off, per Yahoo Finance's live blog. The Block put the recent low near $41,000, a 21% drop over seven days, tied to the cryptography news. Crypto is a good example of how fast sentiment can swing prices.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
-      "source": "Yahoo Finance"
+      "headline": "Anthropic delays its next frontier pretraining run to January",
+      "note": "In a Dec. 10 risk report update, Anthropic said it will improve weight security and alignment first. It also moved automated AI R&D risk from 'low' to 'uncertain'. Safety and security work is becoming a bigger part of how frontier models get built.",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Anthropic"
     },
     {
       "tag": "Chips",
-      "headline": "Micron jumps more than 8% after a buyback restriction expires",
-      "note": "Yahoo's live blog attributes the move to the end of a restriction on share buybacks. A buyback lets a company repurchase its own stock, which can support the share price.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
-      "source": "Yahoo Finance"
+      "headline": "Broadcom beats estimates as AI chip revenue more than triples",
+      "note": "Fiscal Q4 revenue was $35.4 billion, up 97%, with AI chip revenue of $22.3 billion, up 245%. It guided to about $38.7 billion next quarter and approved a $20 billion buyback. That is why it held up while other chip stocks fell.",
+      "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+      "source": "StockAnalysis"
     },
     {
-      "tag": "Economy",
-      "headline": "Existing home sales fall to the lowest pace since 2010",
-      "note": "Sales dropped 14.7% from a year earlier to a 3.49 million annual pace, the lowest since July 2010. Hikes that push mortgage rates up are a big reason housing is hurting, which matters if you plan to rent or buy in NYC someday.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
-      "source": "Yahoo Finance"
+      "tag": "AI",
+      "headline": "Anthropic opens Claude Duet to paid plans; Google launches Gemini Transcribe models",
+      "note": "An AI newsletter reports Claude Duet, a proactive work agent, left research preview on Opus 5.5 outside the EEA, UK and Switzerland. Google DeepMind also released speech-to-text models for real-time voice agents and long audio. Details come from a roundup, not checked against the primary posts.",
+      "url": "https://ashutoshai.com/ai-compass/2026/12/10/",
+      "source": "AI Compass"
     },
     {
-      "tag": "Markets",
-      "headline": "JPMorgan plans to spend $116–117 billion in 2027",
-      "note": "That is above the $114 billion analysts expected, per Yahoo's live blog. Big banks' budgets are a clue to how much they invest in tech and data talent.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
-      "source": "Yahoo Finance"
+      "tag": "AI",
+      "headline": "Meta puts Nvidia Vera Rubin racks into production, with a 4x pretraining speedup",
+      "note": "Per a PyTorch blog post summarized by AI Compass, Meta saw a 4x speedup on a mixture-of-experts pretraining workload versus GB300 racks, with the TorchTitan changes upstreamed. Useful if you want to learn how training infrastructure works.",
+      "url": "https://ashutoshai.com/ai-compass/2026/12/10/",
+      "source": "AI Compass"
+    },
+    {
+      "tag": "Jobs",
+      "headline": "Tech job postings fell 24% in November, Dice reports",
+      "note": "Dice's report, per a search snippet, says postings dropped 24% month over month after rising 4% in October. Other sources say data science has held up better than the rest of tech, but those figures are older. Expect a competitive internship market.",
+      "url": "https://www.dice.com/hiring/?p=999887351",
+      "source": "Dice"
     }
   ],
   "learn": {
-    "n": 59,
-    "term": "Share buybacks",
-    "explain": "A buyback is when a company uses its cash to purchase its own shares from the market. Fewer shares outstanding means each remaining share owns a bigger slice of the company, so earnings per share rises even if profit stays flat. Companies often do it instead of, or alongside, paying dividends. Some deals restrict buybacks for a period, and Micron rose more than 8% Wednesday after such a restriction expired, per Yahoo Finance.",
-    "try": "Look up a big company's latest buyback announcement and compare its size to its market cap."
+    "n": 60,
+    "term": "Market breadth",
+    "explain": "Market breadth measures how many stocks take part in a move, not just how far an index moves. Cap-weighted indexes like the S&P 500 can be pulled by a few giant companies, so a calm index can hide a lot of weakness underneath. On Thursday nearly 95% of S&P 500 stocks fell, which is very broad and signals a wide risk-off mood. Narrow rallies, where few stocks rise, are often seen as less healthy.",
+    "try": "Look up the 'advance-decline line' and see how many S&P 500 stocks rose or fell today."
   },
   "learned": [
     "Earnings season and EPS",
@@ -123,6 +123,7 @@
     "10-Q and 10-K filings",
     "Material weakness (internal controls)",
     "Premarket trading",
-    "Share buybacks"
+    "Share buybacks",
+    "Market breadth"
   ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T01:58+00:00",
+ "generated": "2026-12-11T10:20+00:00",
  "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
@@ -19,14 +19,14 @@
   },
   "Databricks": {
    "status": "ok",
-   "open_jobs": 818,
+   "open_jobs": 817,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "databricks"
   },
   "Stripe": {
    "status": "ok",
-   "open_jobs": 726,
+   "open_jobs": 727,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "stripe"
@@ -40,21 +40,21 @@
   },
   "Figma": {
    "status": "ok",
-   "open_jobs": 149,
+   "open_jobs": 150,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "figma"
   },
   "DoorDash": {
    "status": "ok",
-   "open_jobs": 405,
+   "open_jobs": 409,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "doordashusa"
   },
   "Lyft": {
    "status": "ok",
-   "open_jobs": 145,
+   "open_jobs": 144,
    "matches": 2,
    "ats": "greenhouse",
    "slug": "lyft"
@@ -96,14 +96,14 @@
   },
   "Datadog": {
    "status": "ok",
-   "open_jobs": 386,
+   "open_jobs": 396,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "datadog"
   },
   "Cloudflare": {
    "status": "ok",
-   "open_jobs": 545,
+   "open_jobs": 553,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "cloudflare"
@@ -117,7 +117,7 @@
   },
   "MongoDB": {
    "status": "ok",
-   "open_jobs": 440,
+   "open_jobs": 443,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "mongodb"
@@ -138,14 +138,14 @@
   },
   "Brex": {
    "status": "ok",
-   "open_jobs": 277,
+   "open_jobs": 278,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "brex"
   },
   "Affirm": {
    "status": "ok",
-   "open_jobs": 220,
+   "open_jobs": 219,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "affirm"
@@ -166,7 +166,7 @@
   },
   "Toast": {
    "status": "ok",
-   "open_jobs": 278,
+   "open_jobs": 279,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "toast"
@@ -194,7 +194,7 @@
   },
   "Asana": {
    "status": "ok",
-   "open_jobs": 113,
+   "open_jobs": 114,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "asana"
@@ -222,7 +222,7 @@
   },
   "Anduril": {
    "status": "ok",
-   "open_jobs": 2643,
+   "open_jobs": 2642,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "andurilindustries"
@@ -243,7 +243,7 @@
   },
   "OpenAI": {
    "status": "ok",
-   "open_jobs": 901,
+   "open_jobs": 903,
    "matches": 0,
    "ats": "ashby",
    "slug": "openai"
@@ -290,7 +290,7 @@
   },
   "ElevenLabs": {
    "status": "ok",
-   "open_jobs": 85,
+   "open_jobs": 83,
    "matches": 0,
    "ats": "ashby",
    "slug": "elevenlabs"
@@ -353,7 +353,7 @@
   },
   "IMC Trading": {
    "status": "ok",
-   "open_jobs": 139,
+   "open_jobs": 138,
    "matches": 2,
    "ats": "greenhouse",
    "slug": "imc"
@@ -395,7 +395,7 @@
   },
   "Tower Research Capital": {
    "status": "ok",
-   "open_jobs": 89,
+   "open_jobs": 90,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "towerresearchcapital"
@@ -466,28 +466,28 @@
   },
   "Riot Games": {
    "status": "ok",
-   "open_jobs": 192,
+   "open_jobs": 194,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "riotgames"
   },
   "Epic Games": {
    "status": "ok",
-   "open_jobs": 109,
+   "open_jobs": 106,
    "matches": 2,
    "ats": "greenhouse",
    "slug": "epicgames"
   },
   "Roblox": {
    "status": "ok",
-   "open_jobs": 255,
+   "open_jobs": 257,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "roblox"
   },
   "Discord": {
    "status": "ok",
-   "open_jobs": 29,
+   "open_jobs": 31,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "discord"
@@ -515,7 +515,7 @@
   },
   "2K": {
    "status": "ok",
-   "open_jobs": 77,
+   "open_jobs": 80,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "2k"
@@ -560,7 +560,7 @@
   },
   "Jane Street": {
    "status": "ok",
-   "open_jobs": 222,
+   "open_jobs": 221,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "janestreet"
@@ -581,21 +581,21 @@
   },
   "Genius Sports": {
    "status": "ok",
-   "open_jobs": 33,
+   "open_jobs": 31,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "geniussports"
   },
   "Peloton": {
    "status": "ok",
-   "open_jobs": 51,
+   "open_jobs": 53,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "peloton"
   },
   "Oura": {
    "status": "ok",
-   "open_jobs": 106,
+   "open_jobs": 107,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "oura"
