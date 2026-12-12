@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-12T01:52+00:00",
+ "generated": "2026-12-12T10:20+00:00",
  "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
   "Anthropic": {
    "status": "ok",
-   "open_jobs": 716,
+   "open_jobs": 718,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "anthropic"
@@ -26,7 +26,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "open_jobs": 733,
+   "open_jobs": 734,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "stripe"
@@ -47,14 +47,14 @@
   },
   "DoorDash": {
    "status": "ok",
-   "open_jobs": 400,
+   "open_jobs": 401,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "doordashusa"
   },
   "Lyft": {
    "status": "ok",
-   "open_jobs": 146,
+   "open_jobs": 147,
    "matches": 2,
    "ats": "greenhouse",
    "slug": "lyft"
@@ -82,7 +82,7 @@
   },
   "Coinbase": {
    "status": "ok",
-   "open_jobs": 244,
+   "open_jobs": 243,
    "matches": 2,
    "ats": "greenhouse",
    "slug": "coinbase"
@@ -103,14 +103,14 @@
   },
   "Cloudflare": {
    "status": "ok",
-   "open_jobs": 552,
+   "open_jobs": 553,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "cloudflare"
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 316,
+   "open_jobs": 314,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
@@ -166,7 +166,7 @@
   },
   "Toast": {
    "status": "ok",
-   "open_jobs": 270,
+   "open_jobs": 268,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "toast"
@@ -215,14 +215,14 @@
   },
   "Waymo": {
    "status": "ok",
-   "open_jobs": 333,
+   "open_jobs": 332,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "waymo"
   },
   "Anduril": {
    "status": "ok",
-   "open_jobs": 2637,
+   "open_jobs": 2635,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "andurilindustries"
@@ -466,7 +466,7 @@
   },
   "Riot Games": {
    "status": "ok",
-   "open_jobs": 194,
+   "open_jobs": 196,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "riotgames"
@@ -515,7 +515,7 @@
   },
   "2K": {
    "status": "ok",
-   "open_jobs": 76,
+   "open_jobs": 78,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "2k"

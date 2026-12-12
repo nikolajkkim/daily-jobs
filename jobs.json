@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "found": 5,
-    "note": "5 new roles (2 posted Dec 11, 3 Dec 9–10; Motorola relies on feed data) · no new reports · checked 6 old listings, none closed. Problem: only 4 summer/ML-fit roles were clearly strong, so 3 are stretch; golf and Ashby searches found nothing new, Woven/KLA/GDIT pages not verifiable."
+    "note": "5 new roles (Dec 10–11; CME and GDIT rely on feed data) · 0 to browse · no new reports (latest Nov 19, already handled) · checked 6 old listings, none closed. Problem: only 2 strong/good verified fits; golf and Ashby searches found nothing new, Atoms/Komatsu/Samsung skipped for no stated summer term."
   },
   "jobs": [
     {
@@ -2667,6 +2667,71 @@
       "fit": "stretch",
       "why": "Summer 2027 in California, accepts incoming MS students. Python, SQL, statistics and multi-sensor vehicle data match your skills and your LiDAR project, but it's analytics and dashboards rather than ML, and wants ADAS knowledge.",
       "found": "2026-12-11",
+      "category": "tech",
+      "posted": "2026-12-11"
+    },
+    {
+      "id": "synopsys-agentic-ai-intern-2027",
+      "company": "Synopsys",
+      "title": "Agentic AI Intern",
+      "location": "Sunnyvale, CA",
+      "source": "Company site",
+      "url": "https://synopsys.avature.net/careers/JobDetail/20082",
+      "fit": "strong",
+      "why": "Summer 2027 (May start, 12 weeks). You would build agentic LLM systems that drive verification tools, which builds on your LLaMA retrieval/few-shot work; the hardware-verification domain is new to you, and the role is in-office.",
+      "found": "2026-12-12",
+      "category": "tech",
+      "posted": "2026-12-11"
+    },
+    {
+      "id": "allianz-graduate-data-science-intern-2027",
+      "company": "Allianz",
+      "title": "Graduate Data Science Intern",
+      "location": "Minneapolis, MN (hybrid)",
+      "source": "Company site",
+      "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors",
+      "fit": "good",
+      "why": "Summer 2027 role for graduate students in data science, so your Columbia M.S. fits. It covers statistical modeling and stakeholder presentations like your XGBoost and GAM work; it is hybrid in Minneapolis, not NYC.",
+      "found": "2026-12-12",
+      "category": "tech",
+      "posted": "2026-12-11"
+    },
+    {
+      "id": "cme-group-applied-ai-research-intern-2027",
+      "company": "CME Group",
+      "title": "Applied AI Research Intern",
+      "location": "Chicago, IL",
+      "source": "Workday",
+      "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121",
+      "fit": "good",
+      "why": "Summer 2027 is one of the listed terms (also Fall 2027 and Spring 2028), and the feed shows it is open to master's students. Applied AI research suits your LLM retrieval work; I could not load the page, so confirm the details before applying.",
+      "found": "2026-12-12",
+      "category": "finance",
+      "posted": "2026-12-11"
+    },
+    {
+      "id": "gdit-ai-ml-associate-intern-2027",
+      "company": "General Dynamics Information Technology",
+      "title": "Artificial Intelligence/Machine Learning Associate Intern",
+      "location": "Chantilly, VA",
+      "source": "Workday",
+      "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852",
+      "fit": "stretch",
+      "why": "Summer 2027 AI/ML internship open to master's students per the feed. It matches your PyTorch and Hugging Face skills; check for a clearance requirement, and I could not load the page to confirm it is still open.",
+      "found": "2026-12-12",
+      "category": "tech",
+      "posted": "2026-12-10"
+    },
+    {
+      "id": "biomarin-data-management-science-intern-2027",
+      "company": "BioMarin",
+      "title": "Data Management Science Intern",
+      "location": "Remote in USA",
+      "source": "Jobvite",
+      "url": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT",
+      "fit": "stretch",
+      "why": "Summer 2027 (May–June start), master's candidates welcome, remote. The work is mostly AI-agent governance and a Power Platform prototype rather than modeling, so it is a light fit for your ML background.",
+      "found": "2026-12-12",
       "category": "tech",
       "posted": "2026-12-11"
     }
