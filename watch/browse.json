@@ -1,17 +1,6 @@
 {
- "generated": "2026-12-11T10:20+00:00",
+ "generated": "2026-12-12T01:52+00:00",
  "jobs": [
-  {
-   "id": "w-9d55b9bb9dc5",
-   "company": "Lucid Motors",
-   "title": "ADAS Product Benchmarking & Analytics Intern",
-   "location": "Newark, CA",
-   "url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-11",
-   "found": "2026-12-11"
-  },
   {
    "id": "w-6087076a5231",
    "company": "BioMarin",
@@ -24,15 +13,114 @@
    "found": "2026-12-11"
   },
   {
-   "id": "w-3510dc3fa9ee",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern - TikTok Privacy and Security",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7717552744619428101",
+   "id": "w-ab902888b261",
+   "company": "Komatsu",
+   "title": "Data Science Intern",
+   "location": "Warrendale, PA",
+   "url": "https://komatsu.jobs/job/Warrendale-Data-Science-Intern-PA-15086/1456411300/?ats=successfactors",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-11",
-   "found": "2026-12-11"
+   "found": "2026-12-12"
+  },
+  {
+   "id": "w-b11a89d493e1",
+   "company": "Allianz",
+   "title": "Graduate Data Science Intern",
+   "location": "Minneapolis, MN",
+   "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-11",
+   "found": "2026-12-12"
+  },
+  {
+   "id": "w-f10adf6a182c",
+   "company": "Synopsys",
+   "title": "Agentic AI Intern",
+   "location": "Sunnyvale, CA",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20082",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-11",
+   "found": "2026-12-12"
+  },
+  {
+   "id": "w-098473384e61",
+   "company": "CME Group",
+   "title": "Applied AI Research Intern",
+   "location": "Chicago, IL",
+   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-11",
+   "found": "2026-12-12"
+  },
+  {
+   "id": "w-c1a5ce2e9cad",
+   "company": "Atoms",
+   "title": "AI Research Intern",
+   "location": "Mountain View, CA",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8982023002",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-11",
+   "found": "2026-12-12"
+  },
+  {
+   "id": "w-1a976454bcfd",
+   "company": "Barry-Wehmiller",
+   "title": "Market Data and Product Value Intern",
+   "location": "Green Bay, WI",
+   "url": "https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-11",
+   "found": "2026-12-12"
+  },
+  {
+   "id": "w-7c37736f0ea4",
+   "company": "Meta",
+   "title": "Research Scientist Intern - Machine Perception for Input and Interaction",
+   "location": "Burlingame, CA / Redmond, WA / Menlo Park, CA",
+   "url": "https://www.metacareers.com/jobs/1129574636745960",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-11",
+   "found": "2026-12-12"
+  },
+  {
+   "id": "w-88df3e9051e9",
+   "company": "General Dynamics Information Technology",
+   "title": "Artificial Intelligence / Software Developer Intern",
+   "location": "Sterling, VA",
+   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-11",
+   "found": "2026-12-12"
+  },
+  {
+   "id": "w-94f0e03319fa",
+   "company": "CarMax",
+   "title": "Software Engineering & AI Intern",
+   "location": "Richmond, VA",
+   "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-11",
+   "found": "2026-12-12"
+  },
+  {
+   "id": "w-d54f8e3e35bf",
+   "company": "Port Authority NY NJ",
+   "title": "Summer Intern - Data Analysis & Performance Reporting",
+   "location": "Jersey City, NJ",
+   "url": "https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-11",
+   "found": "2026-12-12"
   },
   {
    "id": "w-b21a1e964e57",
@@ -51,17 +139,6 @@
    "title": "Data Science, Omics Intern",
    "location": "Somerset County, NJ",
    "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762567005",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-10",
-   "found": "2026-12-11"
-  },
-  {
-   "id": "w-6a3bbeec7e87",
-   "company": "General Dynamics Information Technology",
-   "title": "Artificial Intelligence/Machine Learning Intern - Defense Agencies",
-   "location": "Falls Church, VA",
-   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275-3",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-10",
@@ -95,17 +172,6 @@
    "title": "AI Integration Intern",
    "location": "Albion, IN",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166533729",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-10",
-   "found": "2026-12-11"
-  },
-  {
-   "id": "w-04b72d6a7c2b",
-   "company": "Synopsys",
-   "title": "Hardware-Assisted Verification & Agentic AI Intern",
-   "location": "Sunnyvale, CA",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20029",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-10",
@@ -222,28 +288,6 @@
    "found": "2026-12-09"
   },
   {
-   "id": "w-280adb7a6404",
-   "company": "Motorola Solutions",
-   "title": "Edge AI Engineer Intern",
-   "location": "Plantation, FL",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-09",
-   "found": "2026-12-10"
-  },
-  {
-   "id": "w-6025f39b6edf",
-   "company": "Redapt",
-   "title": "Artificial Intelligence Intern - AI",
-   "location": "Las Vegas, NV",
-   "url": "https://job-boards.greenhouse.io/redapt/jobs/5507059008",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-09",
-   "found": "2026-12-10"
-  },
-  {
    "id": "w-7c817fbad759",
    "company": "ASML",
    "title": "Algorithm/Deep Learning Intern",
@@ -352,17 +396,6 @@
    "category": "tech",
    "posted": "2026-12-07",
    "found": "2026-12-07"
-  },
-  {
-   "id": "w-7550799eb19a",
-   "company": "Meta",
-   "title": "Embodied AI Intern - Advanced Manufacturing",
-   "location": "Seattle, WA",
-   "url": "https://www.metacareers.com/jobs/1788979895518004",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-07",
-   "found": "2026-12-08"
   },
   {
    "id": "w-93c4750af03c",
@@ -475,17 +508,6 @@
    "found": "2026-12-05"
   },
   {
-   "id": "w-a07acee38995",
-   "company": "T-Mobile",
-   "title": "Software Engineering AI & Data Intelligence Intern",
-   "location": "Bellevue, WA",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-04",
-   "found": "2026-12-05"
-  },
-  {
    "id": "w-dd22377a9727",
    "company": "Honeywell",
    "title": "Data Engineer Intern - Data Engineering",
@@ -513,17 +535,6 @@
    "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
    "location": "Ann Arbor, MI",
    "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-03",
-   "found": "2026-12-04"
-  },
-  {
-   "id": "w-c2318d9b6f5b",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Robotics Sim-to-Real Learning",
-   "location": "Redmond, WA",
-   "url": "https://www.metacareers.com/jobs/2080894872740181",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-03",
@@ -744,17 +755,6 @@
    "title": "Research Scientist Intern - Optical Metrology",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1454731929468335",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-30",
-   "found": "2026-12-01"
-  },
-  {
-   "id": "w-a4c759025e9c",
-   "company": "The Aerospace Corporation",
-   "title": "Data Engineer Intern",
-   "location": "Colorado Springs, CO",
-   "url": "https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-11-30",
@@ -992,17 +992,6 @@
    "found": "2026-11-28"
   },
   {
-   "id": "w-61edab1b663b",
-   "company": "ASML",
-   "title": "Data & AI Intern - Controls",
-   "location": "San Diego, CA",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Data---AI--Controls_J-00357861",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-23",
-   "found": "2026-11-28"
-  },
-  {
    "id": "w-4135c841cd1b",
    "company": "Federal Home Loan Bank of Indianapolis",
    "title": "Data Platform Engineer Intern",
@@ -1045,17 +1034,6 @@
    "category": "tech",
    "posted": "2026-11-23",
    "found": "2026-11-28"
-  },
-  {
-   "id": "w-26e4531ce328",
-   "company": "Pathlabs",
-   "title": "Software and AI Engineer Intern",
-   "location": "Missoula, MT",
-   "url": "https://pathlabs.applytojob.com/apply/qW73dwA0iS/Software-And-AI-Engineering-Intern",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-20",
-   "found": "2026-11-20"
   },
   {
    "id": "w-68e783f2cb3c",
@@ -1276,17 +1254,6 @@
    "category": "tech",
    "posted": "2026-11-18",
    "found": "2026-11-23"
-  },
-  {
-   "id": "w-1da03cc50d82",
-   "company": "State Street",
-   "title": "AI Engineer Intern",
-   "location": "Cambridge, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-18",
-   "found": "2026-11-28"
   },
   {
    "id": "w-f1537c46244b",
@@ -1740,17 +1707,6 @@
    "found": "2026-11-09"
   },
   {
-   "id": "w-67d34221f49c",
-   "company": "Biodesix",
-   "title": "Data Analytics & Business Intelligence Intern",
-   "location": "Louisville, CO",
-   "url": "https://www.biodesix.com/careers/current-openings?gh_jid=4485182009",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-09",
-   "found": "2026-11-10"
-  },
-  {
    "id": "w-5414aa9ece30",
    "company": "Maxinsights",
    "title": "Machine Learning Engineer Intern - Video Foundation Models & Agentic AI",
@@ -1778,17 +1734,6 @@
    "title": "Research Scientist Intern - Computational Photography & Computer Vision",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1670489511324528",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-09",
-   "found": "2026-11-10"
-  },
-  {
-   "id": "w-2257278faf16",
-   "company": "Philadelphia Gas Works",
-   "title": "Data and Analytics Intern",
-   "location": "Philadelphia, PA",
-   "url": "https://careers-pgworks.icims.com/jobs/2160/job?in_iframe=1&mobile=true&needsRedirect=false",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-11-09",
@@ -1993,17 +1938,6 @@
    "found": "2026-11-11"
   },
   {
-   "id": "w-16db80709ac9",
-   "company": "Constellation Brands",
-   "title": "AI and Automation Engineering Intern",
-   "location": "Rochester, NY",
-   "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--AI---Automation-Engineering_R-41655",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-04",
-   "found": "2026-11-05"
-  },
-  {
    "id": "w-fe8d4d29be8d",
    "company": "Meta",
    "title": "Research Scientist Intern - FM Quality ML",
@@ -2191,6 +2125,17 @@
    "found": "2026-10-31"
   },
   {
+   "id": "w-d61a112cdecc",
+   "company": "Meta",
+   "title": "Research Scientist Intern - Computer Vision - Video Intelligence",
+   "location": "Menlo Park, CA",
+   "url": "https://www.metacareers.com/jobs/1126899676481179",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-10-30",
+   "found": "2026-10-31"
+  },
+  {
    "id": "w-d99f53e0f40b",
    "company": "University of Miami",
    "title": "Data Science & AI Intern",
@@ -2224,17 +2169,6 @@
    "found": "2026-10-31"
   },
   {
-   "id": "w-625bb39291c0",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Ads Recommendations",
-   "location": "Menlo Park, CA",
-   "url": "https://www.metacareers.com/jobs/1691709792593561",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-28",
-   "found": "2026-10-28"
-  },
-  {
    "id": "w-216d2c5e67b5",
    "company": "CAMS",
    "title": "Application Performance Monitoring Predictive Analytics Engineer Intern",
@@ -2255,94 +2189,6 @@
    "category": "tech",
    "posted": "2026-10-28",
    "found": "2026-10-29"
-  },
-  {
-   "id": "w-ba9451d7554f",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Video Generation Self-Improvement",
-   "location": "Seattle, WA / Menlo Park, CA",
-   "url": "https://www.metacareers.com/jobs/29358420983776961",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-27",
-   "found": "2026-10-28"
-  },
-  {
-   "id": "w-a44a1cc56b27",
-   "company": "Meta",
-   "title": "Research Scientist Intern - User Modeling and Reinforcement Learning",
-   "location": "Menlo Park, CA / Bellevue, WA",
-   "url": "https://www.metacareers.com/jobs/1751935042548465",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-27",
-   "found": "2026-10-28"
-  },
-  {
-   "id": "w-9847cd0a8b8a",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Ranking & Recommendations",
-   "location": "Menlo Park, CA / NYC / Bellevue, WA",
-   "url": "https://www.metacareers.com/jobs/1625515955324134",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-27",
-   "found": "2026-10-28"
-  },
-  {
-   "id": "w-f243d0f61e56",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Neural Representations Compression",
-   "location": "Redmond, WA",
-   "url": "https://www.metacareers.com/jobs/2368433610564528",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-27",
-   "found": "2026-10-28"
-  },
-  {
-   "id": "w-0abd614eddff",
-   "company": "Meta",
-   "title": "Research Scientist Intern - AI Research - Speech & Audio",
-   "location": "Menlo Park, CA / NYC",
-   "url": "https://www.metacareers.com/jobs/1567168005156007",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-27",
-   "found": "2026-10-28"
-  },
-  {
-   "id": "w-3d3e6dcc5845",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Computer Vision - Video Intelligence",
-   "location": "Menlo Park, CA / Bellevue, WA",
-   "url": "https://www.metacareers.com/jobs/1789380188995838",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-27",
-   "found": "2026-10-28"
-  },
-  {
-   "id": "w-d5078b5be165",
-   "company": "Hive Financial Systems",
-   "title": "Analytics Intern",
-   "location": "Atlanta, GA",
-   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-27",
-   "found": "2026-10-28"
-  },
-  {
-   "id": "w-5644a9bf98cc",
-   "company": "Atoms",
-   "title": "AI Research Intern",
-   "location": "Mountain View, CA",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8919606002",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-27",
-   "found": "2026-10-28"
   }
  ]
 }
