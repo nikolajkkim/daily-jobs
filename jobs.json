@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-12",
-    "found": 5,
-    "note": "5 new roles (Dec 10–11; CME and GDIT rely on feed data) · 0 to browse · no new reports (latest Nov 19, already handled) · checked 6 old listings, none closed. Problem: only 2 strong/good verified fits; golf and Ashby searches found nothing new, Atoms/Komatsu/Samsung skipped for no stated summer term."
+    "date": "2026-12-13",
+    "found": 4,
+    "note": "4 new roles (2 posted Dec 8, 1 Dec 8 Samsung, 1 Dec 11) · 0 to browse · no new reports (latest Nov 19, already handled) · checked 6 old listings, none closed. Problem: only 4 verifiable Summer 2027 roles; KLA, Atoms, Woven, Komatsu state no summer term, ASML/RTX/Meta pages wouldn't load, NY Life DS posting is removed, golf and Ashby searches found nothing new."
   },
   "jobs": [
     {
@@ -2734,6 +2734,58 @@
       "found": "2026-12-12",
       "category": "tech",
       "posted": "2026-12-11"
+    },
+    {
+      "id": "geico-tdp-software-ai-intern-2027",
+      "company": "GEICO",
+      "title": "TDP Software and AI Intern",
+      "location": "Palo Alto, CA / NYC / Bethesda, MD",
+      "source": "Workday",
+      "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024",
+      "fit": "good",
+      "why": "Summer 2027 (June 7 – Aug 13), with an AI track open to master's students graduating Dec 2027 – May 2028, so your Dec 2027 date fits. NYC and Palo Alto are options; it's partly software engineering, so lean on your retrieval pipeline and PyTorch work. GPA 3.0+ is required and you'll upload transcripts.",
+      "found": "2026-12-13",
+      "posted": "2026-12-08",
+      "category": "tech"
+    },
+    {
+      "id": "marmon-ai-development-intern-data-services-2027",
+      "company": "Marmon Holdings",
+      "title": "AI Development Intern - Data Services",
+      "location": "Chicago, IL",
+      "source": "Workday",
+      "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
+      "fit": "good",
+      "why": "Summer 2027 (on-site June 1 – Aug 13) and open to master's students. It prefers projects using LLM APIs, retrieval systems or AI agents, which matches your LLaMA retrieval pipeline; the role leans software development and is in Chicago.",
+      "found": "2026-12-13",
+      "posted": "2026-12-08",
+      "category": "tech"
+    },
+    {
+      "id": "samsung-semiconductor-genai-swe-intern-2027",
+      "company": "Samsung",
+      "title": "Generative AI Software Engineer Intern",
+      "location": "San Jose, CA",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+      "fit": "good",
+      "why": "Summer internship (application deadline Mar 8, 2027; the posting doesn't name the year) building AI tools for data mining and extraction, open to master's students. It lines up with your LLM and few-shot prompting work; on-site daily in San Jose.",
+      "found": "2026-12-13",
+      "posted": "2026-12-08",
+      "category": "tech"
+    },
+    {
+      "id": "gdit-ai-software-developer-intern-sterling-2027",
+      "company": "General Dynamics Information Technology",
+      "title": "Artificial Intelligence / Software Developer Intern",
+      "location": "Sterling, VA",
+      "source": "Workday",
+      "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1",
+      "fit": "stretch",
+      "why": "Summer 2027, 10 weeks, open to master's students in CS/STEM. Catch: it requires US citizenship, no sponsorship and the ability to obtain a Secret clearance, and it's more software development than ML; your Python and AI work are the match.",
+      "found": "2026-12-13",
+      "posted": "2026-12-11",
+      "category": "tech"
     }
   ],
   "browse": [

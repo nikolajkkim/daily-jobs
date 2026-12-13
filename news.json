@@ -1,68 +1,75 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks end a rough week with a mixed Friday: Nasdaq +1.1%, Dow -0.3%",
-      "note": "On Friday the S&P 500 rose 0.28% to 7,066.17 and the Nasdaq 1.09% to 23,587.96, while the Dow fell 0.31% to 48,993.88. For the week the Dow lost about 3.5%, the S&P 500 3.2% and the Nasdaq 2.5%, the worst week since Nov. 20. A bounce in chip stocks and a drop in oil offset worries about the Fed and AI spending.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
-      "source": "Yahoo Finance"
+      "headline": "Stocks end a rough week: Nasdaq +1.1% Friday, but the S&P 500 is down 3.2% for the week",
+      "note": "On Friday the S&P 500 rose 0.28% to 7,066.17, the Nasdaq 1.09% to 23,587.96, and the Dow fell 0.31% to 48,993.88. The S&P 500 sits about 9.6% below its Oct. 6 record, just shy of the 10% 'correction' line. Chips bounced and oil dropped; the Fed's rate hike and AI-funding worries drove the week's losses.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
+      "source": "The Company Chronicle"
     },
     {
       "tag": "Economy",
-      "headline": "Oil falls sharply, with WTI at its lowest since August",
-      "note": "Brent dropped nearly 6% to around $83 a barrel and WTI fell to $77. Traders pointed to a House vote to curb the Iran war and expectations of more supply next year. Cheaper oil can ease inflation pressure, which matters while the Fed is raising rates.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
-      "source": "Yahoo Finance"
+      "headline": "Oil drops about 6% and the 10-year yield eases to 4.88%",
+      "note": "WTI crude settled near $77 and energy stocks fell, while airlines such as United rose 10.8% on cheaper fuel. The 10-year Treasury yield slipped to 4.88% from 4.93% after the Fed's quarter-point hike on Wednesday. Next week's data: retail sales and flash PMI on Dec. 16, jobless claims on Dec. 17.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
+      "source": "The Company Chronicle"
     },
     {
       "tag": "Chips",
-      "headline": "Semiconductors rebound 4.2% after Thursday's slide",
-      "note": "Chip stocks led Friday's Nasdaq gain. Nvidia shares are still down by nearly half from their October record, as worries about AI data-center spending continue. Chip stocks matter for ML hiring because AI infrastructure budgets drive team sizes.",
-      "url": "https://newslantern.com/news/27619/2026-12-11/wall-street-steadies-friday-after-brutal-thursday-rout-triggered-by",
-      "source": "NewsLantern"
+      "headline": "Semiconductors jump 4.2% as Broadcom and Micron lead the rebound",
+      "note": "Broadcom rose 8.7%, Micron 6.6% and Nvidia 1.6% on Friday, after Thursday's AI-financing scare. Broadcom also raised its fiscal 2027 AI chip revenue target from $115 billion to $125 billion. Chip company budgets set how many ML roles get funded.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
+      "source": "The Company Chronicle"
     },
     {
-      "tag": "Economy",
-      "headline": "November inflation was 3.7%, and the Fed signals more hikes",
-      "note": "CPI inflation ran 3.7% year over year. The Fed raised rates to 4.00%-4.25% and signaled at least two more hikes in 2027. That combination drove Thursday's roughly 3% sell-off.",
-      "url": "https://newslantern.com/news/27619/2026-12-11/wall-street-steadies-friday-after-brutal-thursday-rout-triggered-by",
-      "source": "NewsLantern"
+      "tag": "AI",
+      "headline": "OpenAI launches GPT-6.3 Astra, its new flagship model",
+      "note": "It handles audio and video natively and has a 'persistent mode' in Codex and the API that can work on one request for hours, sometimes over a day. API price is unchanged at $8 per million input tokens and $40 per million output tokens. Useful to know if you build with agents or coding tools.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "OpenAI"
     },
     {
       "tag": "AI",
       "headline": "Anthropic delays its next frontier pretraining run to January",
-      "note": "In a Dec. 10 risk report update, Anthropic said it will improve weight security and alignment first. It also moved automated AI R&D risk from 'low' to 'uncertain'. Safety and security work is becoming a bigger part of how frontier models get built.",
+      "note": "In a Dec. 10 update to its August Risk Report, Anthropic moved automated AI R&D risk from 'low' to 'uncertain' and pushed next-gen pretraining from November to January. Safety and security work is increasingly shaping how fast frontier models ship.",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "source": "Anthropic"
     },
     {
       "tag": "AI",
-      "headline": "Anthropic launches 'Explore' in beta; Nvidia files its delayed 10-Q",
-      "note": "A French AI news roundup says Anthropic put Explore, a page that gathers artifacts, into beta on Dec. 9, and Nvidia filed its delayed quarterly report on the same day. Both details come from a roundup, not the primary sources.",
-      "url": "https://www.actuia.com/veille/2026-12-10/",
-      "source": "ActuIA"
+      "headline": "Anthropic and OpenAI issue a joint statement on cryptography weaknesses",
+      "note": "Researchers at both companies found weaknesses while testing unreleased models, and the statement backs a quick move to post-quantum cryptography standards. It shows frontier models getting good enough at security work to matter for policy.",
+      "url": "https://www.anthropic.com/news",
+      "source": "Anthropic"
+    },
+    {
+      "tag": "Tech",
+      "headline": "Nscale pauses construction of its 8-gigawatt West Virginia AI campus",
+      "note": "The campus has an Anthropic lease worth up to $44.6 billion, but Nscale is still seeking full financing, which it expects in Q1 2027. It also pushed its IPO to 2027 and cancelled a $1.65 billion Anyscale acquisition. It is a sign that funding for AI data centers is tightening.",
+      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "source": "CNBC"
     },
     {
       "tag": "Chips",
-      "headline": "Rapidus taps Nvidia for an AI 'virtual fab' after a 2nm delay",
-      "note": "Per Nikkei, as summarized by AI Weekly, the Japanese chipmaker will use Nvidia tools to simulate its factory. It shows AI being applied to chip manufacturing, a data-heavy field. Secondhand summary; not checked against Nikkei.",
-      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-09",
-      "source": "AI Weekly"
+      "headline": "Nvidia will keep ownership of systems it provides to regional cloud providers",
+      "note": "Jensen Huang told a House committee on Dec. 10 that Nvidia would retain ownership rather than sell the systems outright. One digest reported Nvidia fell 5.46% that day. This is a notable change in how the biggest AI chip maker sells hardware.",
+      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-12-2026-gpt-63-astra-ships-anthropic-slows-the-frontier-nvidia-keeps-5he6",
+      "source": "DEV Community (digest of HKCD and Chongqing Daily reports)"
     },
     {
       "tag": "Jobs",
-      "headline": "Tech layoffs reach 223,000 in 2026, above last year's 211,000",
-      "note": "A TrueUp tally reported by Stealth Agents counts the cuts as of Dec. 7. Separately, CompTIA data cited by FullStack puts tech unemployment at 2.8% in October versus 4.1% nationally. Layoffs are high, but demand for tech skills is still strong. Secondary sources.",
-      "url": "https://stealthagents.com/news/ai-cuts-223-000-tech-jobs-but-chip-and-security-roles-get-pricier",
-      "source": "Stealth Agents"
+      "headline": "Tech job postings fell 24% in November, though data science holds up better",
+      "note": "Dice reported the monthly drop after a 4% rise in October. Secondary sources say data scientist listings have grown about 15% over three years even as overall tech listings sit below their pre-pandemic peak. Treat these as rough signals, not firm figures.",
+      "url": "https://www.dice.com/hiring/?p=999887351",
+      "source": "Dice"
     }
   ],
   "learn": {
-    "n": 61,
-    "term": "Commodities (and why oil prices matter)",
-    "explain": "A commodity is a basic raw material that is bought and sold in bulk, such as oil, gold or wheat. Their prices move with supply and demand, and unlike a stock they are not a share in a company. Oil is especially important because it feeds into gas, shipping and manufacturing costs, so big moves can push inflation up or down. This week Brent crude dropped nearly 6% to around $83 a barrel, which eased some inflation worries even as stocks stayed shaky.",
-    "try": "Look up today's Brent and WTI prices and see how they differ."
+    "n": 62,
+    "term": "Bridge financing",
+    "explain": "Bridge financing is a short-term loan or funding that covers a company until its long-term money arrives. It is called a bridge because it spans the gap between now and a bigger deal, such as a large loan or an IPO. It usually costs more than long-term funding because the lender takes on extra risk. In today's news, Nscale's board is reportedly weighing bridge financing while it waits to close full funding for its West Virginia campus.",
+    "try": "Look up why a company might prefer a bridge loan to selling shares at a low price."
   },
   "learned": [
     "Earnings season and EPS",
@@ -125,6 +132,7 @@
     "Premarket trading",
     "Share buybacks",
     "Market breadth",
-    "Commodities (and why oil prices matter)"
+    "Commodities (and why oil prices matter)",
+    "Bridge financing"
   ]
 }

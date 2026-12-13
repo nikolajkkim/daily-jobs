@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T00:30+00:00",
- "feeds_ok": 82,
+ "generated": "2026-12-13T10:20+00:00",
+ "feeds_ok": 84,
  "feeds_total": 88,
  "companies": {
   "Anthropic": {
@@ -47,7 +47,7 @@
   },
   "DoorDash": {
    "status": "ok",
-   "open_jobs": 401,
+   "open_jobs": 400,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "doordashusa"
@@ -110,7 +110,7 @@
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 313,
+   "open_jobs": 315,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
@@ -138,7 +138,7 @@
   },
   "Brex": {
    "status": "ok",
-   "open_jobs": 285,
+   "open_jobs": 288,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "brex"
@@ -290,7 +290,7 @@
   },
   "ElevenLabs": {
    "status": "ok",
-   "open_jobs": 84,
+   "open_jobs": 83,
    "matches": 0,
    "ats": "ashby",
    "slug": "elevenlabs"
@@ -535,12 +535,16 @@
    "slug": "twitch"
   },
   "Warner Bros. Discovery": {
-   "status": "http 429",
+   "status": "ok",
+   "open_jobs": 44,
+   "matches": 0,
    "ats": "workday",
    "slug": "warnerbros"
   },
   "Disney": {
-   "status": "http 429",
+   "status": "ok",
+   "open_jobs": 8,
+   "matches": 0,
    "ats": "workday",
    "slug": "disney"
   },
