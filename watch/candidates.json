@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:20+00:00",
+ "generated": "2026-12-13T00:30+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
   {
@@ -18,25 +18,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "title": "Data Management Science Intern",
-   "location": "Remote in USA",
-   "url": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false",
-   "posted": "2026-12-11",
-   "company": "BioMarin",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Data Science Intern",
@@ -54,63 +36,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "title": "Graduate Data Science Intern",
-   "location": "Minneapolis, MN",
-   "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors",
-   "posted": "2026-12-11",
-   "company": "Allianz",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "title": "Agentic AI Intern",
-   "location": "Sunnyvale, CA",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20082",
-   "posted": "2026-12-11",
-   "company": "Synopsys",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "title": "Applied AI Research Intern",
-   "location": "Chicago, IL",
-   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121",
-   "posted": "2026-12-11",
-   "company": "CME Group",
-   "terms": [
-    "Summer 2027",
-    "Fall 2027",
-    "Spring 2028"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "AI Research Intern",
@@ -128,7 +54,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Market Data and Product Value Intern",
@@ -146,7 +72,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Research Scientist Intern - Machine Perception for Input and Interaction",
@@ -161,7 +87,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Artificial Intelligence / Software Developer Intern",
@@ -179,7 +105,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Software Engineering & AI Intern",
@@ -197,7 +123,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Summer Intern - Data Analysis & Performance Reporting",
@@ -212,146 +138,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "title": "Student Data Science and Engineering Intern - Data Science and Engineering",
-   "location": "Urbandale, IA / Ames, IA",
-   "url": "https://johndeere.eightfold.ai/careers/job/137484901046",
-   "posted": "2026-12-10",
-   "company": "John Deere",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "title": "Data Science, Omics Intern",
-   "location": "Somerset County, NJ",
-   "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762567005",
-   "posted": "2026-12-10",
-   "company": "Legend Biotech",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "title": "Master Data Management & Governance Intern",
-   "location": "Raritan, NJ",
-   "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762592005",
-   "posted": "2026-12-10",
-   "company": "Legend Biotech",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "title": "AI for Biology Fellow",
-   "location": "Boston, MA",
-   "url": "https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application?embed=true",
-   "posted": "2026-12-10",
-   "company": "Basecamp Research",
-   "terms": [
-    "Spring 2027",
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "title": "AI Integration Intern",
-   "location": "Albion, IN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166533729",
-   "posted": "2026-12-10",
-   "company": "Bosch Home Comfort",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "title": "Data Product Management Intern",
-   "location": "Kansas City, MO",
-   "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1",
-   "posted": "2026-12-10",
-   "company": "UMB",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "title": "Artificial Intelligence/Machine Learning Associate Intern",
-   "location": "Chantilly, VA",
-   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852",
-   "posted": "2026-12-10",
-   "company": "General Dynamics Information Technology",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "Associate's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "title": "Data Analytics Associate Internship",
-   "location": "Chantilly, VA",
-   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857",
-   "posted": "2026-12-10",
-   "company": "General Dynamics Information Technology",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "Associate's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   }
  ]
 }

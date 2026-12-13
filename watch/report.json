@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:20+00:00",
+ "generated": "2026-12-13T00:30+00:00",
  "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
@@ -26,7 +26,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "open_jobs": 734,
+   "open_jobs": 732,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "stripe"
@@ -68,7 +68,7 @@
   },
   "Pinterest": {
    "status": "ok",
-   "open_jobs": 131,
+   "open_jobs": 130,
    "matches": 3,
    "ats": "greenhouse",
    "slug": "pinterest"
@@ -82,7 +82,7 @@
   },
   "Coinbase": {
    "status": "ok",
-   "open_jobs": 243,
+   "open_jobs": 245,
    "matches": 2,
    "ats": "greenhouse",
    "slug": "coinbase"
@@ -103,14 +103,14 @@
   },
   "Cloudflare": {
    "status": "ok",
-   "open_jobs": 553,
+   "open_jobs": 551,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "cloudflare"
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 314,
+   "open_jobs": 313,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
@@ -243,7 +243,7 @@
   },
   "OpenAI": {
    "status": "ok",
-   "open_jobs": 905,
+   "open_jobs": 904,
    "matches": 0,
    "ats": "ashby",
    "slug": "openai"
@@ -283,7 +283,7 @@
   },
   "Cohere": {
    "status": "ok",
-   "open_jobs": 114,
+   "open_jobs": 117,
    "matches": 0,
    "ats": "ashby",
    "slug": "cohere"
@@ -595,15 +595,15 @@
   },
   "Oura": {
    "status": "ok",
-   "open_jobs": 107,
+   "open_jobs": 105,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "oura"
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 285,
-   "matches": 285,
+   "open_jobs": 282,
+   "matches": 282,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }

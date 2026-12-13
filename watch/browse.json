@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:20+00:00",
+ "generated": "2026-12-13T00:30+00:00",
  "jobs": [
   {
    "id": "w-5940a7753ab7",
@@ -13,55 +13,11 @@
    "found": "2026-12-12"
   },
   {
-   "id": "w-6087076a5231",
-   "company": "BioMarin",
-   "title": "Data Management Science Intern",
-   "location": "Remote in USA",
-   "url": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-11",
-   "found": "2026-12-11"
-  },
-  {
    "id": "w-ab902888b261",
    "company": "Komatsu",
    "title": "Data Science Intern",
    "location": "Warrendale, PA",
    "url": "https://komatsu.jobs/job/Warrendale-Data-Science-Intern-PA-15086/1456411300/?ats=successfactors",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-11",
-   "found": "2026-12-12"
-  },
-  {
-   "id": "w-b11a89d493e1",
-   "company": "Allianz",
-   "title": "Graduate Data Science Intern",
-   "location": "Minneapolis, MN",
-   "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-11",
-   "found": "2026-12-12"
-  },
-  {
-   "id": "w-f10adf6a182c",
-   "company": "Synopsys",
-   "title": "Agentic AI Intern",
-   "location": "Sunnyvale, CA",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20082",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-11",
-   "found": "2026-12-12"
-  },
-  {
-   "id": "w-098473384e61",
-   "company": "CME Group",
-   "title": "Applied AI Research Intern",
-   "location": "Chicago, IL",
-   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-11",
@@ -194,17 +150,6 @@
    "title": "Data Product Management Intern",
    "location": "Kansas City, MO",
    "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-10",
-   "found": "2026-12-11"
-  },
-  {
-   "id": "w-94e4dea16f68",
-   "company": "General Dynamics Information Technology",
-   "title": "Artificial Intelligence/Machine Learning Associate Intern",
-   "location": "Chantilly, VA",
-   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-10",
@@ -2178,28 +2123,6 @@
    "category": "tech",
    "posted": "2026-10-29",
    "found": "2026-10-31"
-  },
-  {
-   "id": "w-216d2c5e67b5",
-   "company": "CAMS",
-   "title": "Application Performance Monitoring Predictive Analytics Engineer Intern",
-   "location": "Houston, TX",
-   "url": "https://jobs.lever.co/camstex/b4aac4f1-7f7e-4851-948b-bb61a30bc4d9/apply",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-28",
-   "found": "2026-10-28"
-  },
-  {
-   "id": "w-ec404f83c7e9",
-   "company": "Berkshire Hathaway Energy",
-   "title": "Data Systems Intern",
-   "location": "Bridgeport, WV",
-   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005970",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-28",
-   "found": "2026-10-29"
   }
  ]
 }
