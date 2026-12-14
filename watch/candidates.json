@@ -1,7 +1,22 @@
 {
- "generated": "2026-12-13T10:20+00:00",
+ "generated": "2026-12-14T00:06+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
+  {
+   "title": "Data & Analytics Intern",
+   "location": "Boston, MA",
+   "url": "https://connellypartners.bamboohr.com/careers/223/",
+   "posted": "2026-12-13",
+   "company": "Connelly Partners",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
   {
    "title": "Digital Product Analytics Intern",
    "location": "NYC",
@@ -18,127 +33,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "title": "Data Science Intern",
-   "location": "Warrendale, PA",
-   "url": "https://komatsu.jobs/job/Warrendale-Data-Science-Intern-PA-15086/1456411300/?ats=successfactors",
-   "posted": "2026-12-11",
-   "company": "Komatsu",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "title": "AI Research Intern",
-   "location": "Mountain View, CA",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8982023002",
-   "posted": "2026-12-11",
-   "company": "Atoms",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "title": "Market Data and Product Value Intern",
-   "location": "Green Bay, WI",
-   "url": "https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447",
-   "posted": "2026-12-11",
-   "company": "Barry-Wehmiller",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "title": "Research Scientist Intern - Machine Perception for Input and Interaction",
-   "location": "Burlingame, CA / Redmond, WA / Menlo Park, CA",
-   "url": "https://www.metacareers.com/jobs/1129574636745960",
-   "posted": "2026-12-11",
-   "company": "Meta",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "title": "Artificial Intelligence / Software Developer Intern",
-   "location": "Sterling, VA",
-   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1",
-   "posted": "2026-12-11",
-   "company": "General Dynamics Information Technology",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "title": "Software Engineering & AI Intern",
-   "location": "Richmond, VA",
-   "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447",
-   "posted": "2026-12-11",
-   "company": "CarMax",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "title": "Summer Intern - Data Analysis & Performance Reporting",
-   "location": "Jersey City, NJ",
-   "url": "https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false",
-   "posted": "2026-12-11",
-   "company": "Port Authority NY NJ",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-14"
   }
  ]
 }

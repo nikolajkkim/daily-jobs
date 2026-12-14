@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T10:20+00:00",
- "feeds_ok": 84,
+ "generated": "2026-12-14T00:06+00:00",
+ "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
   "Anthropic": {
@@ -19,14 +19,14 @@
   },
   "Databricks": {
    "status": "ok",
-   "open_jobs": 802,
+   "open_jobs": 801,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "databricks"
   },
   "Stripe": {
    "status": "ok",
-   "open_jobs": 732,
+   "open_jobs": 730,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "stripe"
@@ -89,7 +89,7 @@
   },
   "Robinhood": {
    "status": "ok",
-   "open_jobs": 188,
+   "open_jobs": 187,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "robinhood"
@@ -103,21 +103,21 @@
   },
   "Cloudflare": {
    "status": "ok",
-   "open_jobs": 551,
+   "open_jobs": 553,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "cloudflare"
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 315,
+   "open_jobs": 318,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
   },
   "MongoDB": {
    "status": "ok",
-   "open_jobs": 450,
+   "open_jobs": 448,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "mongodb"
@@ -166,7 +166,7 @@
   },
   "Toast": {
    "status": "ok",
-   "open_jobs": 268,
+   "open_jobs": 267,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "toast"
@@ -187,7 +187,7 @@
   },
   "Dropbox": {
    "status": "ok",
-   "open_jobs": 91,
+   "open_jobs": 89,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "dropbox"
@@ -215,14 +215,14 @@
   },
   "Waymo": {
    "status": "ok",
-   "open_jobs": 332,
+   "open_jobs": 333,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "waymo"
   },
   "Anduril": {
    "status": "ok",
-   "open_jobs": 2635,
+   "open_jobs": 2634,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "andurilindustries"
@@ -257,7 +257,7 @@
   },
   "Perplexity": {
    "status": "ok",
-   "open_jobs": 146,
+   "open_jobs": 147,
    "matches": 0,
    "ats": "ashby",
    "slug": "perplexity"
@@ -276,14 +276,14 @@
   },
   "Harvey": {
    "status": "ok",
-   "open_jobs": 337,
+   "open_jobs": 334,
    "matches": 0,
    "ats": "ashby",
    "slug": "harvey"
   },
   "Cohere": {
    "status": "ok",
-   "open_jobs": 117,
+   "open_jobs": 118,
    "matches": 0,
    "ats": "ashby",
    "slug": "cohere"
@@ -535,16 +535,12 @@
    "slug": "twitch"
   },
   "Warner Bros. Discovery": {
-   "status": "ok",
-   "open_jobs": 44,
-   "matches": 0,
+   "status": "http 429",
    "ats": "workday",
    "slug": "warnerbros"
   },
   "Disney": {
-   "status": "ok",
-   "open_jobs": 8,
-   "matches": 0,
+   "status": "http 429",
    "ats": "workday",
    "slug": "disney"
   },
@@ -606,8 +602,8 @@
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 282,
-   "matches": 282,
+   "open_jobs": 276,
+   "matches": 276,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }

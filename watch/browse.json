@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-13T10:20+00:00",
+ "generated": "2026-12-14T00:06+00:00",
  "jobs": [
+  {
+   "id": "w-6e43c6d6065f",
+   "company": "Connelly Partners",
+   "title": "Data & Analytics Intern",
+   "location": "Boston, MA",
+   "url": "https://connellypartners.bamboohr.com/careers/223/",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-13",
+   "found": "2026-12-14"
+  },
   {
    "id": "w-5940a7753ab7",
    "company": "Tiffany & Co.",
@@ -51,17 +62,6 @@
    "title": "Research Scientist Intern - Machine Perception for Input and Interaction",
    "location": "Burlingame, CA / Redmond, WA / Menlo Park, CA",
    "url": "https://www.metacareers.com/jobs/1129574636745960",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-11",
-   "found": "2026-12-12"
-  },
-  {
-   "id": "w-88df3e9051e9",
-   "company": "General Dynamics Information Technology",
-   "title": "Artificial Intelligence / Software Developer Intern",
-   "location": "Sterling, VA",
-   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-11",
@@ -178,17 +178,6 @@
    "found": "2026-12-09"
   },
   {
-   "id": "w-f2d0ad939119",
-   "company": "Persona AI",
-   "title": "Data Collection Engineer Intern",
-   "location": "Houston, TX",
-   "url": "https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-09",
-   "found": "2026-12-09"
-  },
-  {
    "id": "w-b1089272e622",
    "company": "Lowes Foods Grocery Stores",
    "title": "Data Analytics & Analytics Intern",
@@ -266,17 +255,6 @@
    "found": "2026-12-08"
   },
   {
-   "id": "w-b2499a3657fd",
-   "company": "Samsung",
-   "title": "Generative AI Software Engineer Intern",
-   "location": "San Jose, CA",
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-08",
-   "found": "2026-12-08"
-  },
-  {
    "id": "w-623c0ff306ca",
    "company": "Innovative Defense Technologies",
    "title": "AI Software Engineer Intern",
@@ -299,33 +277,11 @@
    "found": "2026-12-08"
   },
   {
-   "id": "w-8ba32b92fb51",
-   "company": "Marmon Holdings",
-   "title": "AI Development Intern - Data Services",
-   "location": "Chicago, IL",
-   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-08",
-   "found": "2026-12-08"
-  },
-  {
    "id": "w-8cf4cb82e308",
    "company": "Leidos",
    "title": "Data Engineer Intern",
    "location": "Fort Belvoir, VA",
    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-08",
-   "found": "2026-12-09"
-  },
-  {
-   "id": "w-1a6c7270fc8c",
-   "company": "GEICO",
-   "title": "TDP Software and AI Intern",
-   "location": "Palo Alto, CA / NYC / Bethesda, MD",
-   "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-08",
@@ -2089,39 +2045,6 @@
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-10-30",
-   "found": "2026-10-31"
-  },
-  {
-   "id": "w-d99f53e0f40b",
-   "company": "University of Miami",
-   "title": "Data Science & AI Intern",
-   "location": "Miami, FL",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Data-Science---AI-Intern_R100102549",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-30",
-   "found": "2026-10-31"
-  },
-  {
-   "id": "w-743d4a6fdcc5",
-   "company": "Microsoft",
-   "title": "Applied Scientist Intern",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557050150",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-29",
-   "found": "2026-10-30"
-  },
-  {
-   "id": "w-aa3ebcb24e31",
-   "company": "AXA",
-   "title": "Underwriting Data & Analytics Intern",
-   "location": "NYC",
-   "url": "https://careers.axa.com/jobs/25498?icims=1",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-10-29",
    "found": "2026-10-31"
   }
  ]
