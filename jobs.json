@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-13",
-    "found": 4,
-    "note": "4 new roles (2 posted Dec 8, 1 Dec 8 Samsung, 1 Dec 11) · 0 to browse · no new reports (latest Nov 19, already handled) · checked 6 old listings, none closed. Problem: only 4 verifiable Summer 2027 roles; KLA, Atoms, Woven, Komatsu state no summer term, ASML/RTX/Meta pages wouldn't load, NY Life DS posting is removed, golf and Ashby searches found nothing new."
+    "date": "2026-12-14",
+    "found": 0,
+    "note": "0 new daily picks · 1 to browse (GoFundMe) · no new reports (reports fetch returned only a summary, latest known Nov 19 already handled) · Problem: no eligible Summer 2027 role was newly posted; both feed candidates are analyst roles with no summer term, and recent watch/browse items were undergrad/PhD-only, unspecified term, or already tried; golf search found no ML internship. Section B skipped."
   },
   "jobs": [
     {
@@ -3457,6 +3457,18 @@
       "fit": "strong",
       "why": "Summer 2027 with graduation window Fall 2027 to Summer 2028, which matches your Dec 2027 date. Python/SQL, ML evaluation and label-noise work line up with your XGBoost and PPO/LiDAR projects.",
       "found": "2026-12-10",
+      "category": "tech"
+    },
+    {
+      "id": "gofundme-decision-science-intern-2027",
+      "company": "GoFundMe",
+      "title": "Decision Science Intern, Summer 2027",
+      "location": "San Francisco, CA (hybrid)",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
+      "fit": "good",
+      "why": "Summer 2027 (early June to early August), open to master's students entering their final year, which matches your Dec 2027 graduation. You'd design experiments and build ML systems on donor behavior, which fits your XGBoost and imbalanced-data work; pay is $50/hr.",
+      "found": "2026-12-14",
       "category": "tech"
     }
   ]
