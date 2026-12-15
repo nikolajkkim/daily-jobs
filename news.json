@@ -1,75 +1,75 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks end a rough week: S&P 500 down 3.2%, though Friday brought a chip-led bounce",
-      "note": "On Friday the S&P 500 rose 0.28% to 7,066.17 and the Nasdaq 1.09% to 23,587.96, while the Dow fell 0.31% to 48,993.88. The S&P 500 is about 9.6% below its Oct. 6 high, just shy of the 10% 'correction' line. Monday's close wasn't available yet, so this is the latest full session.",
-      "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
+      "headline": "S&P 500 falls 1.2% and is back in a correction after an early rally fades",
+      "note": "On Monday the S&P 500 fell 1.2% to 6,984.58, the Dow 1.0% to 48,499.55 and the Nasdaq 1.2% to 23,308.75. The S&P 500 closed 10.7% below its Oct. 6 record, with banks and chip stocks leading the drop after morning gains disappeared.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
       "source": "The Company Chronicle"
     },
     {
       "tag": "Economy",
-      "headline": "Oil falls about 6% and the 10-year Treasury yield eases to 4.88%",
-      "note": "January WTI crude settled near $77, and energy stocks fell about 4.8% while airlines jumped on cheaper fuel. The 10-year yield dipped from 4.93% a day earlier. Lower oil and yields ease pressure on growth and tech stocks.",
-      "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
+      "headline": "Fed raised rates a quarter point last week; wholesale inflation and retail sales are next",
+      "note": "On Dec. 9 the Fed raised its target range by 0.25 percentage point to 4%–4.25%, in a 12-0 vote, saying inflation is still elevated. Worries about high rates weighed on bank stocks Monday. A wholesale inflation report is due Tuesday and retail sales Wednesday.",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "Federal Reserve"
+    },
+    {
+      "tag": "Tech",
+      "headline": "Oracle's cloud revenue jumps 146%, but it burned $24.4 billion in cash",
+      "note": "Quarterly revenue rose 38% to $22.1 billion and the stock rose about 3% after hours. Free cash flow was negative $24.4 billion because data center spending came earlier than planned. It shows how much cash the AI buildout is eating.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
       "source": "The Company Chronicle"
     },
     {
       "tag": "Chips",
-      "headline": "Semiconductors rebound about 4.2% after Thursday's 4.7% drop",
-      "note": "Broadcom and Micron led the bounce. Chip stocks are the market's AI mood gauge, and chip company budgets decide how many ML roles get funded.",
-      "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
+      "headline": "Chip stocks give back gains: Broadcom swings from +4.4% to −0.8%, Micron from +6.6% to −2.3%",
+      "note": "Data center and chip names reversed during the day on AI financing worries. Chip stocks are the market's AI mood gauge, and their budgets decide how many ML roles get funded.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
       "source": "The Company Chronicle"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI's GPT-6.3 Astra gets a mostly positive first reaction",
-      "note": "Reviewers say it fixes most complaints about GPT-6.2, with native audio and video understanding and a 24-hour 'persistent mode'. API pricing is $8 in / $40 out per million tokens below 272K input tokens, the same as before. Worth trying if you build with coding agents.",
+      "headline": "Anthropic's first big lock-up expires today: up to 303 million shares can be sold",
+      "note": "Select pre-IPO holders may sell from today, about 31% of the shares sold in the November IPO ($83 a share). Not everyone will sell. Anthropic also joins the Nasdaq-100 on Dec. 21.",
+      "url": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/",
+      "source": "Crypto Briefing"
+    },
+    {
+      "tag": "AI",
+      "headline": "Google reportedly pauses work with AI data vendor Mercor",
+      "note": "Forbes reported the pause, which follows a public dispute over whether U.S. data vendors help Chinese AI firms. Google declined to comment and Mercor's CEO denied the allegations. Data labeling is a common entry point for AI-adjacent work.",
+      "url": "https://aiweekly.co/alerts/google-pauses-20b-ai-data-labeler-mercor-after-public-fight-over",
+      "source": "AI Weekly"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI's GPT-6.3 Astra is still the model people are testing",
+      "note": "Reviewers say it fixes most complaints about GPT-6.2, with native audio and video understanding and a 24-hour 'persistent mode'. Worth trying if you build with coding agents.",
       "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
       "source": "VentureBeat"
     },
     {
-      "tag": "AI",
-      "headline": "Anthropic joins the Nasdaq-100 on Dec. 21",
-      "note": "Nasdaq said Anthropic (ANT) enters the index before the open that Monday under its fast-entry rule for new listings. One estimate puts passive fund buying near $12.7 billion, but coverage warns index entry doesn't guarantee a price gain: SpaceX fell nearly 7% the day it joined in July.",
-      "url": "https://www.businesstoday.com.my/2026/12/04/anthropic-to-join-nasdaq-100-on-dec-21-after-volatile-ipo-debut/",
-      "source": "Business Today"
-    },
-    {
       "tag": "Chips",
-      "headline": "Senators press Nvidia over Singapore sales; reply deadline is today",
-      "note": "Sens. Warren and Wyden asked why Nvidia stopped reporting Singapore-billed revenue separately and whether chips were diverted to China. Nvidia says it hasn't knowingly sold restricted chips to diverters. These are the senators' questions, not findings, but export rules shape the AI chip business.",
-      "url": "https://aa.com.tr/en/americas/us-senators-press-nvidia-ceo-over-singapore-sales-reporting-china-chip-diversion/4146140",
-      "source": "Anadolu Agency"
-    },
-    {
-      "tag": "AI",
-      "headline": "Google says Gemini 4 is close, but still has no date",
-      "note": "Google DeepMind's Koray Kavukcuoglu said earlier that Gemini 4 is in post-training and should ship well before year-end. Google has not announced a date, price or benchmarks, so treat timing as unconfirmed.",
-      "url": "https://thenextweb.com/news/gemini-4-release-kavukcuoglu-post-training",
-      "source": "The Next Web"
-    },
-    {
-      "tag": "Jobs",
-      "headline": "Tech job postings fell 24% in November; data roles hold up better",
-      "note": "Dice says postings dropped 24% month over month after a 4% rise in October. Indeed data cited by Interview Query shows data and analytics postings above a year ago. A soft overall market, but data science is holding up better than most tech roles.",
-      "url": "https://www.dice.com/hiring/?p=999887351",
-      "source": "Dice"
+      "headline": "Senators' Nvidia Singapore deadline passes; no public reply found yet",
+      "note": "Sens. Warren and Wyden asked why Nvidia stopped reporting Singapore-billed revenue and whether chips reached China. Their deadline was Dec. 14. Nvidia says it hasn't sold restricted chips to customers it believed were diverting them. The letter raises questions, not findings.",
+      "url": "https://www.ibtimes.co.uk/nvidia-singapore-sales-23-6-billion-senators-1836476",
+      "source": "IBTimes"
     },
     {
       "tag": "NYC",
       "headline": "NYC startup funding stays active: Blackbird Health raises $32M",
-      "note": "AlleyWatch's weekly report for Dec. 7 lists the round. NYC startups raised $5.69 billion in Q3, up 7% from a year earlier but on about 40% fewer deals, so money is going to fewer, bigger companies.",
+      "note": "AlleyWatch's weekly report for Dec. 7 lists the round. The previous weekly tally I saw (week ending Nov. 21) was 13 deals and over $422M for NYC startups, a decent sign for local internship openings.",
       "url": "https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/",
       "source": "AlleyWatch"
     }
   ],
   "learn": {
-    "n": 63,
-    "term": "Index inclusion (passive fund buying)",
-    "explain": "Index funds and ETFs must hold every stock in the index they track. When a company is added, those funds have to buy its shares, which can create a burst of demand on the effective date. Anthropic joins the Nasdaq-100 on Dec. 21, and over 200 products track that index. But traders often buy early, so the price may already reflect the news. SpaceX actually fell nearly 7% the day it joined in July.",
-    "try": "Look up the 'index inclusion effect' and why the price move often happens before the stock is actually added."
+    "n": 64,
+    "term": "Public float",
+    "explain": "Float is the number of a company's shares that regular investors can actually trade. Shares held by insiders under a lock-up don't count yet. Today up to 303 million Anthropic shares can start trading, which one analyst estimated could raise the float by about 21%. A bigger float usually means easier trading, but more potential sellers too.",
+    "try": "Look up 'float vs shares outstanding' for a stock you know, such as Nvidia."
   },
   "learned": [
     "Earnings season and EPS",
@@ -134,6 +134,7 @@
     "Market breadth",
     "Commodities (and why oil prices matter)",
     "Bridge financing",
-    "Index inclusion (passive fund buying)"
+    "Index inclusion (passive fund buying)",
+    "Public float"
   ]
 }

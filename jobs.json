@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-14",
-    "found": 0,
-    "note": "0 new daily picks · 1 to browse (GoFundMe) · no new reports (reports fetch returned only a summary, latest known Nov 19 already handled) · Problem: no eligible Summer 2027 role was newly posted; both feed candidates are analyst roles with no summer term, and recent watch/browse items were undergrad/PhD-only, unspecified term, or already tried; golf search found no ML internship. Section B skipped."
+    "date": "2026-12-15",
+    "found": 5,
+    "note": "5 new roles (posted Dec 14) · 0 to browse · no new reports · Problem: Section B skipped; Workday/Ashby pages (T-Mobile, Global Partners, Mistral) did not load, so those picks rely on feed data; Gallup/TWG discovery hits were closed or 404."
   },
   "jobs": [
     {
@@ -2786,6 +2786,71 @@
       "found": "2026-12-13",
       "posted": "2026-12-11",
       "category": "tech"
+    },
+    {
+      "id": "biomarin-ai-data-scientist-intern-2027",
+      "company": "BioMarin",
+      "title": "AI Data Scientist Intern",
+      "location": "Remote, USA",
+      "source": "Jobvite",
+      "url": "https://jobs.jobvite.com/biomarin/job/oPHcBfw3",
+      "fit": "good",
+      "why": "Summer 2027 (May–June start, 10–12 weeks), and master's students are explicitly welcome. Your LLaMA retrieval and few-shot prompting work fits building AI workflows on clinical data; the posting says remote but also mentions relocating or hybrid, so check that.",
+      "found": "2026-12-15",
+      "category": "tech",
+      "posted": "2026-12-14"
+    },
+    {
+      "id": "synopsys-ai-engineer-intern-2027",
+      "company": "Synopsys",
+      "title": "AI Engineer Intern",
+      "location": "Sunnyvale, CA",
+      "source": "Company site",
+      "url": "https://synopsys.avature.net/careers/JobDetail/20050",
+      "fit": "good",
+      "why": "Summer 2027 (May start, 12 weeks), and a master's is preferred. You would prototype and evaluate AI approaches against baselines, which matches your PPO and DistilBERT work, but the coding is mostly Java, Go or TypeScript.",
+      "found": "2026-12-15",
+      "category": "tech",
+      "posted": "2026-12-14"
+    },
+    {
+      "id": "tmobile-ai-engineer-intern-2027",
+      "company": "T-Mobile",
+      "title": "AI Engineer Intern (Summer 2027)",
+      "location": "Bellevue, WA",
+      "source": "Workday",
+      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737",
+      "fit": "good",
+      "why": "Summer 2027 AI engineering internship; the feed lists no degree restriction. Your LLM retrieval and PyTorch / Hugging Face experience applies. I couldn't load the page, so confirm it is open and accepts master's students.",
+      "found": "2026-12-15",
+      "category": "tech",
+      "posted": "2026-12-14"
+    },
+    {
+      "id": "tmobile-intentcx-ai-agents-intern-2027",
+      "company": "T-Mobile",
+      "title": "AI Engineering Intern – IntentCX AI Agents Team (Summer 2027)",
+      "location": "Bellevue, WA",
+      "source": "Workday",
+      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639",
+      "fit": "good",
+      "why": "Summer 2027 role on an AI agents team. Your LLM pipeline with prompting and embeddings is a close match. I couldn't load the page, so confirm eligibility and that it is still open.",
+      "found": "2026-12-15",
+      "category": "tech",
+      "posted": "2026-12-14"
+    },
+    {
+      "id": "globalpartners-data-science-intern-2027",
+      "company": "Global Partners",
+      "title": "Data Science Intern (Summer 2027)",
+      "location": "Newton, MA",
+      "source": "Workday",
+      "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284",
+      "fit": "stretch",
+      "why": "Summer 2027 data science internship that accepts master's students. Your XGBoost work on 14M+ IoT readings maps to its data work, but the energy and retail focus is a gap. I couldn't load the page, so confirm it is open.",
+      "found": "2026-12-15",
+      "category": "tech",
+      "posted": "2026-12-14"
     }
   ],
   "browse": [
