@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "found": 5,
-    "note": "5 new roles (posted Dec 14) · 0 to browse · no new reports · Problem: Section B skipped; Workday/Ashby pages (T-Mobile, Global Partners, Mistral) did not load, so those picks rely on feed data; Gallup/TWG discovery hits were closed or 404."
+    "note": "5 new roles (posted Dec 14–15) · 0 to browse · no new reports · B: 3 of 6 checks loaded, none closed · Problem: Snap, Silna, Lands' End, NVIDIA, Corcept pages did not load, so those picks rely on feed data; discovery searches found nothing new."
   },
   "jobs": [
     {
@@ -2851,6 +2851,71 @@
       "found": "2026-12-15",
       "category": "tech",
       "posted": "2026-12-14"
+    },
+    {
+      "id": "snap-mle-intern-2027",
+      "company": "Snap",
+      "title": "Machine Learning Engineer Intern",
+      "location": "Bellevue, WA / Sunnyvale, CA",
+      "source": "Workday",
+      "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI",
+      "fit": "strong",
+      "why": "Summer 2027 ML engineering internship; your PyTorch/Hugging Face work and the LLaMA retrieval pipeline map well. The posting page wouldn't load for me, so confirm degree level and dates when you apply.",
+      "found": "2026-12-16",
+      "posted": "2026-12-14",
+      "category": "tech"
+    },
+    {
+      "id": "whisker-mle-intern-2027",
+      "company": "Whisker",
+      "title": "Machine Learning Engineer Intern",
+      "location": "Auburn Hills, MI",
+      "source": "Company site",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206",
+      "fit": "good",
+      "why": "Summer 2027 (May–Aug), open to BS or MS in STEM. Python, scikit-learn, XGBoost and SQL are all on your resume, but it is onsite in Michigan.",
+      "found": "2026-12-16",
+      "posted": "2026-12-15",
+      "category": "tech"
+    },
+    {
+      "id": "silna-health-applied-ai-engineer-intern-2027",
+      "company": "Silna Health",
+      "title": "Applied AI Engineer Intern",
+      "location": "NYC",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f",
+      "fit": "good",
+      "why": "NYC applied AI role listed for Summer 2027; your LLM retrieval and few-shot prompting experience fits. The page showed only the title, so check the details yourself.",
+      "found": "2026-12-16",
+      "posted": "2026-12-15",
+      "category": "tech"
+    },
+    {
+      "id": "lands-end-masters-data-science-ai-intern-2027",
+      "company": "Lands' End",
+      "title": "Master's Level Intern - Data Science & AI",
+      "location": "Dodgeville, WI",
+      "source": "Company site",
+      "url": "https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e",
+      "fit": "good",
+      "why": "Master's-level Data Science & AI intern, Summer 2027 per the feed, so your Columbia degree is the target. Location is rural Wisconsin and the page wouldn't load for me.",
+      "found": "2026-12-16",
+      "posted": "2026-12-15",
+      "category": "tech"
+    },
+    {
+      "id": "nvidia-applied-physics-ml-research-intern-2027",
+      "company": "NVIDIA",
+      "title": "Applied Physics ML Research Intern - Summer 2027",
+      "location": "Santa Clara, CA",
+      "source": "Workday",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239",
+      "fit": "stretch",
+      "why": "Summer 2027, Master's/PhD per the feed. Your GAM/neural-net bridge damage modeling and PyTorch background help, but it likely expects physics-informed ML experience you haven't shown.",
+      "found": "2026-12-16",
+      "posted": "2026-12-15",
+      "category": "tech"
     }
   ],
   "browse": [

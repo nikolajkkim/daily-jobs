@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "items": [
     {
       "tag": "Markets",
-      "headline": "S&P 500 falls 1.2% and is back in a correction after an early rally fades",
-      "note": "On Monday the S&P 500 fell 1.2% to 6,984.58, the Dow 1.0% to 48,499.55 and the Nasdaq 1.2% to 23,308.75. The S&P 500 closed 10.7% below its Oct. 6 record, with banks and chip stocks leading the drop after morning gains disappeared.",
+      "headline": "Latest confirmed close: S&P 500 fell 1.2% Monday, back in a correction",
+      "note": "I couldn't find a confirmed close for Tuesday, so these are Monday's numbers: S&P 500 down 1.2% to 6,984.58, Dow down 1.0% to 48,499.55, Nasdaq down 1.2% to 23,308.75, after a morning rally faded. The Dow's fourth straight loss left it at its lowest close since Nov. 20.",
       "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
       "source": "The Company Chronicle"
     },
     {
       "tag": "Economy",
-      "headline": "Fed raised rates a quarter point last week; wholesale inflation and retail sales are next",
-      "note": "On Dec. 9 the Fed raised its target range by 0.25 percentage point to 4%–4.25%, in a 12-0 vote, saying inflation is still elevated. Worries about high rates weighed on bank stocks Monday. A wholesale inflation report is due Tuesday and retail sales Wednesday.",
+      "headline": "Wholesale prices fell 0.1% in November, but are up 5.7% from a year ago",
+      "note": "The Labor Department's producer price index (PPI) for final demand dipped 0.1% for the month on a seasonally adjusted basis, yet rose 5.7% over 12 months before adjustment. Prices are still rising fast on a yearly basis, which is why the Fed raised rates last week.",
+      "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "source": "Bureau of Labor Statistics"
+    },
+    {
+      "tag": "Economy",
+      "headline": "Fed raised rates a quarter point last week; retail sales are due Wednesday",
+      "note": "On Dec. 9 the Fed raised its target range by 0.25 percentage point to 4%–4.25%, in a 12-0 vote, saying inflation is still elevated. Higher rates make borrowing costlier for companies, which can slow hiring.",
       "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "source": "Federal Reserve"
     },
     {
+      "tag": "AI",
+      "headline": "Anthropic's first lock-up expired Tuesday: up to 303 million shares can now be sold",
+      "note": "The Dec. 15 tranche covers 174 million Class A and 129 million Class N shares, and holders aren't required to sell. The stock slipped about 3% after hours on Dec. 11's $121.64 close, with no single cause tied to it. Anthropic joins the Nasdaq-100 on Dec. 21.",
+      "url": "https://cryptobriefing.com/anthropic-shares-slip-after-hours-trading/",
+      "source": "Crypto Briefing"
+    },
+    {
       "tag": "Tech",
       "headline": "Oracle's cloud revenue jumps 146%, but it burned $24.4 billion in cash",
-      "note": "Quarterly revenue rose 38% to $22.1 billion and the stock rose about 3% after hours. Free cash flow was negative $24.4 billion because data center spending came earlier than planned. It shows how much cash the AI buildout is eating.",
+      "note": "Quarterly revenue rose 38% to $22.1 billion. Free cash flow was negative $24.4 billion because data center spending came earlier than planned. It shows how much cash the AI buildout is eating.",
       "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
       "source": "The Company Chronicle"
     },
     {
       "tag": "Chips",
-      "headline": "Chip stocks give back gains: Broadcom swings from +4.4% to −0.8%, Micron from +6.6% to −2.3%",
-      "note": "Data center and chip names reversed during the day on AI financing worries. Chip stocks are the market's AI mood gauge, and their budgets decide how many ML roles get funded.",
+      "headline": "Chip stocks gave back early gains Monday on AI financing worries",
+      "note": "Broadcom swung from +4.4% to −0.8% and Micron from +6.6% to −2.3%. Chip stocks are the market's AI mood gauge, and their budgets decide how many ML roles get funded.",
       "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
       "source": "The Company Chronicle"
-    },
-    {
-      "tag": "AI",
-      "headline": "Anthropic's first big lock-up expires today: up to 303 million shares can be sold",
-      "note": "Select pre-IPO holders may sell from today, about 31% of the shares sold in the November IPO ($83 a share). Not everyone will sell. Anthropic also joins the Nasdaq-100 on Dec. 21.",
-      "url": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/",
-      "source": "Crypto Briefing"
-    },
-    {
-      "tag": "AI",
-      "headline": "Google reportedly pauses work with AI data vendor Mercor",
-      "note": "Forbes reported the pause, which follows a public dispute over whether U.S. data vendors help Chinese AI firms. Google declined to comment and Mercor's CEO denied the allegations. Data labeling is a common entry point for AI-adjacent work.",
-      "url": "https://aiweekly.co/alerts/google-pauses-20b-ai-data-labeler-mercor-after-public-fight-over",
-      "source": "AI Weekly"
     },
     {
       "tag": "AI",
@@ -51,25 +51,25 @@
       "source": "VentureBeat"
     },
     {
-      "tag": "Chips",
-      "headline": "Senators' Nvidia Singapore deadline passes; no public reply found yet",
-      "note": "Sens. Warren and Wyden asked why Nvidia stopped reporting Singapore-billed revenue and whether chips reached China. Their deadline was Dec. 14. Nvidia says it hasn't sold restricted chips to customers it believed were diverting them. The letter raises questions, not findings.",
-      "url": "https://www.ibtimes.co.uk/nvidia-singapore-sales-23-6-billion-senators-1836476",
-      "source": "IBTimes"
+      "tag": "Jobs",
+      "headline": "Tech job postings fell 24% in November, but data and AI roles look sturdier",
+      "note": "Dice reports tech postings dropped 24% from October after a 4% rise that month. Across the year, new IT postings through October were up 16.6%, and data science and analytics demand has held up better than general tech roles. Expect a choppy but not dead internship market.",
+      "url": "https://www.dice.com/recruiting/ebooks/dice-tech-job-report",
+      "source": "Dice"
     },
     {
       "tag": "NYC",
       "headline": "NYC startup funding stays active: Blackbird Health raises $32M",
-      "note": "AlleyWatch's weekly report for Dec. 7 lists the round. The previous weekly tally I saw (week ending Nov. 21) was 13 deals and over $422M for NYC startups, a decent sign for local internship openings.",
+      "note": "AlleyWatch's weekly report for Dec. 7 lists the round, and its Dec. 6–12 review also lists Obin AI at $28M. More local funding is a decent sign for internship openings.",
       "url": "https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/",
       "source": "AlleyWatch"
     }
   ],
   "learn": {
-    "n": 64,
-    "term": "Public float",
-    "explain": "Float is the number of a company's shares that regular investors can actually trade. Shares held by insiders under a lock-up don't count yet. Today up to 303 million Anthropic shares can start trading, which one analyst estimated could raise the float by about 21%. A bigger float usually means easier trading, but more potential sellers too.",
-    "try": "Look up 'float vs shares outstanding' for a stock you know, such as Nvidia."
+    "n": 65,
+    "term": "Month-over-month vs. year-over-year",
+    "explain": "Economic data can be compared two ways. Month-over-month (m/m) asks how much a number changed since last month. Year-over-year (y/y) asks how much it changed since the same month a year ago. Today's wholesale price report shows why both matter: prices fell 0.1% m/m in November, yet are up 5.7% y/y, because earlier months saw big increases. A single down month doesn't mean inflation is over.",
+    "try": "Look up the latest CPI release and note its m/m and y/y numbers side by side."
   },
   "learned": [
     "Earnings season and EPS",
@@ -135,6 +135,7 @@
     "Commodities (and why oil prices matter)",
     "Bridge financing",
     "Index inclusion (passive fund buying)",
-    "Public float"
+    "Public float",
+    "Month-over-month vs. year-over-year"
   ]
 }
