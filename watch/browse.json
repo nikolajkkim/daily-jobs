@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:20+00:00",
+ "generated": "2026-12-16T19:07+00:00",
  "jobs": [
   {
    "id": "w-9d00dda21ac3",
@@ -7,6 +7,39 @@
    "title": "AI Research Engineer Intern",
    "location": "Seattle, WA",
    "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-16"
+  },
+  {
+   "id": "w-e386971301fc",
+   "company": "CareSource",
+   "title": "AI Healthcare Operations Intern",
+   "location": "Remote in USA",
+   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-16"
+  },
+  {
+   "id": "w-b8d36f08a31a",
+   "company": "T-Mobile",
+   "title": "AI Engineering Intern",
+   "location": "Overland Park, KS",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-16"
+  },
+  {
+   "id": "w-26fe2206dafc",
+   "company": "T-Mobile",
+   "title": "AI Product Innovation Intern",
+   "location": "Bellevue, WA",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-16",
@@ -79,44 +112,11 @@
    "found": "2026-12-16"
   },
   {
-   "id": "w-22664492f2af",
-   "company": "Whisker",
-   "title": "Machine Learning Engineer Intern",
-   "location": "Auburn Hills, MI",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-15",
-   "found": "2026-12-16"
-  },
-  {
    "id": "w-b3fc8ec49ec9",
    "company": "University of Arkansas",
    "title": "Student Cloud Data Integration and Infrastructure Analytics Intern",
    "location": "Fayetteville, AR",
    "url": "https://uasys.wd5.myworkdayjobs.com/uasys/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-15",
-   "found": "2026-12-16"
-  },
-  {
-   "id": "w-bf5675cdabc3",
-   "company": "Lands' End",
-   "title": "Master's Level Intern - Data Science & AI",
-   "location": "Dodgeville, WI",
-   "url": "https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-15",
-   "found": "2026-12-16"
-  },
-  {
-   "id": "w-af1f5179090e",
-   "company": "Silna Health",
-   "title": "Applied AI Engineer Intern",
-   "location": "NYC",
-   "url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-15",
@@ -172,17 +172,6 @@
    "title": "Agentic AI Graduate Intern - Data Science & Analytics",
    "location": "Hillsboro, OR",
    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-15",
-   "found": "2026-12-16"
-  },
-  {
-   "id": "w-b40d4d5dceb6",
-   "company": "NVIDIA",
-   "title": "Applied Physics ML Research Intern - Summer 2027",
-   "location": "Santa Clara, CA / United States",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-15",
@@ -308,17 +297,6 @@
    "category": "tech",
    "posted": "2026-12-14",
    "found": "2026-12-15"
-  },
-  {
-   "id": "w-37ec674b8b59",
-   "company": "Snap",
-   "title": "Machine Learning Engineer Intern",
-   "location": "Bellevue, WA / Sunnyvale, CA",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-14",
-   "found": "2026-12-16"
   },
   {
    "id": "w-6e43c6d6065f",

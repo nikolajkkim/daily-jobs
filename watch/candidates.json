@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:20+00:00",
+ "generated": "2026-12-16T19:07+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
   {
@@ -13,6 +13,59 @@
    ],
    "degrees": [
     "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "AI Healthcare Operations Intern",
+   "location": "Remote in USA",
+   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
+   "posted": "2026-12-16",
+   "company": "CareSource",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "AI Engineering Intern",
+   "location": "Overland Park, KS",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419",
+   "posted": "2026-12-16",
+   "company": "T-Mobile",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "MBA",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "AI Product Innovation Intern",
+   "location": "Bellevue, WA",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135",
+   "posted": "2026-12-16",
+   "company": "T-Mobile",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
     "Master's",
     "PhD"
    ],
@@ -125,24 +178,6 @@
    "last_seen": "2026-12-16"
   },
   {
-   "title": "Machine Learning Engineer Intern",
-   "location": "Auburn Hills, MI",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206",
-   "posted": "2026-12-15",
-   "company": "Whisker",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
-  },
-  {
    "title": "Student Cloud Data Integration and Infrastructure Analytics Intern",
    "location": "Fayetteville, AR",
    "url": "https://uasys.wd5.myworkdayjobs.com/uasys/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1",
@@ -150,38 +185,6 @@
    "company": "University of Arkansas",
    "terms": [
     "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
-  },
-  {
-   "title": "Master's Level Intern - Data Science & AI",
-   "location": "Dodgeville, WI",
-   "url": "https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e",
-   "posted": "2026-12-15",
-   "company": "Lands' End",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
-  },
-  {
-   "title": "Applied AI Engineer Intern",
-   "location": "NYC",
-   "url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true",
-   "posted": "2026-12-15",
-   "company": "Silna Health",
-   "terms": [
-    "Summer 2027"
    ],
    "degrees": [],
    "category": "tech",
@@ -260,24 +263,6 @@
    "company": "Intel",
    "terms": [
     "N/A"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
-  },
-  {
-   "title": "Applied Physics ML Research Intern - Summer 2027",
-   "location": "Santa Clara, CA / United States",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239",
-   "posted": "2026-12-15",
-   "company": "NVIDIA",
-   "terms": [
-    "Summer 2027"
    ],
    "degrees": [
     "Master's",
@@ -480,21 +465,6 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "location": "Bellevue, WA / Sunnyvale, CA",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI",
-   "posted": "2026-12-14",
-   "company": "Snap",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
   }
  ]
