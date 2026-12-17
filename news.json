@@ -1,75 +1,68 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Latest confirmed close: S&P 500 fell 1.2% Monday, back in a correction",
-      "note": "I couldn't find a confirmed close for Tuesday, so these are Monday's numbers: S&P 500 down 1.2% to 6,984.58, Dow down 1.0% to 48,499.55, Nasdaq down 1.2% to 23,308.75, after a morning rally faded. The Dow's fourth straight loss left it at its lowest close since Nov. 20.",
-      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
-      "source": "The Company Chronicle"
+      "headline": "Stocks fell sharply Tuesday: Dow down 786 points, every S&P sector lower",
+      "note": "Latest confirmed close (Dec. 15; I couldn't find Wednesday's): Dow −1.62% to 47,713.51, S&P 500 −1.30% to 6,893.46, Nasdaq −0.87% to 23,106.43. Reports tied the slide to worries about inflation and AI profits, extending Monday's drop.",
+      "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/dow-drops-786-points-as-energy-shares-weigh-despite-oracle-rally/",
+      "source": "Honolulu Star-Advertiser (AP)"
     },
     {
       "tag": "Economy",
-      "headline": "Wholesale prices fell 0.1% in November, but are up 5.7% from a year ago",
-      "note": "The Labor Department's producer price index (PPI) for final demand dipped 0.1% for the month on a seasonally adjusted basis, yet rose 5.7% over 12 months before adjustment. Prices are still rising fast on a yearly basis, which is why the Fed raised rates last week.",
-      "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-      "source": "Bureau of Labor Statistics"
-    },
-    {
-      "tag": "Economy",
-      "headline": "Fed raised rates a quarter point last week; retail sales are due Wednesday",
-      "note": "On Dec. 9 the Fed raised its target range by 0.25 percentage point to 4%–4.25%, in a 12-0 vote, saying inflation is still elevated. Higher rates make borrowing costlier for companies, which can slow hiring.",
+      "headline": "Fed raised rates a quarter point on Dec. 9 and signals more hikes in 2027",
+      "note": "The 12-0 vote lifted the target range to 4%–4.25%, per Chair Kevin Warsh's first-listed decision. A report on the dot plot says two more hikes are projected for 2027. Higher rates tend to cool tech hiring and growth-stock valuations.",
       "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "source": "Federal Reserve"
     },
     {
       "tag": "AI",
-      "headline": "Anthropic's first lock-up expired Tuesday: up to 303 million shares can now be sold",
-      "note": "The Dec. 15 tranche covers 174 million Class A and 129 million Class N shares, and holders aren't required to sell. The stock slipped about 3% after hours on Dec. 11's $121.64 close, with no single cause tied to it. Anthropic joins the Nasdaq-100 on Dec. 21.",
-      "url": "https://cryptobriefing.com/anthropic-shares-slip-after-hours-trading/",
-      "source": "Crypto Briefing"
-    },
-    {
-      "tag": "Tech",
-      "headline": "Oracle's cloud revenue jumps 146%, but it burned $24.4 billion in cash",
-      "note": "Quarterly revenue rose 38% to $22.1 billion. Free cash flow was negative $24.4 billion because data center spending came earlier than planned. It shows how much cash the AI buildout is eating.",
-      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
-      "source": "The Company Chronicle"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Chip stocks gave back early gains Monday on AI financing worries",
-      "note": "Broadcom swung from +4.4% to −0.8% and Micron from +6.6% to −2.3%. Chip stocks are the market's AI mood gauge, and their budgets decide how many ML roles get funded.",
-      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
-      "source": "The Company Chronicle"
+      "headline": "OpenAI's GPT-6.3 Astra rolls out to ChatGPT, Codex and the API",
+      "note": "Released Dec. 11 with native audio and video understanding and longer independent work. It's the model builders are testing now, so it's worth trying for coding-agent projects.",
+      "url": "https://www.infotech.com/software-reviews/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026",
+      "source": "Info-Tech Research Group"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI's GPT-6.3 Astra is still the model people are testing",
-      "note": "Reviewers say it fixes most complaints about GPT-6.2, with native audio and video understanding and a 24-hour 'persistent mode'. Worth trying if you build with coding agents.",
-      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
-      "source": "VentureBeat"
+      "headline": "Anthropic says it can no longer call AI-automated-R&D risk 'low'",
+      "note": "Its Dec. 10 update says it can't confidently describe catastrophic risk from automated AI research as low. Safety and policy stances like this shape how labs release models.",
+      "url": "https://www.infotech.com/software-reviews/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026",
+      "source": "Info-Tech Research Group"
+    },
+    {
+      "tag": "Tech",
+      "headline": "Google pushes a persistent cloud agent across Workspace with 20+ partner plugins",
+      "note": "The Dec. 9 rollout ties app connections to vendor-written workflows. Agents that work across business tools are where many data and ML roles are heading.",
+      "url": "https://www.infotech.com/software-reviews/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026",
+      "source": "Info-Tech Research Group"
     },
     {
       "tag": "Jobs",
-      "headline": "Tech job postings fell 24% in November, but data and AI roles look sturdier",
-      "note": "Dice reports tech postings dropped 24% from October after a 4% rise that month. Across the year, new IT postings through October were up 16.6%, and data science and analytics demand has held up better than general tech roles. Expect a choppy but not dead internship market.",
+      "headline": "Tech job postings fell 24% in November, per Dice",
+      "note": "That followed a 4% rise in October. Data science demand looks steadier than general tech, but is skewed to experienced hires, so internships remain competitive.",
       "url": "https://www.dice.com/recruiting/ebooks/dice-tech-job-report",
       "source": "Dice"
     },
     {
+      "tag": "Jobs",
+      "headline": "Data science postings steady, with New York second only to California",
+      "note": "Axial Search's analysis (data through July, so not current) finds New York has 14% of US data science postings and California 19%. Machine learning is required in 69% of listings in a separate 365 Data Science study.",
+      "url": "https://axialsearch.com/insights/data-science-jobs",
+      "source": "Axial Search"
+    },
+    {
       "tag": "NYC",
-      "headline": "NYC startup funding stays active: Blackbird Health raises $32M",
-      "note": "AlleyWatch's weekly report for Dec. 7 lists the round, and its Dec. 6–12 review also lists Obin AI at $28M. More local funding is a decent sign for internship openings.",
-      "url": "https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/",
+      "headline": "NYC startups kept raising: Blackbird Health $32M, Obin AI $28M",
+      "note": "AlleyWatch's Dec. 6–12 review lists both rounds, and the prior week saw 8 deals and $503.9M+ invested. Steady local funding is a decent sign for internship openings.",
+      "url": "https://alleywatch.com/2026/12/nyc-tech-week-in-review-12-6-26-12-12-26/",
       "source": "AlleyWatch"
     }
   ],
   "learn": {
-    "n": 65,
-    "term": "Month-over-month vs. year-over-year",
-    "explain": "Economic data can be compared two ways. Month-over-month (m/m) asks how much a number changed since last month. Year-over-year (y/y) asks how much it changed since the same month a year ago. Today's wholesale price report shows why both matter: prices fell 0.1% m/m in November, yet are up 5.7% y/y, because earlier months saw big increases. A single down month doesn't mean inflation is over.",
-    "try": "Look up the latest CPI release and note its m/m and y/y numbers side by side."
+    "n": 66,
+    "term": "Dividends",
+    "explain": "A dividend is a slice of a company's profit paid out to shareholders, usually in cash every quarter. If a company pays $1 per share each year and you own 100 shares, you receive $100 a year. Mature, steady companies often pay dividends, while fast-growing tech firms usually reinvest profits instead. The dividend yield is the yearly payout divided by the share price. When rates rise, as with the Fed's hike, dividend stocks compete with safer bonds that pay interest.",
+    "try": "Look up whether Microsoft or Apple pays a dividend, and compare its yield to a Treasury yield."
   },
   "learned": [
     "Earnings season and EPS",
@@ -136,6 +129,7 @@
     "Bridge financing",
     "Index inclusion (passive fund buying)",
     "Public float",
-    "Month-over-month vs. year-over-year"
+    "Month-over-month vs. year-over-year",
+    "Dividends"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "found": 5,
-    "note": "5 new roles (posted Dec 14–15) · 0 to browse · no new reports · B: 3 of 6 checks loaded, none closed · Problem: Snap, Silna, Lands' End, NVIDIA, Corcept pages did not load, so those picks rely on feed data; discovery searches found nothing new."
+    "note": "5 new roles (posted Dec 15–16) · 0 to browse · no new reports · B: 4 of 6 checks loaded, none closed · Problem: Kensho and EA pages were list pages; Collaborative Robotics, Corcept and RLI pages did not load, so those picks rely on feed data; discovery searches found only roles already on the site."
   },
   "jobs": [
     {
@@ -2916,6 +2916,71 @@
       "found": "2026-12-16",
       "posted": "2026-12-15",
       "category": "tech"
+    },
+    {
+      "id": "collaborative-robotics-ai-research-engineer-intern-2027",
+      "company": "Collaborative Robotics",
+      "title": "AI Research Engineer Intern",
+      "location": "Seattle, WA",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27",
+      "fit": "strong",
+      "why": "Summer 2027, open to master's students. Robot learning is a direct match for your PPO quadcopter navigation work in PyFlyt with stable-baselines3; the posting page did not load, so confirm details when you apply.",
+      "found": "2026-12-17",
+      "category": "tech",
+      "posted": "2026-12-16"
+    },
+    {
+      "id": "amazon-nlp-engineer-intern-agi-boston-2027",
+      "company": "Amazon",
+      "title": "NLP Engineer Intern - Artificial General Intelligence",
+      "location": "Boston, MA",
+      "source": "Company site",
+      "url": "https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
+      "fit": "good",
+      "why": "Summer 2027 for master's students graduating Fall 2027 to Dec 2028, so your Dec 2027 date fits. Your LLaMA retrieval work, Hugging Face and DistilBERT fine-tuning line up; the role leans toward language annotation and LLM evaluation, which is a gap.",
+      "found": "2026-12-17",
+      "category": "tech",
+      "posted": "2026-12-16"
+    },
+    {
+      "id": "empire-state-realty-trust-ai-intern-2027",
+      "company": "Empire State Realty Trust",
+      "title": "AI Intern, Information Technology (Development)",
+      "location": "New York, NY",
+      "source": "Lever",
+      "url": "https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d",
+      "fit": "good",
+      "why": "Summer 2027 (June 1 to Aug 6) in NYC, and master's students are encouraged to apply. You would build RAG-based agentic assistants and eval sets for hallucination and citation quality, which matches your retrieval pipeline work.",
+      "found": "2026-12-17",
+      "category": "tech",
+      "posted": "2026-12-15"
+    },
+    {
+      "id": "corcept-data-science-engineering-intern-2027",
+      "company": "Corcept Therapeutics",
+      "title": "Data Science & Engineering Intern - Market Planning & Operations",
+      "location": "Redwood City, CA",
+      "source": "Greenhouse",
+      "url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004",
+      "fit": "good",
+      "why": "Summer 2027, accepts master's students. Your XGBoost work on 14M+ readings and SQL/Python skills fit; it is pharma business analytics rather than research. The page did not load, so this relies on the feed data.",
+      "found": "2026-12-17",
+      "category": "tech",
+      "posted": "2026-12-15"
+    },
+    {
+      "id": "rli-data-scientist-intern-peoria-2027",
+      "company": "RLI",
+      "title": "Data Scientist Intern",
+      "location": "Peoria, IL",
+      "source": "Workday",
+      "url": "https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935",
+      "fit": "stretch",
+      "why": "Summer 2027, accepts master's students. Insurance risk modeling is close to your XGBoost leak-risk and bridge-damage modeling, but it is on-site in Peoria, outside NYC and California. The page did not load, so this relies on the feed data.",
+      "found": "2026-12-17",
+      "category": "finance",
+      "posted": "2026-12-16"
     }
   ],
   "browse": [

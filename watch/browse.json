@@ -1,6 +1,50 @@
 {
- "generated": "2026-12-16T19:07+00:00",
+ "generated": "2026-12-17T10:20+00:00",
  "jobs": [
+  {
+   "id": "w-221ea7988873",
+   "company": "Apple",
+   "title": "AIML Resident - Proactive AI",
+   "location": "Cupertino, CA",
+   "url": "https://jobs.apple.com/en-us/details/200700423",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-17",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-06c2b351a509",
+   "company": "Apple",
+   "title": "AI/ML Resident - Machine Intelligence Neural Design",
+   "location": "Cupertino, CA",
+   "url": "https://jobs.apple.com/en-us/details/200700015",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-17",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-aecfc2bce3a3",
+   "company": "Apple",
+   "title": "AI/ML Resident - Multimodal Intelligence",
+   "location": "Cupertino, CA",
+   "url": "https://jobs.apple.com/en-us/details/200700448",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-17",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-08ae00f2f704",
+   "company": "Amazon",
+   "title": "Data Scientist Intern",
+   "location": "Seattle, WA",
+   "url": "https://amazon.jobs/en/jobs/10631567/data-scientist",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-17",
+   "found": "2026-12-17"
+  },
   {
    "id": "w-9d00dda21ac3",
    "company": "Collaborative Robotics",
@@ -44,6 +88,138 @@
    "category": "tech",
    "posted": "2026-12-16",
    "found": "2026-12-16"
+  },
+  {
+   "id": "w-5dd176a02b1c",
+   "company": "Superhuman",
+   "title": "Machine Learning Research Intern",
+   "location": "NYC",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-24bc325c63d8",
+   "company": "Port Authority NY NJ",
+   "title": "Summer Intern - Data Analytics & Digital Products",
+   "location": "NYC",
+   "url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-76697e3dc4fc",
+   "company": "The Wonderful Company",
+   "title": "Corporate Social Responsibility Intern - Health and Wellness Data and Analytics",
+   "location": "Shafter, CA",
+   "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-19c1f4c9346e",
+   "company": "Barracuda Networks",
+   "title": "Data Engineer Intern",
+   "location": "Campbell, CA",
+   "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-d10f546046f3",
+   "company": "NetraDyne",
+   "title": "AI Research & Engineering Intern",
+   "location": "San Diego, CA",
+   "url": "https://www.netradyne.com/company/careers?gh_jid=4763270005",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-8b7a5bd710f6",
+   "company": "Amazon",
+   "title": "NLP Engineer Intern - Artificial General Intelligence",
+   "location": "Boston, MA",
+   "url": "https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-040b349fcca3",
+   "company": "RLI",
+   "title": "Data Scientist Intern",
+   "location": "Peoria, IL",
+   "url": "https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-233351e33bfd",
+   "company": "TerraPower",
+   "title": "AI Developer Intern",
+   "location": "Bellevue, WA",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-e80005de060a",
+   "company": "Red Bull",
+   "title": "Data Analytics & CRM Intern - Data Analytics & CRM",
+   "location": "Harrison, NJ",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167524309",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-2c9e43b90593",
+   "company": "ASML",
+   "title": "Engineering Intern - Data Science & Computer Vision",
+   "location": "San Diego, CA",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-9aaec95ae802",
+   "company": "Port Authority NY NJ",
+   "title": "Summer Intern - Data Analytics & Business Intelligence",
+   "location": "NYC",
+   "url": "https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-3e69bc7e45af",
+   "company": "Applied Materials",
+   "title": "AI/Machine Learning Engineering Intern",
+   "location": "Santa Clara, CA",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-17"
   },
   {
    "id": "w-e9483bc7bf8e",
@@ -431,17 +607,6 @@
    "found": "2026-12-11"
   },
   {
-   "id": "w-a473f7e1757c",
-   "company": "General Dynamics Information Technology",
-   "title": "Data Analytics Associate Internship",
-   "location": "Chantilly, VA",
-   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-10",
-   "found": "2026-12-11"
-  },
-  {
    "id": "w-26b10fbb45c7",
    "company": "EPRI",
    "title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
@@ -792,6 +957,17 @@
    "category": "tech",
    "posted": "2026-12-02",
    "found": "2026-12-03"
+  },
+  {
+   "id": "w-e19a597c8879",
+   "company": "Rivian and Volkswagen Group Technologies",
+   "title": "Data Engineering Intern - AI & Analytics",
+   "location": "Palo Alto, CA / Irvine, CA",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c/application?embed=true",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-02",
+   "found": "2026-12-17"
   },
   {
    "id": "w-a17ed8ba8f5e",
@@ -1344,6 +1520,17 @@
    "found": "2026-11-28"
   },
   {
+   "id": "w-75c92ec2200b",
+   "company": "Rivian",
+   "title": "Software Engineer Intern - AI Platform, Autonomy",
+   "location": "Palo Alto, CA",
+   "url": "https://careers.rivian.com/jobs/37339?icims=1&lang=en-us",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-20",
+   "found": "2026-12-17"
+  },
+  {
    "id": "w-4b7e31798f27",
    "company": "Meta",
    "title": "Research Scientist Intern - Physics-Grounded Multimodal Robot Learning",
@@ -1410,6 +1597,39 @@
    "found": "2026-11-19"
   },
   {
+   "id": "w-6983fd96720e",
+   "company": "State Street",
+   "title": "Agentic AI Engineer Intern",
+   "location": "Quincy, MA / Burlington, MA",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-18",
+   "found": "2026-11-28"
+  },
+  {
+   "id": "w-1da03cc50d82",
+   "company": "State Street",
+   "title": "AI Engineer Intern",
+   "location": "Cambridge, MA",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-18",
+   "found": "2026-11-28"
+  },
+  {
+   "id": "w-a211dfb36181",
+   "company": "State Street",
+   "title": "Data Engineering & Product Intern",
+   "location": "Boston, MA",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-18",
+   "found": "2026-11-28"
+  },
+  {
    "id": "w-f1537c46244b",
    "company": "Texas Instruments",
    "title": "Analog IC Design Engineer Intern - AI/ML",
@@ -1432,17 +1652,6 @@
    "found": "2026-11-28"
   },
   {
-   "id": "w-5200ad25033e",
-   "company": "Analog Devices",
-   "title": "Research Science Engineer Intern",
-   "location": "Wilmington, MA",
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Research-Science-Engineering-Intern---Summer-2027_R268072",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-17",
-   "found": "2026-11-28"
-  },
-  {
    "id": "w-a8c4a809501d",
    "company": "Hewlett Packard Enterprise",
    "title": "AI Enablement Intern",
@@ -1452,6 +1661,17 @@
    "category": "tech",
    "posted": "2026-11-17",
    "found": "2026-11-28"
+  },
+  {
+   "id": "w-286cabae4304",
+   "company": "Boston Scientific",
+   "title": "R&D Research Data Science Intern",
+   "location": "United States",
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813968810",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-17",
+   "found": "2026-12-08"
   },
   {
    "id": "w-29779161b620",
@@ -2114,28 +2334,6 @@
    "found": "2026-11-17"
   },
   {
-   "id": "w-4514391f914d",
-   "company": "Entrust",
-   "title": "AI Developer Intern",
-   "location": "Shakopee, MN",
-   "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/AI-Developer-Intern_R004397",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-02",
-   "found": "2026-11-02"
-  },
-  {
-   "id": "w-7ac983ca5c22",
-   "company": "KLA Corporation",
-   "title": "Software Engineer Intern - AI/ML",
-   "location": "Milpitas, CA / Austin, TX",
-   "url": "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-02",
-   "found": "2026-11-03"
-  },
-  {
    "id": "w-3da100949200",
    "company": "Flagship Pioneering",
    "title": "Machine Learning Intern",
@@ -2152,17 +2350,6 @@
    "title": "Research Scientist Intern - Robotic Control Policy",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1872420890835857",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-02",
-   "found": "2026-11-03"
-  },
-  {
-   "id": "w-cbf0941ba03f",
-   "company": "Applied Materials",
-   "title": "Data Intelligence/Technical Program Manager Intern",
-   "location": "Santa Clara, CA",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Intelligence-Technical-Program-Management-Intern--Master-s--Santa-Clara--CA-_R2627705",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-11-02",
