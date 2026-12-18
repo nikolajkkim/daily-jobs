@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:20+00:00",
+ "generated": "2026-12-18T15:18+00:00",
  "jobs": [
   {
    "id": "w-f58ff46f459f",
@@ -13,26 +13,48 @@
    "found": "2026-12-18"
   },
   {
-   "id": "w-397f2d00b456",
+   "id": "w-b7367aa12572",
    "company": "Corsair",
-   "title": "Data Scientist Intern",
+   "title": "AI & Automation Intern",
    "location": "Milpitas, CA",
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-18",
    "found": "2026-12-18"
   },
   {
-   "id": "w-221ea7988873",
-   "company": "Apple",
-   "title": "AIML Resident - Proactive AI",
-   "location": "Cupertino, CA",
-   "url": "https://jobs.apple.com/en-us/details/200700423",
+   "id": "w-97770e78bb4e",
+   "company": "Corsair",
+   "title": "Systems Analytics Intern",
+   "location": "Milpitas, CA",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047",
    "source": "Simplify list",
    "category": "tech",
-   "posted": "2026-12-17",
-   "found": "2026-12-17"
+   "posted": "2026-12-18",
+   "found": "2026-12-18"
+  },
+  {
+   "id": "w-557556b538c9",
+   "company": "Corsair",
+   "title": "AI Innovation Intern",
+   "location": "Milpitas, CA",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-18"
+  },
+  {
+   "id": "w-9df6a6e64801",
+   "company": "Corsair",
+   "title": "E-commerce Data Analytics Intern",
+   "location": "Milpitas, CA",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-18"
   },
   {
    "id": "w-06c2b351a509",
@@ -90,33 +112,11 @@
    "found": "2026-12-18"
   },
   {
-   "id": "w-b2de33552532",
-   "company": "PhysicsX",
-   "title": "Research Scientist Intern",
-   "location": "NYC",
-   "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-17",
-   "found": "2026-12-18"
-  },
-  {
    "id": "w-a3ea3b7cc53a",
    "company": "RTX",
    "title": "Networking and Machine Learning Research Intern",
    "location": "Cambridge, MA",
    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-17",
-   "found": "2026-12-18"
-  },
-  {
-   "id": "w-fc1c50c87ab4",
-   "company": "Nokia",
-   "title": "Applied AI/ML Research Solutions Intern",
-   "location": "New Providence, NJ",
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-17",
@@ -304,17 +304,6 @@
    "title": "Summer Intern - Data Analytics & Business Intelligence",
    "location": "NYC",
    "url": "https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-16",
-   "found": "2026-12-17"
-  },
-  {
-   "id": "w-3e69bc7e45af",
-   "company": "Applied Materials",
-   "title": "AI/Machine Learning Engineering Intern",
-   "location": "Santa Clara, CA",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-16",

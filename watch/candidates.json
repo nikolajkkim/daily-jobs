@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:20+00:00",
+ "generated": "2026-12-18T15:18+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
   {
@@ -14,9 +14,9 @@
    "last_seen": "2026-12-18"
   },
   {
-   "title": "Data Scientist Intern",
+   "title": "AI & Automation Intern",
    "location": "Milpitas, CA",
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068",
    "posted": "2026-12-18",
    "company": "Corsair",
    "terms": [
@@ -24,7 +24,9 @@
    ],
    "degrees": [
     "Bachelor's",
-    "Master's"
+    "Master's",
+    "PhD",
+    "Associate's"
    ],
    "category": "tech",
    "ats": "simplify",
@@ -32,20 +34,63 @@
    "last_seen": "2026-12-18"
   },
   {
-   "title": "AIML Resident - Proactive AI",
-   "location": "Cupertino, CA",
-   "url": "https://jobs.apple.com/en-us/details/200700423",
-   "posted": "2026-12-17",
-   "company": "Apple",
+   "title": "Systems Analytics Intern",
+   "location": "Milpitas, CA",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047",
+   "posted": "2026-12-18",
+   "company": "Corsair",
    "terms": [
     "Summer 2027"
    ],
    "degrees": [
-    "Master's"
+    "Bachelor's",
+    "Master's",
+    "PhD",
+    "Associate's"
    ],
    "category": "tech",
    "ats": "simplify",
-   "first_seen": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "title": "AI Innovation Intern",
+   "location": "Milpitas, CA",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043",
+   "posted": "2026-12-18",
+   "company": "Corsair",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD",
+    "Associate's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "title": "E-commerce Data Analytics Intern",
+   "location": "Milpitas, CA",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038",
+   "posted": "2026-12-18",
+   "company": "Corsair",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD",
+    "Associate's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-18",
    "last_seen": "2026-12-18"
   },
   {
@@ -137,24 +182,6 @@
    "last_seen": "2026-12-18"
   },
   {
-   "title": "Research Scientist Intern",
-   "location": "NYC",
-   "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101",
-   "posted": "2026-12-17",
-   "company": "PhysicsX",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
-  },
-  {
    "title": "Networking and Machine Learning Research Intern",
    "location": "Cambridge, MA",
    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566",
@@ -166,24 +193,6 @@
    "degrees": [
     "Bachelor's",
     "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "title": "Applied AI/ML Research Solutions Intern",
-   "location": "New Providence, NJ",
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941",
-   "posted": "2026-12-17",
-   "company": "Nokia",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
    ],
    "category": "tech",
    "ats": "simplify",
@@ -476,24 +485,6 @@
     "Summer 2027"
    ],
    "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "title": "AI/Machine Learning Engineering Intern",
-   "location": "Santa Clara, CA",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961",
-   "posted": "2026-12-16",
-   "company": "Applied Materials",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-17",
