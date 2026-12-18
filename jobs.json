@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "found": 5,
-    "note": "5 new roles (posted Dec 15–16) · 0 to browse · no new reports · B: 4 of 6 checks loaded, none closed · Problem: Kensho and EA pages were list pages; Collaborative Robotics, Corcept and RLI pages did not load, so those picks rely on feed data; discovery searches found only roles already on the site."
+    "note": "5 new roles (posted Dec 16–18) · 0 to browse · no new reports · B: IMC and DoorDash open, Coinbase pages blocked (403) · Problem: Apple, Applied Materials and Roblox pages did not load so those picks rely on feed data; discovery searches found nothing verifiable and new."
   },
   "jobs": [
     {
@@ -2981,6 +2981,71 @@
       "found": "2026-12-17",
       "category": "finance",
       "posted": "2026-12-16"
+    },
+    {
+      "id": "corsair-data-scientist-intern-2027",
+      "company": "Corsair",
+      "title": "Data Scientist Intern",
+      "location": "Milpitas, CA",
+      "source": "Simplify",
+      "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
+      "fit": "good",
+      "why": "Summer 2027 data science internship at a gaming hardware brand in Milpitas, CA, open to bachelor's and master's. Your XGBoost work on 14M+ readings and SQL/Pandas skills fit, and it ties to your gaming interest.",
+      "found": "2026-12-18",
+      "posted": "2026-12-18",
+      "category": "tech"
+    },
+    {
+      "id": "apple-aiml-resident-proactive-ai-2027",
+      "company": "Apple",
+      "title": "AIML Resident - Proactive AI",
+      "location": "Cupertino, CA",
+      "source": "Company site",
+      "url": "https://jobs.apple.com/en-us/details/200700423",
+      "fit": "good",
+      "why": "Summer 2027 per the feed and open to master's students. Your LLaMA retrieval pipeline and few-shot prompting experience fit; this is a resident program, so confirm the dates on the posting since the page didn't load.",
+      "found": "2026-12-18",
+      "posted": "2026-12-17",
+      "category": "tech"
+    },
+    {
+      "id": "physicsx-research-scientist-intern-2027",
+      "company": "PhysicsX",
+      "title": "Research Scientist Intern",
+      "location": "NYC",
+      "source": "Greenhouse",
+      "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101",
+      "fit": "good",
+      "why": "Summer 2027 role in NYC open to master's students. Your neural-net bridge damage modeling for the NSF fellowship is the closest match to their ML-for-engineering-simulation work; expect PhD-heavy competition.",
+      "found": "2026-12-18",
+      "posted": "2026-12-17",
+      "category": "tech"
+    },
+    {
+      "id": "nokia-applied-ai-ml-research-intern-2027",
+      "company": "Nokia",
+      "title": "Applied AI/ML Research Solutions Intern",
+      "location": "New Providence, NJ",
+      "source": "Simplify",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941",
+      "fit": "good",
+      "why": "Summer 2027 role for master's/PhD students in New Providence, NJ (NYC commutable). Your LLaMA and embeddings retrieval pipeline matches the applied AI focus; it leans toward research, which is a mild stretch.",
+      "found": "2026-12-18",
+      "posted": "2026-12-17",
+      "category": "tech"
+    },
+    {
+      "id": "applied-materials-ai-ml-eng-intern-2027",
+      "company": "Applied Materials",
+      "title": "AI/Machine Learning Engineering Intern",
+      "location": "Santa Clara, CA",
+      "source": "Company site",
+      "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961",
+      "fit": "strong",
+      "why": "Summer 2027 internship that explicitly targets master's/PhD students, so your Dec 2027 graduation fits. Your PyTorch, Hugging Face and PPO/RL project work lines up with the ML engineering focus; the semiconductor domain is new for you.",
+      "found": "2026-12-18",
+      "posted": "2026-12-16",
+      "category": "tech"
     }
   ],
   "browse": [

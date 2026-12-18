@@ -1,68 +1,82 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks fell sharply Tuesday: Dow down 786 points, every S&P sector lower",
-      "note": "Latest confirmed close (Dec. 15; I couldn't find Wednesday's): Dow −1.62% to 47,713.51, S&P 500 −1.30% to 6,893.46, Nasdaq −0.87% to 23,106.43. Reports tied the slide to worries about inflation and AI profits, extending Monday's drop.",
-      "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/dow-drops-786-points-as-energy-shares-weigh-despite-oracle-rally/",
-      "source": "Honolulu Star-Advertiser (AP)"
+      "headline": "Stocks rebounded Wednesday: Nasdaq +1.5%, S&P 500 +1.2%, Dow +0.4%",
+      "note": "Wednesday (Dec. 16) was the latest close I could confirm: S&P 500 6,974.08, Dow 47,916.42, Nasdaq 23,448.50. AI names like Micron and Nvidia led the best day since the day after Thanksgiving, offsetting airline losses as oil rose.",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/",
+      "source": "La Nación (AP)"
     },
     {
       "tag": "Economy",
-      "headline": "Fed raised rates a quarter point on Dec. 9 and signals more hikes in 2027",
-      "note": "The 12-0 vote lifted the target range to 4%–4.25%, per Chair Kevin Warsh's first-listed decision. A report on the dot plot says two more hikes are projected for 2027. Higher rates tend to cool tech hiring and growth-stock valuations.",
-      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "source": "Federal Reserve"
+      "headline": "Markets price about an 83% chance of a January rate hike; producer prices up 5.7% year over year",
+      "note": "Tuesday's report said producer prices rose 5.7% in the 12 months through November (6.3% in October), and a New York Fed official said higher borrowing costs will likely be needed. J.P. Morgan cut its S&P 500 target to 7,700 and Jefferies cut its to 8,200.",
+      "url": "https://www.newstribune.com/news/2026/dec/16/oracle-jumps-but-us-stocks-close-down-as-energy/",
+      "source": "News Tribune (AP)"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Nvidia reportedly halts China shipments of four AI chips that meet US export rules",
+      "note": "Per Reuters' unnamed sources, the pause covers the L20, RTX Pro 5000, RTX Pro 5500 and RTX Pro 6000D. Nvidia hasn't confirmed it. Commerce Secretary Lutnick is due to testify to the Senate Banking Committee on Dec. 17 about chip export controls.",
+      "url": "https://www.newstribune.com/news/2026/dec/15/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/",
+      "source": "News Tribune (Reuters)"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Micron reports earnings Dec. 17 after a huge 2026 run",
+      "note": "Previews say the shares were up about 158% this year and the company guided about $61.5 billion in revenue for the quarter. I couldn't find the actual results yet, so check them. Memory chips are central to AI hardware demand.",
+      "url": "https://fourweekmba.com/ai-micron-is-up-158-into-its-dec-17-results-it-guided-61-5b/",
+      "source": "FourWeekMBA"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI's GPT-6.3 Astra rolls out to ChatGPT, Codex and the API",
-      "note": "Released Dec. 11 with native audio and video understanding and longer independent work. It's the model builders are testing now, so it's worth trying for coding-agent projects.",
-      "url": "https://www.infotech.com/software-reviews/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026",
-      "source": "Info-Tech Research Group"
+      "headline": "OpenAI reportedly released GPT-6.3 Astra on Dec. 11",
+      "note": "Only secondary roundups report this (native audio/video understanding, longer autonomous work), so verify before relying on it. If true, it's the new model to try for coding-agent projects.",
+      "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week",
+      "source": "MarketingProfs"
     },
     {
       "tag": "AI",
-      "headline": "Anthropic says it can no longer call AI-automated-R&D risk 'low'",
-      "note": "Its Dec. 10 update says it can't confidently describe catastrophic risk from automated AI research as low. Safety and policy stances like this shape how labs release models.",
-      "url": "https://www.infotech.com/software-reviews/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026",
-      "source": "Info-Tech Research Group"
+      "headline": "Anthropic says it can no longer confidently call automated-AI-research risk 'low'",
+      "note": "Per a roundup of its Dec. 10 risk update. Safety positions like this influence how labs release and test new models.",
+      "url": "https://www.softwarereviews.com/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026",
+      "source": "Info-Tech (Software Reviews)"
     },
     {
       "tag": "Tech",
-      "headline": "Google pushes a persistent cloud agent across Workspace with 20+ partner plugins",
-      "note": "The Dec. 9 rollout ties app connections to vendor-written workflows. Agents that work across business tools are where many data and ML roles are heading.",
-      "url": "https://www.infotech.com/software-reviews/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026",
-      "source": "Info-Tech Research Group"
+      "headline": "Google expands its business AI agent with new integrations and governance controls",
+      "note": "The week-of-Dec.-7 roundup called Google's enterprise announcements the broadest of the big vendors. Agents that work across business tools are where many data roles are heading.",
+      "url": "https://www.softwarereviews.com/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026",
+      "source": "Info-Tech (Software Reviews)"
     },
     {
       "tag": "Jobs",
       "headline": "Tech job postings fell 24% in November, per Dice",
-      "note": "That followed a 4% rise in October. Data science demand looks steadier than general tech, but is skewed to experienced hires, so internships remain competitive.",
+      "note": "That followed a 4% rise in October. Dice's earlier data showed AI/ML skills in a majority of tech postings, so those skills still help.",
       "url": "https://www.dice.com/recruiting/ebooks/dice-tech-job-report",
       "source": "Dice"
     },
     {
       "tag": "Jobs",
-      "headline": "Data science postings steady, with New York second only to California",
-      "note": "Axial Search's analysis (data through July, so not current) finds New York has 14% of US data science postings and California 19%. Machine learning is required in 69% of listings in a separate 365 Data Science study.",
-      "url": "https://axialsearch.com/insights/data-science-jobs",
-      "source": "Axial Search"
+      "headline": "Most growth in software postings has been for senior roles, Indeed finds",
+      "note": "Indeed found 71% of the growth in software development postings from May 2025 to May 2026 was senior-level, which is why internships stay competitive.",
+      "url": "https://www.fullstack.com/blog/tech-hiring-trends-2026-what-employers-need-to-know",
+      "source": "FullStack"
     },
     {
       "tag": "NYC",
-      "headline": "NYC startups kept raising: Blackbird Health $32M, Obin AI $28M",
-      "note": "AlleyWatch's Dec. 6–12 review lists both rounds, and the prior week saw 8 deals and $503.9M+ invested. Steady local funding is a decent sign for internship openings.",
-      "url": "https://alleywatch.com/2026/12/nyc-tech-week-in-review-12-6-26-12-12-26/",
+      "headline": "NYC startups raised about $504M in 8 deals the week of Nov. 29–Dec. 5",
+      "note": "AlleyWatch's weekly tracker lists the deals, including Blackbird Health's $32M. It's a useful list of local employers to watch for data roles.",
+      "url": "https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/",
       "source": "AlleyWatch"
     }
   ],
   "learn": {
-    "n": 66,
-    "term": "Dividends",
-    "explain": "A dividend is a slice of a company's profit paid out to shareholders, usually in cash every quarter. If a company pays $1 per share each year and you own 100 shares, you receive $100 a year. Mature, steady companies often pay dividends, while fast-growing tech firms usually reinvest profits instead. The dividend yield is the yearly payout divided by the share price. When rates rise, as with the Fed's hike, dividend stocks compete with safer bonds that pay interest.",
-    "try": "Look up whether Microsoft or Apple pays a dividend, and compare its yield to a Treasury yield."
+    "n": 67,
+    "term": "Analyst price targets (S&P 500 targets)",
+    "explain": "Banks and research firms publish a target for where they think a stock or index will be in about a year. They are forecasts, not facts, and get revised as conditions change. This week J.P. Morgan cut its S&P 500 target to 7,700 and Jefferies cut its to 8,200, citing a tougher outlook. A cut doesn't mean the market will fall to that number. It shows how those analysts' expectations moved. Treat targets as one opinion among many.",
+    "try": "Look up the S&P 500's current level and compare it with J.P. Morgan's new 7,700 target."
   },
   "learned": [
     "Earnings season and EPS",
@@ -130,6 +144,7 @@
     "Index inclusion (passive fund buying)",
     "Public float",
     "Month-over-month vs. year-over-year",
-    "Dividends"
+    "Dividends",
+    "Analyst price targets (S&P 500 targets)"
   ]
 }
