@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T15:18+00:00",
+ "generated": "2026-12-19T10:20+00:00",
  "jobs": [
   {
    "id": "w-f58ff46f459f",
@@ -57,6 +57,138 @@
    "found": "2026-12-18"
   },
   {
+   "id": "w-0a3d2963445a",
+   "company": "Continental Properties",
+   "title": "Data Governance Intern",
+   "location": "Menomonee Falls, WI",
+   "url": "https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-19"
+  },
+  {
+   "id": "w-108a84a991cc",
+   "company": "Sompo International Holdings",
+   "title": "Data Governance Intern - Insurance Operations Team",
+   "location": "NYC",
+   "url": "https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/New-York-City-New-York/Data-Governance-Intern_R4820",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-19"
+  },
+  {
+   "id": "w-b097b6889744",
+   "company": "GM Financial",
+   "title": "Data Engineer Intern",
+   "location": "Fort Worth, TX",
+   "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-19"
+  },
+  {
+   "id": "w-72b0b99d1d2c",
+   "company": "Biogen",
+   "title": "Real World Data Analytics Intern",
+   "location": "Remote in USA",
+   "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-19"
+  },
+  {
+   "id": "w-0e59f78659ec",
+   "company": "Elevance Health",
+   "title": "Data Analytics Intern",
+   "location": "Indianapolis, IN",
+   "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-19"
+  },
+  {
+   "id": "w-707e71c9e001",
+   "company": "Proofpoint",
+   "title": "AI Engineer Intern",
+   "location": "California / Texas / NYC",
+   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-19"
+  },
+  {
+   "id": "w-24cf90b963a4",
+   "company": "MillerKnoll",
+   "title": "AI Solutions Engineering Intern",
+   "location": "Holland, MI",
+   "url": "https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-19"
+  },
+  {
+   "id": "w-2ea018aea8a5",
+   "company": "Tanium",
+   "title": "AI Data Scientist Intern",
+   "location": "Emeryville, CA / Durham, NC",
+   "url": "https://job-boards.greenhouse.io/tanium/jobs/8176472",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-19"
+  },
+  {
+   "id": "w-7710e4c1624c",
+   "company": "Kontoor Brands",
+   "title": "Data & Analytics Intern - Analytics & Data Governance",
+   "location": "Greensboro, NC",
+   "url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-19"
+  },
+  {
+   "id": "w-c4798a61b0ce",
+   "company": "EPRI",
+   "title": "Data Science Student Employee Intern - Multiple Teams",
+   "location": "Charlotte, NC",
+   "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-19"
+  },
+  {
+   "id": "w-a9d2a5fd0cea",
+   "company": "Accenture",
+   "title": "AI/ML Computational Scientist Intern",
+   "location": "Boston, MA / Seattle, WA / Orlando, FL / Houston, TX + more",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-19"
+  },
+  {
+   "id": "w-0d0b98a5906d",
+   "company": "American Family Insurance Group",
+   "title": "Enterprise Data Intern - Enablement, Service & Support",
+   "location": "Madison, WI",
+   "url": "https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39527-1",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-19"
+  },
+  {
    "id": "w-06c2b351a509",
    "company": "Apple",
    "title": "AI/ML Resident - Machine Intelligence Neural Design",
@@ -73,17 +205,6 @@
    "title": "AI/ML Resident - Multimodal Intelligence",
    "location": "Cupertino, CA",
    "url": "https://jobs.apple.com/en-us/details/200700448",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-17",
-   "found": "2026-12-17"
-  },
-  {
-   "id": "w-08ae00f2f704",
-   "company": "Amazon",
-   "title": "Data Scientist Intern",
-   "location": "Seattle, WA",
-   "url": "https://amazon.jobs/en/jobs/10631567/data-scientist",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-17",
@@ -315,17 +436,6 @@
    "title": "Engineering Automation and AI Intern",
    "location": "San Diego, CA",
    "url": "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-15",
-   "found": "2026-12-15"
-  },
-  {
-   "id": "w-6def9ce15428",
-   "company": "AMETEK",
-   "title": "AI & Analytics Intern",
-   "location": "Houston, TX",
-   "url": "https://jobs.ametek.com/job/Houston-AI-&-Analytics-Intern-TX-77064/1454377600/?ats=successfactors",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-15",
@@ -838,17 +948,6 @@
    "found": "2026-12-08"
   },
   {
-   "id": "w-0a3d463c9059",
-   "company": "Smartsheet",
-   "title": "Product Management Intern - AI Experiences Team",
-   "location": "Bellevue, WA",
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-07",
-   "found": "2026-12-08"
-  },
-  {
    "id": "w-aa8802939ccd",
    "company": "Bristol Myers Squibb",
    "title": "Deep Learning & Foundation Models for Drug Discovery Intern",
@@ -959,22 +1058,22 @@
    "found": "2026-12-16"
   },
   {
-   "id": "w-8e33cb10e5b5",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Agentic Robot Policy",
-   "location": "Redmond, WA",
-   "url": "https://www.metacareers.com/jobs/2145755106044175",
+   "id": "w-1e7f87f13c7e",
+   "company": "KLA",
+   "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
+   "location": "Ann Arbor, MI",
+   "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-03",
    "found": "2026-12-04"
   },
   {
-   "id": "w-1e7f87f13c7e",
-   "company": "KLA",
-   "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
-   "location": "Ann Arbor, MI",
-   "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1",
+   "id": "w-a1d4410fc1b5",
+   "company": "Blue Cross Blue Shield of Massachusetts",
+   "title": "Healthcare Data Analytics & Cost Reporting Intern",
+   "location": "Hingham, MA",
+   "url": "https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-03",
@@ -1054,17 +1153,6 @@
    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223",
    "source": "Simplify list",
    "category": "tech",
-   "posted": "2026-12-01",
-   "found": "2026-12-02"
-  },
-  {
-   "id": "w-4d59bf82a738",
-   "company": "State Street",
-   "title": "Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations",
-   "location": "Boston, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735",
-   "source": "Simplify list",
-   "category": "finance",
    "posted": "2026-12-01",
    "found": "2026-12-02"
   },
@@ -1784,17 +1872,6 @@
    "found": "2026-11-17"
   },
   {
-   "id": "w-43c66c42dde4",
-   "company": "Blizzard Entertainment",
-   "title": "Data Platform Engineering Intern - Data Platform Engineering",
-   "location": "Irvine, CA",
-   "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-16",
-   "found": "2026-11-21"
-  },
-  {
    "id": "w-7c5f1902d153",
    "company": "Constellation Brands",
    "title": "Data Science Intern",
@@ -2081,17 +2158,6 @@
    "found": "2026-11-11"
   },
   {
-   "id": "w-e9ad4dc530fe",
-   "company": "General Dynamics Information Technology",
-   "title": "AI/ML Business Intelligence Development Intern",
-   "location": "Bossier City, LA",
-   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Business-Intelligence-Development-Internship_RQ228935",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-10",
-   "found": "2026-11-11"
-  },
-  {
    "id": "w-330628393bfb",
    "company": "Judi Health",
    "title": "AI Solutions Intern",
@@ -2141,17 +2207,6 @@
    "title": "Research Scientist Intern - Computational Photography & Computer Vision",
    "location": "Redmond, WA",
    "url": "https://www.metacareers.com/jobs/1670489511324528",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-09",
-   "found": "2026-11-10"
-  },
-  {
-   "id": "w-ca1953d203f1",
-   "company": "Vizient",
-   "title": "Data Management Intern",
-   "location": "Irving, TX",
-   "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Data-Management_36162R",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-11-09",
@@ -2321,39 +2376,6 @@
    "category": "tech",
    "posted": "2026-11-04",
    "found": "2026-11-11"
-  },
-  {
-   "id": "w-fe8d4d29be8d",
-   "company": "Meta",
-   "title": "Research Scientist Intern - FM Quality ML",
-   "location": "Menlo Park, CA",
-   "url": "https://www.metacareers.com/jobs/1125383989877928",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-03",
-   "found": "2026-11-03"
-  },
-  {
-   "id": "w-c697b2a17cd0",
-   "company": "Meta",
-   "title": "Research Scientist Intern - GenAI Safety",
-   "location": "Menlo Park, CA",
-   "url": "https://www.metacareers.com/jobs/993713283787464",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-03",
-   "found": "2026-11-04"
-  },
-  {
-   "id": "w-ef4a4c4f7798",
-   "company": "ByteDance",
-   "title": "Research Scientist Intern - Video and Edge - Multimedia Lab",
-   "location": "San Diego, CA",
-   "url": "https://jobs.bytedance.com/en/position/7701477754169968901/detail",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-03",
-   "found": "2026-11-04"
   }
  ]
 }

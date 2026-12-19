@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-18",
-    "found": 5,
-    "note": "5 new roles (posted Dec 16–18) · 0 to browse · no new reports · B: IMC and DoorDash open, Coinbase pages blocked (403) · Problem: Apple, Applied Materials and Roblox pages did not load so those picks rely on feed data; discovery searches found nothing verifiable and new."
+    "date": "2026-12-19",
+    "found": 1,
+    "note": "1 new role (posted Dec 15); only 1 verifiable eligible role (Tanium needs US citizen + Spring 2027 grad, NinjaHoldings is bachelor's-only, other feed pages wouldn't load) · 0 to browse · no new reports · B: IMC, Adobe, TikTok, EA open · Problem: Apple, Accenture, Kontoor, Proofpoint, Intel, Superhuman, Mistral pages did not load so they were left out; discovery searches found nothing new and verifiable."
   },
   "jobs": [
     {
@@ -3046,6 +3046,19 @@
       "found": "2026-12-18",
       "posted": "2026-12-16",
       "category": "tech"
+    },
+    {
+      "id": "red-bull-data-science-intern-2027",
+      "company": "Red Bull",
+      "title": "Data Science Intern",
+      "location": "Morristown, NJ",
+      "source": "SmartRecruiters",
+      "url": "https://jobs.smartrecruiters.com/RedBull/744000167090889",
+      "fit": "stretch",
+      "why": "Summer 2027 role that uses the R/SQL and web-scraping work you already do, close to NYC. Catches: it is unpaid and requires school credit, the degree level isn't stated, and the analytics is lighter than your ML projects.",
+      "found": "2026-12-19",
+      "posted": "2026-12-15",
+      "category": "entertainment"
     }
   ],
   "browse": [

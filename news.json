@@ -1,82 +1,68 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks rebounded Wednesday: Nasdaq +1.5%, S&P 500 +1.2%, Dow +0.4%",
-      "note": "Wednesday (Dec. 16) was the latest close I could confirm: S&P 500 6,974.08, Dow 47,916.42, Nasdaq 23,448.50. AI names like Micron and Nvidia led the best day since the day after Thanksgiving, offsetting airline losses as oil rose.",
-      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/",
+      "headline": "Stocks surged Thursday: Nasdaq +4.1%, S&P 500 +3.2%, Dow +2.2%",
+      "note": "Thursday (Dec. 17) is the latest close I could confirm: S&P 500 7,196.60, Dow 48,973.79, Nasdaq 24,420.18. Nvidia was the biggest lift and Micron jumped ahead of its earnings; it was the best day for all three since Nov. 23. I couldn't find Friday's close yet.",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/",
       "source": "La Nación (AP)"
     },
     {
+      "tag": "Chips",
+      "headline": "Micron revenue up 366% to $63.6B; shares slipped after hours",
+      "note": "Fiscal Q1 revenue was $63.61B vs. $62.16B expected, with adjusted EPS of $39.93 vs. $38.44. Guidance of $61.5B–$68.0B came in a bit below the $67.38B analysts expected, and shares fell 4.3% after hours following a 7.6% gain in the regular session. It's a direct read on AI hardware demand.",
+      "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+      "source": "StockAnalysis"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Senators press Lutnick over Nvidia chip smuggling to China",
+      "note": "At a Dec. 17 Senate Banking hearing, senators from both parties questioned the Commerce Secretary about Singapore's Megaspeed, suspected of diverting Nvidia chips. Chair Tim Scott asked Nvidia's board and officials to appear by Jan. 29, with subpoenas possible. Export rules directly affect AI hardware supply.",
+      "url": "https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling",
+      "source": "Roll Call"
+    },
+    {
       "tag": "Economy",
-      "headline": "Markets price about an 83% chance of a January rate hike; producer prices up 5.7% year over year",
-      "note": "Tuesday's report said producer prices rose 5.7% in the 12 months through November (6.3% in October), and a New York Fed official said higher borrowing costs will likely be needed. J.P. Morgan cut its S&P 500 target to 7,700 and Jefferies cut its to 8,200.",
-      "url": "https://www.newstribune.com/news/2026/dec/16/oracle-jumps-but-us-stocks-close-down-as-energy/",
-      "source": "News Tribune (AP)"
+      "headline": "Fed raised rates a quarter point on Dec. 9; more hikes are expected",
+      "note": "Search results report a 25 bp hike to a 4.00%–4.25% range under Chair Kevin Warsh, with the median projection around 4.6% by end of 2027. Outlets put January-hike odds at roughly 65–75%, varying by date and source. Higher rates tend to weigh on growth stocks.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "Federal Reserve"
     },
     {
-      "tag": "Chips",
-      "headline": "Nvidia reportedly halts China shipments of four AI chips that meet US export rules",
-      "note": "Per Reuters' unnamed sources, the pause covers the L20, RTX Pro 5000, RTX Pro 5500 and RTX Pro 6000D. Nvidia hasn't confirmed it. Commerce Secretary Lutnick is due to testify to the Senate Banking Committee on Dec. 17 about chip export controls.",
-      "url": "https://www.newstribune.com/news/2026/dec/15/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/",
-      "source": "News Tribune (Reuters)"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Micron reports earnings Dec. 17 after a huge 2026 run",
-      "note": "Previews say the shares were up about 158% this year and the company guided about $61.5 billion in revenue for the quarter. I couldn't find the actual results yet, so check them. Memory chips are central to AI hardware demand.",
-      "url": "https://fourweekmba.com/ai-micron-is-up-158-into-its-dec-17-results-it-guided-61-5b/",
-      "source": "FourWeekMBA"
+      "tag": "Economy",
+      "headline": "November jobs report: payrolls fell 6,000, unemployment 4.0%",
+      "note": "Per a search summary, so verify against the BLS release. Inflation was reported at 3.7% year over year for November. Together they explain why the Fed is still tightening.",
+      "url": "https://pro.thestreet.com/market-commentary/why-back-to-back-fed-hikes-are-more-likely-than-not",
+      "source": "TheStreet"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI reportedly released GPT-6.3 Astra on Dec. 11",
-      "note": "Only secondary roundups report this (native audio/video understanding, longer autonomous work), so verify before relying on it. If true, it's the new model to try for coding-agent projects.",
-      "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week",
-      "source": "MarketingProfs"
+      "headline": "Google to let schools opt out of AI search in a $1B settlement",
+      "note": "Reported in MIT Technology Review's Dec. 17 newsletter; I only saw the summary line. It shows regulators and institutions shaping where AI features can appear.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths",
+      "source": "MIT Technology Review"
     },
     {
       "tag": "AI",
-      "headline": "Anthropic says it can no longer confidently call automated-AI-research risk 'low'",
-      "note": "Per a roundup of its Dec. 10 risk update. Safety positions like this influence how labs release and test new models.",
-      "url": "https://www.softwarereviews.com/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026",
-      "source": "Info-Tech (Software Reviews)"
-    },
-    {
-      "tag": "Tech",
-      "headline": "Google expands its business AI agent with new integrations and governance controls",
-      "note": "The week-of-Dec.-7 roundup called Google's enterprise announcements the broadest of the big vendors. Agents that work across business tools are where many data roles are heading.",
-      "url": "https://www.softwarereviews.com/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026",
-      "source": "Info-Tech (Software Reviews)"
-    },
-    {
-      "tag": "Jobs",
-      "headline": "Tech job postings fell 24% in November, per Dice",
-      "note": "That followed a 4% rise in October. Dice's earlier data showed AI/ML skills in a majority of tech postings, so those skills still help.",
-      "url": "https://www.dice.com/recruiting/ebooks/dice-tech-job-report",
-      "source": "Dice"
-    },
-    {
-      "tag": "Jobs",
-      "headline": "Most growth in software postings has been for senior roles, Indeed finds",
-      "note": "Indeed found 71% of the growth in software development postings from May 2025 to May 2026 was senior-level, which is why internships stay competitive.",
-      "url": "https://www.fullstack.com/blog/tech-hiring-trends-2026-what-employers-need-to-know",
-      "source": "FullStack"
+      "headline": "Anthropic adds a Box partnership for Claude agents on enterprise files",
+      "note": "Listed among Dec. 17 product updates by a crypto-news aggregator, so confirm on Anthropic's site. Agents that work on company documents are a growing area for ML engineers.",
+      "url": "https://cryptobriefing.com/alphabet-gemini-minis-enterprise-ai-agents/",
+      "source": "Crypto Briefing"
     },
     {
       "tag": "NYC",
       "headline": "NYC startups raised about $504M in 8 deals the week of Nov. 29–Dec. 5",
-      "note": "AlleyWatch's weekly tracker lists the deals, including Blackbird Health's $32M. It's a useful list of local employers to watch for data roles.",
-      "url": "https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/",
+      "note": "AlleyWatch's latest weekly tally I could confirm; the Dec. 6–12 review exists but I didn't read it. Funding pace is a gauge of NYC data and AI hiring.",
+      "url": "https://alleywatch.com/2026/12/nyc-tech-week-in-review-12-6-26-12-12-26/",
       "source": "AlleyWatch"
     }
   ],
   "learn": {
-    "n": 67,
-    "term": "Analyst price targets (S&P 500 targets)",
-    "explain": "Banks and research firms publish a target for where they think a stock or index will be in about a year. They are forecasts, not facts, and get revised as conditions change. This week J.P. Morgan cut its S&P 500 target to 7,700 and Jefferies cut its to 8,200, citing a tougher outlook. A cut doesn't mean the market will fall to that number. It shows how those analysts' expectations moved. Treat targets as one opinion among many.",
-    "try": "Look up the S&P 500's current level and compare it with J.P. Morgan's new 7,700 target."
+    "n": 68,
+    "term": "Memory chips (DRAM and HBM)",
+    "explain": "DRAM is the fast short-term memory a computer uses to hold data it's working on right now. HBM (high-bandwidth memory) is a stacked version placed next to AI processors so they can be fed data quickly. AI training and serving need huge amounts of it, which is why Micron reported revenue of $63.61B, up 366% from a year earlier. Memory makers' sales and prices tend to swing sharply, so investors watch their guidance closely.",
+    "try": "Look up how many HBM chips sit on a single Nvidia AI accelerator."
   },
   "learned": [
     "Earnings season and EPS",
@@ -145,6 +131,7 @@
     "Public float",
     "Month-over-month vs. year-over-year",
     "Dividends",
-    "Analyst price targets (S&P 500 targets)"
+    "Analyst price targets (S&P 500 targets)",
+    "Memory chips (DRAM and HBM)"
   ]
 }
