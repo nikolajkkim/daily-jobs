@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:20+00:00",
+ "generated": "2026-12-19T14:36+00:00",
  "feeds_ok": 85,
  "feeds_total": 88,
  "companies": {
@@ -215,7 +215,7 @@
   },
   "Waymo": {
    "status": "ok",
-   "open_jobs": 314,
+   "open_jobs": 313,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "waymo"
@@ -243,7 +243,7 @@
   },
   "OpenAI": {
    "status": "ok",
-   "open_jobs": 908,
+   "open_jobs": 907,
    "matches": 0,
    "ats": "ashby",
    "slug": "openai"
@@ -455,9 +455,7 @@
    "slug": "capitalone"
   },
   "BlackRock": {
-   "status": "ok",
-   "open_jobs": 46,
-   "matches": 0,
+   "status": "http 429",
    "ats": "workday",
    "slug": "blackrock"
   },
@@ -546,7 +544,9 @@
    "slug": "warnerbros"
   },
   "Disney": {
-   "status": "http 429",
+   "status": "ok",
+   "open_jobs": 8,
+   "matches": 0,
    "ats": "workday",
    "slug": "disney"
   },
