@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-20T10:20+00:00",
+ "generated": "2026-12-20T14:48+00:00",
  "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
   "Anthropic": {
    "status": "ok",
-   "open_jobs": 727,
+   "open_jobs": 725,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "anthropic"
@@ -19,7 +19,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "open_jobs": 745,
+   "open_jobs": 744,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "databricks"
@@ -33,7 +33,7 @@
   },
   "Airbnb": {
    "status": "ok",
-   "open_jobs": 189,
+   "open_jobs": 190,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "airbnb"
