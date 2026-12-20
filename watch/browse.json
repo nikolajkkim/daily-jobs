@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:36+00:00",
+ "generated": "2026-12-20T10:20+00:00",
  "jobs": [
   {
    "id": "w-f58ff46f459f",
@@ -398,6 +398,17 @@
    "found": "2026-12-17"
   },
   {
+   "id": "w-233351e33bfd",
+   "company": "TerraPower",
+   "title": "AI Developer Intern",
+   "location": "Bellevue, WA",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-17"
+  },
+  {
    "id": "w-e80005de060a",
    "company": "Red Bull",
    "title": "Data Analytics & CRM Intern - Data Analytics & CRM",
@@ -447,6 +458,17 @@
    "title": "AI Automation Intern",
    "location": "Orange, CA / Irvine, CA",
    "url": "https://jobs.ametek.com/job/Orange-AI-Automation-Intern-CA-92865/1420689600/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-15",
+   "found": "2026-12-15"
+  },
+  {
+   "id": "w-f6c26fe57ad0",
+   "company": "WSP",
+   "title": "Data Science Intern",
+   "location": "Exton, PA",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-15",
@@ -2312,39 +2334,6 @@
    "found": "2026-11-06"
   },
   {
-   "id": "w-f85b33e8aa56",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Monetization Ranking & AI Foundations",
-   "location": "Menlo Park, CA / Sunnyvale, CA",
-   "url": "https://www.metacareers.com/jobs/1920724172670221",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-05",
-   "found": "2026-11-05"
-  },
-  {
-   "id": "w-ab5bc5ed047f",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Spatial Reasoning & Localization",
-   "location": "Boston, MA / Redmond, WA",
-   "url": "https://www.metacareers.com/jobs/1218542847568705",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-05",
-   "found": "2026-11-05"
-  },
-  {
-   "id": "w-377406c3d96e",
-   "company": "Vizient",
-   "title": "Research Analytics & Insights Intern",
-   "location": "Chicago, IL",
-   "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Research-Analytics---Insights_36064R-2",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-05",
-   "found": "2026-11-06"
-  },
-  {
    "id": "w-4d135069357e",
    "company": "Palantir",
    "title": "Software Engineer Intern - Sovereign AI Systems",
@@ -2354,17 +2343,6 @@
    "category": "tech",
    "posted": "2026-11-05",
    "found": "2026-11-06"
-  },
-  {
-   "id": "w-dca91bbe777d",
-   "company": "Palantir",
-   "title": "Software Engineer, Internship - Data Connectors",
-   "location": "New York, NY",
-   "url": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a",
-   "source": "Lever",
-   "category": "tech",
-   "posted": "2026-11-04",
-   "found": "2026-11-11"
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-19T14:36+00:00",
- "feeds_ok": 85,
+ "generated": "2026-12-20T10:20+00:00",
+ "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
   "Anthropic": {
    "status": "ok",
-   "open_jobs": 726,
+   "open_jobs": 727,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "anthropic"
@@ -47,7 +47,7 @@
   },
   "DoorDash": {
    "status": "ok",
-   "open_jobs": 389,
+   "open_jobs": 388,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "doordashusa"
@@ -89,7 +89,7 @@
   },
   "Robinhood": {
    "status": "ok",
-   "open_jobs": 214,
+   "open_jobs": 215,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "robinhood"
@@ -103,7 +103,7 @@
   },
   "Cloudflare": {
    "status": "ok",
-   "open_jobs": 561,
+   "open_jobs": 560,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "cloudflare"
@@ -145,7 +145,7 @@
   },
   "Affirm": {
    "status": "ok",
-   "open_jobs": 219,
+   "open_jobs": 218,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "affirm"
@@ -215,14 +215,14 @@
   },
   "Waymo": {
    "status": "ok",
-   "open_jobs": 313,
+   "open_jobs": 312,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "waymo"
   },
   "Anduril": {
    "status": "ok",
-   "open_jobs": 2643,
+   "open_jobs": 2644,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "andurilindustries"
@@ -243,14 +243,14 @@
   },
   "OpenAI": {
    "status": "ok",
-   "open_jobs": 907,
+   "open_jobs": 904,
    "matches": 0,
    "ats": "ashby",
    "slug": "openai"
   },
   "Notion": {
    "status": "ok",
-   "open_jobs": 173,
+   "open_jobs": 172,
    "matches": 0,
    "ats": "ashby",
    "slug": "notion"
@@ -339,7 +339,7 @@
   },
   "Zoox": {
    "status": "ok",
-   "open_jobs": 272,
+   "open_jobs": 273,
    "matches": 4,
    "ats": "lever",
    "slug": "zoox"
@@ -460,9 +460,7 @@
    "slug": "blackrock"
   },
   "Morgan Stanley": {
-   "status": "ok",
-   "open_jobs": 54,
-   "matches": 0,
+   "status": "http 429",
    "ats": "workday",
    "slug": "ms"
   },
@@ -482,7 +480,7 @@
   },
   "Roblox": {
    "status": "ok",
-   "open_jobs": 258,
+   "open_jobs": 257,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "roblox"
@@ -496,7 +494,7 @@
   },
   "Scopely": {
    "status": "ok",
-   "open_jobs": 152,
+   "open_jobs": 154,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "scopely"
@@ -537,16 +535,12 @@
    "slug": "twitch"
   },
   "Warner Bros. Discovery": {
-   "status": "ok",
-   "open_jobs": 45,
-   "matches": 0,
+   "status": "http 429",
    "ats": "workday",
    "slug": "warnerbros"
   },
   "Disney": {
-   "status": "ok",
-   "open_jobs": 8,
-   "matches": 0,
+   "status": "http 429",
    "ats": "workday",
    "slug": "disney"
   },
@@ -608,8 +602,8 @@
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 315,
-   "matches": 315,
+   "open_jobs": 314,
+   "matches": 314,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }

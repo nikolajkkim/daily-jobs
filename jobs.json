@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-19",
-    "found": 1,
-    "note": "1 new role (posted Dec 15); only 1 verifiable eligible role (Tanium needs US citizen + Spring 2027 grad, NinjaHoldings is bachelor's-only, other feed pages wouldn't load) · 0 to browse · no new reports · B: IMC, Adobe, TikTok, EA open · Problem: Apple, Accenture, Kontoor, Proofpoint, Intel, Superhuman, Mistral pages did not load so they were left out; discovery searches found nothing new and verifiable."
+    "date": "2026-12-20",
+    "found": 4,
+    "note": "4 new roles (posted Dec 16–18), only 4 verifiable eligible roles · 0 to browse · no new reports · B: Pinterest x2, Milwaukee Tool open · Problem: Workday pages (Proofpoint, Accenture, T-Mobile, Kontoor, Intel) returned 429/empty so they were left out; Tanium skipped (previously ruled out), Mistral is a 6-month role, Gallup posting closed."
   },
   "jobs": [
     {
@@ -3059,6 +3059,58 @@
       "found": "2026-12-19",
       "posted": "2026-12-15",
       "category": "entertainment"
+    },
+    {
+      "id": "roblox-analytics-data-product-intern-2027",
+      "company": "Roblox",
+      "title": "[Summer 2027] Analytics Data Product Intern",
+      "location": "San Mateo, CA",
+      "source": "Greenhouse",
+      "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+      "fit": "good",
+      "why": "Summer 2027 role open to Master's students in Data Science, building agent-based tooling and dashboards for Roblox's data science org. Your Python, Tableau and LLM pipeline work fit well; it leans more toward tooling than pure modeling, and it's onsite 3 days a week in San Mateo.",
+      "found": "2026-12-20",
+      "category": "gaming",
+      "posted": "2026-12-18"
+    },
+    {
+      "id": "corsair-ai-innovation-intern-2027",
+      "company": "Corsair",
+      "title": "AI Innovation Intern",
+      "location": "Milpitas, CA",
+      "source": "Company site",
+      "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043",
+      "fit": "good",
+      "why": "Summer 2027 gaming-hardware internship building AI tools and analytics dashboards with Claude, agents and MCP integrations. Your Python, SQL, Tableau and LLM retrieval experience fit, and it's a gaming company; the work is more applied tooling than modeling.",
+      "found": "2026-12-20",
+      "category": "gaming",
+      "posted": "2026-12-18"
+    },
+    {
+      "id": "corsair-ai-automation-intern-2027",
+      "company": "Corsair",
+      "title": "AI & Automation Intern",
+      "location": "Milpitas, CA",
+      "source": "Company site",
+      "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068",
+      "fit": "good",
+      "why": "Summer 2027 (May 26 or Jun 16 start, 12 weeks) role prototyping AI workflows and managing large datasets in Python. Your 14M-reading XGBoost project and LLaMA pipeline map directly; it's a gaming brand, but the scope is experimental dev work rather than research.",
+      "found": "2026-12-20",
+      "category": "gaming",
+      "posted": "2026-12-18"
+    },
+    {
+      "id": "terrapower-ai-developer-intern-2027",
+      "company": "TerraPower",
+      "title": "AI Developer Intern",
+      "location": "Bellevue, WA",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
+      "fit": "good",
+      "why": "Summer internship (demo at the end of summer) building LLM agents and document-retrieval tools; it accepts Master's students graduating in 2027 or 2028, so your Dec 2027 date works. Your LLaMA + embeddings retrieval pipeline is a close match; it also asks for React, which you have, and the posting doesn't say 'Summer 2027' outright.",
+      "found": "2026-12-20",
+      "category": "tech",
+      "posted": "2026-12-16"
     }
   ],
   "browse": [
