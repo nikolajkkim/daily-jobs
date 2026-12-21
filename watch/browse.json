@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T14:48+00:00",
+ "generated": "2026-12-21T10:20+00:00",
  "jobs": [
   {
    "id": "w-97770e78bb4e",
@@ -2169,6 +2169,17 @@
    "found": "2026-11-10"
   },
   {
+   "id": "w-23e28335d811",
+   "company": "7-Eleven",
+   "title": "Data Engineer Intern",
+   "location": "Irving, TX",
+   "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Data-Engineer-Intern_R26_6281",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-09",
+   "found": "2026-11-10"
+  },
+  {
    "id": "w-2f5f80e2a2a9",
    "company": "Meta",
    "title": "Research Scientist Intern - Computational Photography & Computer Vision",
@@ -2200,28 +2211,6 @@
    "category": "tech",
    "posted": "2026-11-07",
    "found": "2026-11-07"
-  },
-  {
-   "id": "w-d1db8d30c007",
-   "company": "HoYoverse",
-   "title": "Research Scientist Intern - Video Generation",
-   "location": "Mountain View, CA",
-   "url": "https://jobs.ashbyhq.com/hoyoverse/432bf860-11c1-4a8f-92a1-b3773ac42280/application?embed=true",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-06",
-   "found": "2026-11-06"
-  },
-  {
-   "id": "w-98de977ab304",
-   "company": "ASM International",
-   "title": "Product Intelligence Engineering Intern - AI/ML",
-   "location": "Phoenix, AZ",
-   "url": "https://www.asm.com/open-vacancies/?gh_jid=5029228101",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-06",
-   "found": "2026-11-06"
   },
   {
    "id": "w-607b6f45233b",
@@ -2277,28 +2266,6 @@
    "category": "tech",
    "posted": "2026-11-06",
    "found": "2026-11-07"
-  },
-  {
-   "id": "w-aa746aefebc9",
-   "company": "Palantir",
-   "title": "Software Engineer, Internship - Sovereign AI Systems",
-   "location": "New York, NY",
-   "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
-   "source": "Lever",
-   "category": "tech",
-   "posted": "2026-11-05",
-   "found": "2026-11-06"
-  },
-  {
-   "id": "w-4d135069357e",
-   "company": "Palantir",
-   "title": "Software Engineer Intern - Sovereign AI Systems",
-   "location": "NYC",
-   "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312/apply",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-05",
-   "found": "2026-11-06"
   }
  ]
 }

@@ -1,75 +1,75 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
       "tag": "Markets",
       "headline": "Stocks rose for a third day Friday: Nasdaq +1.9%, S&P 500 +1.5%, Dow +1.2%",
-      "note": "Friday (Dec. 18) closes: S&P 500 7,301.33, Dow 49,574.63, Nasdaq 24,888.18, with all 11 sectors higher. For the week the S&P gained over 3% and the Nasdaq about 5%. Cybersecurity stocks jumped after hacking incidents at banks and insurers, and consumer sentiment beat forecasts.",
+      "note": "Friday (Dec. 18) closes: S&P 500 7,301.33, Dow 49,574.63, Nasdaq 24,888.18, with all 11 sectors higher, led by energy and consumer discretionary. For the week the S&P gained more than 3% and the Nasdaq about 5%. Markets are closed for the weekend, so this is still the latest close.",
       "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session",
       "source": "Xinhua via The Star"
     },
     {
       "tag": "Economy",
-      "headline": "Fed's Williams: AI-driven demand means 'somewhat higher' rates",
-      "note": "The New York Fed president said AI investment is a persistent demand shock raising prices, and expects some further tightening next year. The Fed raised rates 0.25 points to 4.00%–4.25% on Dec. 9; November inflation was 3.7%. Futures priced about an 85% chance of another hike at the January meeting.",
+      "headline": "Fed's Williams: AI-driven demand points to 'somewhat higher' rates",
+      "note": "The New York Fed president linked AI-related spending to higher prices in a Dec. 18 interview. The Fed raised its range to 4.00%–4.25% on Dec. 9, and futures put roughly an 81–85% chance on another quarter-point hike in January. Higher rates affect everything from loans to tech valuations.",
       "url": "https://stockanalysis.com/news/fed-williams-ai-demand-higher-rates/",
       "source": "StockAnalysis"
     },
     {
+      "tag": "Economy",
+      "headline": "Consumer sentiment rose to 56.4, beating forecasts",
+      "note": "The University of Michigan's final December reading beat the expected 55.7, though its director called the improvement 'tentative.' It helped Friday's rally.",
+      "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session",
+      "source": "Xinhua via The Star"
+    },
+    {
       "tag": "Chips",
       "headline": "Micron fell 6.2% Friday even after beating estimates",
-      "note": "Its current-quarter revenue forecast fell short of very high expectations. Shares had jumped the day before. It shows how much of the AI hardware trade runs on guidance, not just results.",
+      "note": "Its revenue forecast for the current quarter fell short of elevated hopes. AI hardware stocks often move on guidance more than on results.",
       "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session",
       "source": "Xinhua via The Star"
     },
     {
       "tag": "AI",
       "headline": "Google releases Gemini Helium, aimed at cheaper coding",
-      "note": "Google says the model can cut the cost of some coding tasks by 20% to 30%; Alphabet rose 1.2% Friday. Cheaper coding models change what AI tools data teams can afford to use.",
+      "note": "Google says it can cut the cost of some coding tasks by 20% to 30%; Alphabet rose 1.2%. Cheaper coding models change which AI tools data teams can afford.",
       "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session",
       "source": "Xinhua via The Star"
     },
     {
       "tag": "Tech",
-      "headline": "Wave of AI-assisted cyberattacks hits insurers, banks and agencies",
-      "note": "A Fox News live blog (Dec. 16) reports Allstate, MetLife and others dealing with incidents, plus a hack of about 80 U.S. agencies using Microsoft flaws. I only read the blog's summaries. It's behind Friday's cybersecurity stock rally and a growing field for ML work.",
-      "url": "https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp",
-      "source": "Fox News"
-    },
-    {
-      "tag": "AI",
-      "headline": "Four states sue AI labs to pause the most advanced models",
-      "note": "Per the same live blog, attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire filed a federal complaint seeking independent safety monitoring first. OpenAI pointed to its call for a federal regulator. Legal outcomes could shape how fast labs ship.",
-      "url": "https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp",
-      "source": "Fox News"
-    },
-    {
-      "tag": "AI",
-      "headline": "Anthropic reportedly in talks to borrow about $17B for Nvidia chips",
-      "note": "The live blog says lenders include Blackstone, Apollo and Goldman Sachs, and critics raised 'circular financing' worries. A deal could close in the new year. Shows how much debt now funds AI compute.",
-      "url": "https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp",
-      "source": "Fox News"
+      "headline": "Hacking incidents at banks, insurers and card companies lift cybersecurity stocks",
+      "note": "CrowdStrike and Zscaler each rose more than 5% Friday and Palo Alto Networks gained 4.61%. Security is a growing area for ML work such as anomaly detection.",
+      "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session",
+      "source": "Xinhua via The Star"
     },
     {
       "tag": "Jobs",
-      "headline": "Tech job postings fell 24% in November, Dice reports",
-      "note": "Search results summarized Dice's report; I couldn't open the full page. Other sources say data science and AI roles are holding up better, while entry-level software roles are harder to land, so internship search should lean on AI/ML skills.",
-      "url": "https://www.dice.com/recruiting/ebooks/dice-tech-job-report",
-      "source": "Dice"
+      "headline": "Tech unemployment 2.9% in November; about 100,000 IT jobs added",
+      "note": "CompTIA data (published Dec. 4) shows tech unemployment under the 4% national average. Postings needing AI skills were up 87% from a year earlier, above 344,000.",
+      "url": "https://www.ciodive.com/news/november-technology-hiring-AI-comptia/876493/",
+      "source": "CIO Dive"
+    },
+    {
+      "tag": "Jobs",
+      "headline": "Data scientist postings up 10% year over year; software developers down 15%",
+      "note": "Per Experis figures in the same report. Overall IT postings were about 1% below last year. Data roles look healthier than general software roles right now.",
+      "url": "https://www.ciodive.com/news/november-technology-hiring-AI-comptia/876493/",
+      "source": "CIO Dive"
     },
     {
       "tag": "NYC",
-      "headline": "NYC startups raised about $639.5M in 10 deals the week of Dec. 6–12",
-      "note": "Biggest rounds were Rogo's $400M Series E (AI for financial institutions), Runlayer's $90M Series B and Reflexivity's $52M Series C. AI-plus-finance startups are hiring in your city.",
+      "headline": "NYC AI finance startup Rogo raises $400M Series E",
+      "note": "AlleyWatch's Dec. 6–12 roundup also lists Runlayer ($90M Series B) and Reflexivity ($52M Series C). Finance plus AI is a strong local hiring area for data people.",
       "url": "https://alleywatch.com/2026/12/nyc-tech-week-in-review-12-6-26-12-12-26/",
       "source": "AlleyWatch"
     }
   ],
   "learn": {
-    "n": 69,
-    "term": "Quadruple witching (options expiration)",
-    "explain": "Four times a year, stock options and futures contracts expire on the same day, the third Friday of March, June, September and December. Traders close or roll over huge positions, so trading volume spikes and prices can swing. Friday, Dec. 18 was one of those days, and reports said it was a very large options expiration, alongside index rebalancing. Big moves on these days often reflect that mechanical trading, not new information about companies.",
-    "try": "Look up the next quadruple witching date in March and compare that day's trading volume to a normal day."
+    "n": 70,
+    "term": "Consumer sentiment",
+    "explain": "Consumer sentiment is a survey measuring how optimistic households feel about their finances and the economy. The best known is the University of Michigan index. Because consumer spending is a big part of the U.S. economy, investors watch it for hints about future spending. Friday's final December reading was 56.4 versus 55.7 expected. Beating expectations helped stocks, though sentiment is just opinion and doesn't always match what people actually spend.",
+    "try": "Look up the University of Michigan consumer sentiment index and see how low it went in 2022."
   },
   "learned": [
     "Earnings season and EPS",
@@ -140,6 +140,7 @@
     "Dividends",
     "Analyst price targets (S&P 500 targets)",
     "Memory chips (DRAM and HBM)",
-    "Quadruple witching (options expiration)"
+    "Quadruple witching (options expiration)",
+    "Consumer sentiment"
   ]
 }
