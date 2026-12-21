@@ -298,7 +298,7 @@
  },
  "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369": {
   "title": "Data Scientist Intern - 2027",
-  "location": "London, United Kingdom; New York, NY, United States",
+  "location": "New York, NY, United States",
   "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369",
   "posted": "2026-10-05",
   "company": "Hudson River Trading",
@@ -18490,6 +18490,55 @@
   "category": "tech",
   "ats": "simplify",
   "first_seen": "2026-12-19",
+  "last_seen": "2026-12-21"
+ },
+ "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90": {
+  "title": "Data Science Intern",
+  "location": "Alexandria, VA",
+  "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90",
+  "posted": "2026-12-21",
+  "company": "Applied Research Associates",
+  "terms": [
+   "N/A"
+  ],
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "category": "tech",
+  "ats": "simplify",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003": {
+  "title": "Engineer Intern - Infrastructure, Data Foundry",
+  "location": "Pittsburgh, PA",
+  "url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003",
+  "posted": "2026-12-21",
+  "company": "Motional",
+  "terms": [
+   "Summer 2027"
+  ],
+  "degrees": [],
+  "category": "tech",
+  "ats": "simplify",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1": {
+  "title": "Data Analytics Associate Intern",
+  "location": "Falls Church, VA",
+  "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1",
+  "posted": "2026-12-21",
+  "company": "General Dynamics Information Technology",
+  "terms": [
+   "Summer 2027"
+  ],
+  "degrees": [],
+  "category": "tech",
+  "ats": "simplify",
+  "first_seen": "2026-12-21",
   "last_seen": "2026-12-21"
  }
 }
