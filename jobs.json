@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-21",
-    "found": 0,
-    "note": "0 new roles: candidates feed was empty and nothing in the last-10-day feed or discovery searches was both new and verifiable · no new reports · B: IMC, Adobe, TikTok, EA, Milwaukee Tool, Kensho still open · Problem: Workday/Oracle/Ashby pages (Proofpoint, Intel, Hitachi, Corsair, Superhuman, Mistral, NinjaHoldings) returned empty so they couldn't be verified; Farm Credit is Jan–May 2027, Komatsu has no stated term; golf search found no data/ML internship."
+    "date": "2026-12-22",
+    "found": 1,
+    "note": "1 new role (Seagate GenAI/ML) · no new reports · B: GM, Tencent, KLA Workday pages returned empty so left as is · Problem: only 1 eligible pick: Tanium needs Spring 2027 grad + citizen/resident, ADI is PhD, Accenture/Superhuman/Mistral/Proofpoint pages empty, McKinsey QuantumBlack fetch timed out, New York Life closed; golf search found no data/ML internship."
   },
   "jobs": [
     {
@@ -3111,6 +3111,19 @@
       "found": "2026-12-20",
       "category": "tech",
       "posted": "2026-12-16"
+    },
+    {
+      "id": "seagate-genai-ml-engineer-intern-2027",
+      "company": "Seagate Technology",
+      "title": "Generative AI & Machine Learning Engineer Intern (Summer 2027)",
+      "location": "Bloomington, MN (Normandale campus)",
+      "source": "Company site",
+      "url": "https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors",
+      "fit": "strong",
+      "why": "Summer 2027 role open to master's students that asks for NLP, generative AI, PyTorch and Python, which lines up with your LLaMA 3.2 retrieval pipeline and DistilBERT fine-tuning. It's in Minnesota rather than NYC or California, and it requires you to be enrolled in Fall 2027.",
+      "found": "2026-12-22",
+      "posted": "2026-12-22",
+      "category": "tech"
     }
   ],
   "browse": [

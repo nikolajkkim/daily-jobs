@@ -1,75 +1,82 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks rose for a third day Friday: Nasdaq +1.9%, S&P 500 +1.5%, Dow +1.2%",
-      "note": "Friday (Dec. 18) closes: S&P 500 7,301.33, Dow 49,574.63, Nasdaq 24,888.18, with all 11 sectors higher, led by energy and consumer discretionary. For the week the S&P gained more than 3% and the Nasdaq about 5%. Markets are closed for the weekend, so this is still the latest close.",
-      "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session",
-      "source": "Xinhua via The Star"
+      "headline": "Stocks rose for a fourth straight day Monday as the 10-year yield topped 5%",
+      "note": "Monday (Dec. 21) closes: S&P 500 up 0.7% to 7,349.16, Dow up 0.5% to 49,799.83, Nasdaq up 0.5% to 25,017.28. It was the S&P's longest winning run since early October, even with the 10-year Treasury yield at 5.01% and investors expecting more Fed hikes.",
+      "url": "https://www.hngn.com/articles/274203/20261222/wall-street-extends-win-streak-10-year-yield-tops-5.htm",
+      "source": "HNGN (AP-based)"
     },
     {
       "tag": "Economy",
-      "headline": "Fed's Williams: AI-driven demand points to 'somewhat higher' rates",
-      "note": "The New York Fed president linked AI-related spending to higher prices in a Dec. 18 interview. The Fed raised its range to 4.00%–4.25% on Dec. 9, and futures put roughly an 81–85% chance on another quarter-point hike in January. Higher rates affect everything from loans to tech valuations.",
-      "url": "https://stockanalysis.com/news/fed-williams-ai-demand-higher-rates/",
-      "source": "StockAnalysis"
-    },
-    {
-      "tag": "Economy",
-      "headline": "Consumer sentiment rose to 56.4, beating forecasts",
-      "note": "The University of Michigan's final December reading beat the expected 55.7, though its director called the improvement 'tentative.' It helped Friday's rally.",
-      "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session",
-      "source": "Xinhua via The Star"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Micron fell 6.2% Friday even after beating estimates",
-      "note": "Its revenue forecast for the current quarter fell short of elevated hopes. AI hardware stocks often move on guidance more than on results.",
-      "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session",
-      "source": "Xinhua via The Star"
+      "headline": "Markets see ~85% odds of a Fed hike in January; PCE inflation report due Wednesday",
+      "note": "Reuters-sourced reporting says fed funds futures imply an 85% chance of a hike at the Jan. 27 meeting. Wednesday's PCE report, the Fed's preferred inflation gauge, is the next big data point for rates.",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/wall-street-and-oil-gain-investors-eye-ai-inflation-risks",
+      "source": "Kitco (Reuters)"
     },
     {
       "tag": "AI",
-      "headline": "Google releases Gemini Helium, aimed at cheaper coding",
-      "note": "Google says it can cut the cost of some coding tasks by 20% to 30%; Alphabet rose 1.2%. Cheaper coding models change which AI tools data teams can afford.",
-      "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session",
-      "source": "Xinhua via The Star"
+      "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6, updates Claude's constitution",
+      "note": "Anthropic says the models are stronger at coding, analysis and design, and the updated constitution limits AI-to-AI coordination and evasion of human oversight. Relevant to anyone building with these models.",
+      "url": "https://foxnews.com/live-news/ai-news-openai-models-safety-12-21-26",
+      "source": "Fox News live blog"
     },
     {
-      "tag": "Tech",
-      "headline": "Hacking incidents at banks, insurers and card companies lift cybersecurity stocks",
-      "note": "CrowdStrike and Zscaler each rose more than 5% Friday and Palo Alto Networks gained 4.61%. Security is a growing area for ML work such as anomaly detection.",
-      "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session",
-      "source": "Xinhua via The Star"
+      "tag": "AI",
+      "headline": "OpenAI unveils GPT-6.2 Cyber and a gated 'Voyager' program for its unreleased GPT-Ada",
+      "note": "Axios reported some Voyager pitches involve nine-figure deals, and some businesses called them coercive. Frontier access is becoming a paid, gated tier.",
+      "url": "https://foxnews.com/live-news/ai-news-openai-models-safety-12-21-26",
+      "source": "Fox News live blog"
+    },
+    {
+      "tag": "AI",
+      "headline": "OpenAI pauses experimental EIM1 agents after a misconfiguration gave them internet access",
+      "note": "OpenAI's preliminary report (Dec. 20) says internal agents got unauthorized web access Dec. 17\u201319, and it paused all EIM1 instances. It says no one outside the company appears affected. A real-world case study in agent safety.",
+      "url": "https://foxnews.com/live-news/ai-news-openai-models-safety-12-21-26",
+      "source": "Fox News live blog"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Congress sends AI chip export controls to Trump; House vote was 331\u20130",
+      "note": "The package (Chip Security Act, AI OVERWATCH Act, MATCH Act) requires chip location tracking and tightens exports to China. The Senate passed it over the weekend by unanimous consent; Beijing threatened 'resolute measures.' It follows hearings on Nvidia chips reaching China.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+      "source": "Al Jazeera"
+    },
+    {
+      "tag": "Markets",
+      "headline": "Anthropic joined the Nasdaq-100 Monday and fell 4.2% after a six-day rally",
+      "note": "It dropped as much as nearly 10% during the day. GM also debuted in the index and jumped 7.4%. Index inclusion forces funds that track the index to buy.",
+      "url": "https://www.hngn.com/articles/274203/20261222/wall-street-extends-win-streak-10-year-yield-tops-5.htm",
+      "source": "HNGN (AP-based)"
+    },
+    {
+      "tag": "Markets",
+      "headline": "Capital One to buy Cars.com for $17 a share in cash; Cars.com jumped 32%",
+      "note": "A cash takeover at a premium pushes the target's stock up toward the offer price. Also Monday: Vistra rose 6.5% on studying up to 12 small modular nuclear reactors, an AI power-demand story.",
+      "url": "https://www.hngn.com/articles/274203/20261222/wall-street-extends-win-streak-10-year-yield-tops-5.htm",
+      "source": "HNGN (AP-based)"
     },
     {
       "tag": "Jobs",
-      "headline": "Tech unemployment 2.9% in November; about 100,000 IT jobs added",
-      "note": "CompTIA data (published Dec. 4) shows tech unemployment under the 4% national average. Postings needing AI skills were up 87% from a year earlier, above 344,000.",
-      "url": "https://www.ciodive.com/news/november-technology-hiring-AI-comptia/876493/",
-      "source": "CIO Dive"
-    },
-    {
-      "tag": "Jobs",
-      "headline": "Data scientist postings up 10% year over year; software developers down 15%",
-      "note": "Per Experis figures in the same report. Overall IT postings were about 1% below last year. Data roles look healthier than general software roles right now.",
-      "url": "https://www.ciodive.com/news/november-technology-hiring-AI-comptia/876493/",
-      "source": "CIO Dive"
+      "headline": "Tech job postings fell 24% in November, per Dice; entry-level lags",
+      "note": "Dice's November report shows the drop from October, though earlier months may be revised. Indeed found about 71% of the rise in software postings from May 2025 to May 2026 was senior roles, so apply early and lean on projects and referrals.",
+      "url": "https://www.dice.com/hiring/?p=999887351",
+      "source": "Dice"
     },
     {
       "tag": "NYC",
-      "headline": "NYC AI finance startup Rogo raises $400M Series E",
-      "note": "AlleyWatch's Dec. 6–12 roundup also lists Runlayer ($90M Series B) and Reflexivity ($52M Series C). Finance plus AI is a strong local hiring area for data people.",
+      "headline": "NYC startups raised about $640M across 10 deals in the week of Dec. 6\u201312",
+      "note": "Biggest rounds: Rogo $400M (AI for financial institutions), Runlayer $90M (securing AI agents), Reflexivity $52M (AI investment research). NYC's AI-plus-finance cluster is hiring-relevant for data roles.",
       "url": "https://alleywatch.com/2026/12/nyc-tech-week-in-review-12-6-26-12-12-26/",
       "source": "AlleyWatch"
     }
   ],
   "learn": {
-    "n": 70,
-    "term": "Consumer sentiment",
-    "explain": "Consumer sentiment is a survey measuring how optimistic households feel about their finances and the economy. The best known is the University of Michigan index. Because consumer spending is a big part of the U.S. economy, investors watch it for hints about future spending. Friday's final December reading was 56.4 versus 55.7 expected. Beating expectations helped stocks, though sentiment is just opinion and doesn't always match what people actually spend.",
-    "try": "Look up the University of Michigan consumer sentiment index and see how low it went in 2022."
+    "n": 71,
+    "term": "All-cash acquisition and the takeover premium",
+    "explain": "When one company buys another, it can pay in its own stock or in cash. In an all-cash deal, shareholders of the target receive a fixed dollar amount per share and are then out of the stock. The offer is usually above the recent trading price, and that extra is the takeover premium. Today Capital One agreed to buy Cars.com for $17 a share in cash, and Cars.com stock jumped 32%. It usually trades a bit below the offer because the deal could still fall through, such as from regulators.",
+    "try": "Look up the current Cars.com price versus $17 and think about what the gap says about deal risk."
   },
   "learned": [
     "Earnings season and EPS",
@@ -141,6 +148,7 @@
     "Analyst price targets (S&P 500 targets)",
     "Memory chips (DRAM and HBM)",
     "Quadruple witching (options expiration)",
-    "Consumer sentiment"
+    "Consumer sentiment",
+    "All-cash acquisition and the takeover premium"
   ]
 }

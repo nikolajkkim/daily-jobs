@@ -1,7 +1,43 @@
 {
- "generated": "2026-12-21T18:11+00:00",
+ "generated": "2026-12-22T10:20+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
+  {
+   "title": "AFM Software and Data Analytics Development Intern",
+   "location": "United States",
+   "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors",
+   "posted": "2026-12-22",
+   "company": "Seagate Technology",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "title": "Generative AI & Machine Learning Engineer Intern",
+   "location": "United States",
+   "url": "https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors",
+   "posted": "2026-12-22",
+   "company": "Seagate Technology",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
   {
    "title": "Engineer Intern - Infrastructure, Data Foundry",
    "location": "Pittsburgh, PA",
@@ -15,7 +51,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "title": "Data Analytics Associate Intern",
@@ -30,7 +66,108 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
+  },
+  {
+   "title": "Software Engineer/AI Engineering Technology Intern",
+   "location": "Boston, MA / Quincy, MA",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
+   "posted": "2026-12-21",
+   "company": "State Street",
+   "terms": [
+    "Winter 2027",
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "title": "CSR Intern - Health and Wellness Data and Analytics",
+   "location": "Shafter, CA",
+   "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968",
+   "posted": "2026-12-21",
+   "company": "The Wonderful Company",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "title": "Product Manager Intern - AI Consumer Services",
+   "location": "Bellevue, WA",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
+   "posted": "2026-12-21",
+   "company": "T-Mobile",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "title": "Business & Data Analytics Intern",
+   "location": "NYC",
+   "url": "https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false",
+   "posted": "2026-12-21",
+   "company": "Port Authority NY NJ",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "title": "Data Lab Intern",
+   "location": "Lenexa, KS",
+   "url": "https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors",
+   "posted": "2026-12-21",
+   "company": "Corbion",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "title": "Treasury Accounting AI Solution Engineer Intern",
+   "location": "Santa Clara, CA / United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589",
+   "posted": "2026-12-21",
+   "company": "NVIDIA",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
   }
  ]
 }

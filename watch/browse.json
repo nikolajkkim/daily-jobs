@@ -1,6 +1,28 @@
 {
- "generated": "2026-12-21T18:11+00:00",
+ "generated": "2026-12-22T10:20+00:00",
  "jobs": [
+  {
+   "id": "w-2e79ba039705",
+   "company": "Seagate Technology",
+   "title": "AFM Software and Data Analytics Development Intern",
+   "location": "United States",
+   "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-22",
+   "found": "2026-12-22"
+  },
+  {
+   "id": "w-3bbaa2c443ba",
+   "company": "Seagate Technology",
+   "title": "Generative AI & Machine Learning Engineer Intern",
+   "location": "United States",
+   "url": "https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-22",
+   "found": "2026-12-22"
+  },
   {
    "id": "w-c7010558d981",
    "company": "Motional",
@@ -22,6 +44,72 @@
    "category": "tech",
    "posted": "2026-12-21",
    "found": "2026-12-21"
+  },
+  {
+   "id": "w-13a2b24313e5",
+   "company": "State Street",
+   "title": "Software Engineer/AI Engineering Technology Intern",
+   "location": "Boston, MA / Quincy, MA",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-21",
+   "found": "2026-12-22"
+  },
+  {
+   "id": "w-a23a14bc11fc",
+   "company": "The Wonderful Company",
+   "title": "CSR Intern - Health and Wellness Data and Analytics",
+   "location": "Shafter, CA",
+   "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-21",
+   "found": "2026-12-22"
+  },
+  {
+   "id": "w-a517ca5fdeda",
+   "company": "T-Mobile",
+   "title": "Product Manager Intern - AI Consumer Services",
+   "location": "Bellevue, WA",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-21",
+   "found": "2026-12-22"
+  },
+  {
+   "id": "w-273faa4ed7ee",
+   "company": "Port Authority NY NJ",
+   "title": "Business & Data Analytics Intern",
+   "location": "NYC",
+   "url": "https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-21",
+   "found": "2026-12-22"
+  },
+  {
+   "id": "w-de5b2783eb2a",
+   "company": "Corbion",
+   "title": "Data Lab Intern",
+   "location": "Lenexa, KS",
+   "url": "https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-21",
+   "found": "2026-12-22"
+  },
+  {
+   "id": "w-367799e81b9e",
+   "company": "NVIDIA",
+   "title": "Treasury Accounting AI Solution Engineer Intern",
+   "location": "Santa Clara, CA / United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-21",
+   "found": "2026-12-22"
   },
   {
    "id": "w-97770e78bb4e",
@@ -73,17 +161,6 @@
    "title": "Data Engineer Intern",
    "location": "Fort Worth, TX",
    "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-18",
-   "found": "2026-12-19"
-  },
-  {
-   "id": "w-72b0b99d1d2c",
-   "company": "Biogen",
-   "title": "Real World Data Analytics Intern",
-   "location": "Remote in USA",
-   "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-18",
@@ -222,17 +299,6 @@
    "found": "2026-12-18"
   },
   {
-   "id": "w-a3ea3b7cc53a",
-   "company": "RTX",
-   "title": "Networking and Machine Learning Research Intern",
-   "location": "Cambridge, MA",
-   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-17",
-   "found": "2026-12-18"
-  },
-  {
    "id": "w-4c657a0499b6",
    "company": "Kontoor Brands",
    "title": "Data Science Intern - Demand Planning",
@@ -348,17 +414,6 @@
    "title": "Summer Intern - Data Analytics & Digital Products",
    "location": "NYC",
    "url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-16",
-   "found": "2026-12-17"
-  },
-  {
-   "id": "w-76697e3dc4fc",
-   "company": "The Wonderful Company",
-   "title": "Corporate Social Responsibility Intern - Health and Wellness Data and Analytics",
-   "location": "Shafter, CA",
-   "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-16",
@@ -508,17 +563,6 @@
    "found": "2026-12-16"
   },
   {
-   "id": "w-d425bd49e6b2",
-   "company": "Intel",
-   "title": "Agentic AI Graduate Intern - Data Science & Analytics",
-   "location": "Hillsboro, OR",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-15",
-   "found": "2026-12-16"
-  },
-  {
    "id": "w-a19999ca97a4",
    "company": "Empire State Realty Trust",
    "title": "AI Intern",
@@ -649,6 +693,17 @@
    "category": "tech",
    "posted": "2026-12-13",
    "found": "2026-12-14"
+  },
+  {
+   "id": "w-295e2170b6a1",
+   "company": "United Imaging Healthcare",
+   "title": "AI Engineer Intern",
+   "location": "Bellevue, WA",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730450",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-13",
+   "found": "2026-12-22"
   },
   {
    "id": "w-5940a7753ab7",
@@ -1014,17 +1069,6 @@
    "found": "2026-12-05"
   },
   {
-   "id": "w-f721f87f53df",
-   "company": "Lazard",
-   "title": "Data Governance Intern",
-   "location": "NYC",
-   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-04",
-   "found": "2026-12-05"
-  },
-  {
    "id": "w-dd22377a9727",
    "company": "Honeywell",
    "title": "Data Engineer Intern - Data Engineering",
@@ -1052,17 +1096,6 @@
    "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
    "location": "Ann Arbor, MI",
    "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-03",
-   "found": "2026-12-04"
-  },
-  {
-   "id": "w-a1d4410fc1b5",
-   "company": "Blue Cross Blue Shield of Massachusetts",
-   "title": "Healthcare Data Analytics & Cost Reporting Intern",
-   "location": "Hingham, MA",
-   "url": "https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-03",
@@ -1762,11 +1795,11 @@
    "found": "2026-11-28"
   },
   {
-   "id": "w-a211dfb36181",
+   "id": "w-d309411335a0",
    "company": "State Street",
    "title": "Data Engineering & Product Intern",
-   "location": "Boston, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274",
+   "location": "Quincy, MA",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-11-18",
@@ -1905,15 +1938,15 @@
    "found": "2026-11-28"
   },
   {
-   "id": "w-82355c824613",
-   "company": "Regeneron Pharmaceuticals",
-   "title": "Workplace Strategy & Planning Analytics Intern",
-   "location": "Tarrytown, NY",
-   "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154-1",
+   "id": "w-fb5ceb83171f",
+   "company": "Zoox",
+   "title": "Data Scientist Intern",
+   "location": "Foster City, CA",
+   "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db/apply",
    "source": "Simplify list",
    "category": "tech",
-   "posted": "2026-11-16",
-   "found": "2026-11-28"
+   "posted": "2026-11-13",
+   "found": "2026-11-13"
   },
   {
    "id": "w-80a8da4fc443",
@@ -2180,28 +2213,6 @@
    "found": "2026-11-09"
   },
   {
-   "id": "w-5414aa9ece30",
-   "company": "Maxinsights",
-   "title": "Machine Learning Engineer Intern - Video Foundation Models & Agentic AI",
-   "location": "Santa Clara, CA",
-   "url": "https://jobs.ashbyhq.com/maxinsights/5c921b00-e1eb-47d1-8a1b-ca50e5ac926d/application?embed=true",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-09",
-   "found": "2026-11-10"
-  },
-  {
-   "id": "w-23e28335d811",
-   "company": "7-Eleven",
-   "title": "Data Engineer Intern",
-   "location": "Irving, TX",
-   "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Data-Engineer-Intern_R26_6281",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-09",
-   "found": "2026-11-10"
-  },
-  {
    "id": "w-2f5f80e2a2a9",
    "company": "Meta",
    "title": "Research Scientist Intern - Computational Photography & Computer Vision",
@@ -2211,83 +2222,6 @@
    "category": "tech",
    "posted": "2026-11-09",
    "found": "2026-11-10"
-  },
-  {
-   "id": "w-bccf306b11b4",
-   "company": "Zoox",
-   "title": "Data Scientist Intern",
-   "location": "Boston, MA / Foster City, CA",
-   "url": "https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97/apply",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-07",
-   "found": "2026-11-07"
-  },
-  {
-   "id": "w-879b9e37407d",
-   "company": "Zoox",
-   "title": "AI Workflows & Safety Decision Making Intern",
-   "location": "Foster City, CA",
-   "url": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1/apply",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-07",
-   "found": "2026-11-07"
-  },
-  {
-   "id": "w-607b6f45233b",
-   "company": "Niural",
-   "title": "AI Product Operator Intern",
-   "location": "NYC",
-   "url": "https://jobs.ashbyhq.com/niural/0daacf58-a15d-4c6f-bfa0-0fc069e4956e/application?embed=true",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-06",
-   "found": "2026-11-07"
-  },
-  {
-   "id": "w-0369f99c51ab",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Generative AI & 3D Generation",
-   "location": "Burlingame, CA",
-   "url": "https://www.metacareers.com/jobs/1406087328180524",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-06",
-   "found": "2026-11-07"
-  },
-  {
-   "id": "w-2ed25e4c14e5",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Robotics Foundation Models - Agentic RL",
-   "location": "Menlo Park, CA",
-   "url": "https://www.metacareers.com/jobs/1414987577372371",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-06",
-   "found": "2026-11-07"
-  },
-  {
-   "id": "w-8cad80ca763d",
-   "company": "Meta",
-   "title": "Research Scientist Intern - AI Agents and Machine Learning",
-   "location": "Menlo Park, CA / Sunnyvale, CA",
-   "url": "https://www.metacareers.com/jobs/1826604892017856",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-06",
-   "found": "2026-11-07"
-  },
-  {
-   "id": "w-d99d97ba2fb0",
-   "company": "Parspec",
-   "title": "Applied AI Engineer Intern",
-   "location": "San Mateo, CA",
-   "url": "https://jobs.ashbyhq.com/parspec/0a897c21-0df7-40ba-85f2-694bf6678504/application?embed=true",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-06",
-   "found": "2026-11-07"
   }
  ]
 }
