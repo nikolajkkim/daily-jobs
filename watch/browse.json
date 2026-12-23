@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:08+00:00",
+ "generated": "2026-12-23T10:20+00:00",
  "jobs": [
   {
    "id": "w-2e79ba039705",
@@ -11,6 +11,61 @@
    "category": "tech",
    "posted": "2026-12-22",
    "found": "2026-12-22"
+  },
+  {
+   "id": "w-de27cc5b7602",
+   "company": "Bosch Home Comfort",
+   "title": "Software Engineer Intern - Agentic AI Platform",
+   "location": "Sunnyvale, CA",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-22",
+   "found": "2026-12-23"
+  },
+  {
+   "id": "w-cf3454df1ce1",
+   "company": "Rio Tinto",
+   "title": "Data Engineer Intern",
+   "location": "Superior, AZ",
+   "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-22",
+   "found": "2026-12-23"
+  },
+  {
+   "id": "w-1de45af7f2bb",
+   "company": "Waymo",
+   "title": "Machine Learning Intern",
+   "location": "Mountain View, CA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-22",
+   "found": "2026-12-23"
+  },
+  {
+   "id": "w-f389eaa804f0",
+   "company": "TD Synnex",
+   "title": "AI Pioneer Internship",
+   "location": "Greenville, SC / Gilbert, AZ / Clearwater, FL",
+   "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-22",
+   "found": "2026-12-23"
+  },
+  {
+   "id": "w-f8ac3582a729",
+   "company": "Synopsys",
+   "title": "Agentic AI for Digital Implementation Intern",
+   "location": "Sunnyvale, CA",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20153",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-22",
+   "found": "2026-12-23"
   },
   {
    "id": "w-c7010558d981",
@@ -150,6 +205,17 @@
    "title": "Data Engineer Intern",
    "location": "Fort Worth, TX",
    "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-19"
+  },
+  {
+   "id": "w-72b0b99d1d2c",
+   "company": "Biogen",
+   "title": "Real World Data Analytics Intern",
+   "location": "Remote in USA",
+   "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-18",

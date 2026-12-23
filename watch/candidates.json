@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:08+00:00",
+ "generated": "2026-12-23T10:20+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
   {
@@ -18,7 +18,94 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "Software Engineer Intern - Agentic AI Platform",
+   "location": "Sunnyvale, CA",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
+   "posted": "2026-12-22",
+   "company": "Bosch Home Comfort",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "Data Engineer Intern",
+   "location": "Superior, AZ",
+   "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032",
+   "posted": "2026-12-22",
+   "company": "Rio Tinto",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "Machine Learning Intern",
+   "location": "Mountain View, CA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+   "posted": "2026-12-22",
+   "company": "Waymo",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "AI Pioneer Internship",
+   "location": "Greenville, SC / Gilbert, AZ / Clearwater, FL",
+   "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324",
+   "posted": "2026-12-22",
+   "company": "TD Synnex",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "Agentic AI for Digital Implementation Intern",
+   "location": "Sunnyvale, CA",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20153",
+   "posted": "2026-12-22",
+   "company": "Synopsys",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Engineer Intern - Infrastructure, Data Foundry",
@@ -33,7 +120,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Data Analytics Associate Intern",
@@ -48,7 +135,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Software Engineer/AI Engineering Technology Intern",
@@ -68,7 +155,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "CSR Intern - Health and Wellness Data and Analytics",
@@ -83,7 +170,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Product Manager Intern - AI Consumer Services",
@@ -101,7 +188,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Business & Data Analytics Intern",
@@ -116,7 +203,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Data Lab Intern",
@@ -131,7 +218,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Treasury Accounting AI Solution Engineer Intern",
@@ -149,7 +236,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   }
  ]
 }

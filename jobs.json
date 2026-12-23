@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-22",
-    "found": 1,
-    "note": "1 new role (Seagate GenAI/ML) · no new reports · B: GM, Tencent, KLA Workday pages returned empty so left as is · Problem: only 1 eligible pick: Tanium needs Spring 2027 grad + citizen/resident, ADI is PhD, Accenture/Superhuman/Mistral/Proofpoint pages empty, McKinsey QuantumBlack fetch timed out, New York Life closed; golf search found no data/ML internship."
+    "date": "2026-12-23",
+    "found": 3,
+    "note": "3 new roles · no new reports · B skipped · Problem: only 3 eligible picks; TD Synnex, NVIDIA, Superhuman, Kontoor, ASML, WSP pages returned empty; Empire State AI Intern already listed; golf search found no data/ML internship."
   },
   "jobs": [
     {
@@ -3122,6 +3122,45 @@
       "fit": "strong",
       "why": "Summer 2027 role open to master's students that asks for NLP, generative AI, PyTorch and Python, which lines up with your LLaMA 3.2 retrieval pipeline and DistilBERT fine-tuning. It's in Minnesota rather than NYC or California, and it requires you to be enrolled in Fall 2027.",
       "found": "2026-12-22",
+      "posted": "2026-12-22",
+      "category": "tech"
+    },
+    {
+      "id": "waymo-ms-ml-intern-synthetic-gestures-2027",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning Intern",
+      "location": "Mountain View, CA",
+      "source": "Company site",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+      "fit": "good",
+      "why": "Summer 2027 MS role training video/multimodal models on real plus generated data, which echoes your PyFlyt simulated-LiDAR RL work and sim-to-real thinking. Gap: it wants computer-vision/video experience you haven't shown, and it's hybrid onsite.",
+      "found": "2026-12-23",
+      "posted": "2026-12-22",
+      "category": "tech"
+    },
+    {
+      "id": "synopsys-agentic-ai-digital-implementation-intern-2027",
+      "company": "Synopsys",
+      "title": "Agentic AI for Digital Implementation Intern (Summer 2027)",
+      "location": "Sunnyvale, CA",
+      "source": "Company site",
+      "url": "https://synopsys.avature.net/careers/JobDetail/20153",
+      "fit": "good",
+      "why": "Summer 2027 MS-eligible role building LLM agents and evaluation harnesses, close to your LLaMA retrieval pipeline and few-shot prompting. Gap: chip-design (place-and-route) domain knowledge, and it's 100% in-office.",
+      "found": "2026-12-23",
+      "posted": "2026-12-22",
+      "category": "tech"
+    },
+    {
+      "id": "seagate-afm-software-data-analytics-intern-2027",
+      "company": "Seagate Technology",
+      "title": "AFM Software and Data Analytics Development Intern",
+      "location": "Bloomington, MN",
+      "source": "Simplify",
+      "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors",
+      "fit": "stretch",
+      "why": "Summer 2027 internship (master's accepted) on real-time sensor data pipelines, feature analysis and thresholds, which matches your IoT leak-risk and bridge-damage work. It's more signal-processing than ML and located in Minnesota.",
+      "found": "2026-12-23",
       "posted": "2026-12-22",
       "category": "tech"
     }

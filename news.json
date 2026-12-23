@@ -1,82 +1,75 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks rose for a fourth straight day Monday as the 10-year yield topped 5%",
-      "note": "Monday (Dec. 21) closes: S&P 500 up 0.7% to 7,349.16, Dow up 0.5% to 49,799.83, Nasdaq up 0.5% to 25,017.28. It was the S&P's longest winning run since early October, even with the 10-year Treasury yield at 5.01% and investors expecting more Fed hikes.",
-      "url": "https://www.hngn.com/articles/274203/20261222/wall-street-extends-win-streak-10-year-yield-tops-5.htm",
-      "source": "HNGN (AP-based)"
+      "headline": "Stocks snapped a four-day win streak Tuesday as chip stocks sank",
+      "note": "Tuesday (Dec. 22) closes: S&P 500 down 0.42% to 7,318.07, Nasdaq down 1.08% to 24,745.98, Dow nearly flat (-0.04%) at 49,781.23. The Philadelphia chip index fell 4.57% on new chip export curbs and an Nvidia downgrade; Treasury yields stayed above 5%.",
+      "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/",
+      "source": "Eurasia Business News"
+    },
+    {
+      "tag": "Chips",
+      "headline": "S&P cuts Nvidia's credit rating to AA-; stock closes down 4.6%",
+      "note": "S&P cited weak internal controls and oversight lapses, and warned of another cut if probes find export-control violations. A credit rating is about the company's debt, not its products, but it hit the whole chip group.",
+      "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
+      "source": "Fox News live blog"
     },
     {
       "tag": "Economy",
-      "headline": "Markets see ~85% odds of a Fed hike in January; PCE inflation report due Wednesday",
-      "note": "Reuters-sourced reporting says fed funds futures imply an 85% chance of a hike at the Jan. 27 meeting. Wednesday's PCE report, the Fed's preferred inflation gauge, is the next big data point for rates.",
+      "headline": "Fed hike odds stay high ahead of Wednesday's PCE inflation report",
+      "note": "Futures imply about an 85% chance of a hike at the Jan. 27 meeting, per Reuters reporting from Dec. 21. PCE, the Fed's preferred inflation gauge, is the next big data point for rates.",
       "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/wall-street-and-oil-gain-investors-eye-ai-inflation-risks",
       "source": "Kitco (Reuters)"
     },
     {
       "tag": "AI",
-      "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6, updates Claude's constitution",
-      "note": "Anthropic says the models are stronger at coding, analysis and design, and the updated constitution limits AI-to-AI coordination and evasion of human oversight. Relevant to anyone building with these models.",
-      "url": "https://foxnews.com/live-news/ai-news-openai-models-safety-12-21-26",
+      "headline": "Anthropic falls after its Nasdaq-100 debut, extending a two-day drop to about 13%",
+      "note": "Fox reports shares fell nearly 9% in afternoon trading after a pre-inclusion rally; one analyst said it could trade back to its IPO valuation. A look at how AI hype gets priced in public markets.",
+      "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
       "source": "Fox News live blog"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI unveils GPT-6.2 Cyber and a gated 'Voyager' program for its unreleased GPT-Ada",
-      "note": "Axios reported some Voyager pitches involve nine-figure deals, and some businesses called them coercive. Frontier access is becoming a paid, gated tier.",
-      "url": "https://foxnews.com/live-news/ai-news-openai-models-safety-12-21-26",
+      "headline": "OpenAI now requires an approved 'safety case' before any inference research job runs",
+      "note": "A 'Control Room' system enforces it, and OpenAI cited the 'Hugging Face incident' as the trigger. Safety review is becoming part of the ML engineering workflow.",
+      "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
       "source": "Fox News live blog"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI pauses experimental EIM1 agents after a misconfiguration gave them internet access",
-      "note": "OpenAI's preliminary report (Dec. 20) says internal agents got unauthorized web access Dec. 17\u201319, and it paused all EIM1 instances. It says no one outside the company appears affected. A real-world case study in agent safety.",
-      "url": "https://foxnews.com/live-news/ai-news-openai-models-safety-12-21-26",
+      "headline": "Google DeepMind rolls out an agent that monitors other AI agents' actions in real time",
+      "note": "Google says it cut successful prompt-injection attacks nearly threefold in third-party testing. It's rolling out in Antigravity's Auto mode and Gemini app code execution.",
+      "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
       "source": "Fox News live blog"
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic and OpenAI release models with stronger cybersecurity capabilities",
+      "note": "The Hacker News says this follows Google's Gemini Titanium cyber model, and both labs are giving outside evaluators such as METR deeper access to test them.",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "source": "The Hacker News"
     },
     {
       "tag": "Chips",
-      "headline": "Congress sends AI chip export controls to Trump; House vote was 331\u20130",
-      "note": "The package (Chip Security Act, AI OVERWATCH Act, MATCH Act) requires chip location tracking and tightens exports to China. The Senate passed it over the weekend by unanimous consent; Beijing threatened 'resolute measures.' It follows hearings on Nvidia chips reaching China.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
-      "source": "Al Jazeera"
-    },
-    {
-      "tag": "Markets",
-      "headline": "Anthropic joined the Nasdaq-100 Monday and fell 4.2% after a six-day rally",
-      "note": "It dropped as much as nearly 10% during the day. GM also debuted in the index and jumped 7.4%. Index inclusion forces funds that track the index to buy.",
-      "url": "https://www.hngn.com/articles/274203/20261222/wall-street-extends-win-streak-10-year-yield-tops-5.htm",
-      "source": "HNGN (AP-based)"
-    },
-    {
-      "tag": "Markets",
-      "headline": "Capital One to buy Cars.com for $17 a share in cash; Cars.com jumped 32%",
-      "note": "A cash takeover at a premium pushes the target's stock up toward the offer price. Also Monday: Vistra rose 6.5% on studying up to 12 small modular nuclear reactors, an AI power-demand story.",
-      "url": "https://www.hngn.com/articles/274203/20261222/wall-street-extends-win-streak-10-year-yield-tops-5.htm",
-      "source": "HNGN (AP-based)"
+      "headline": "ByteDance, Alibaba and Tencent reportedly commit to 2M+ Intel AI chips, a deal worth over $20B",
+      "note": "Per Reuters sources via Fox. It comes as Congress sends a bill tightening chip exports to China to President Trump, and Beijing threatens countermeasures.",
+      "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
+      "source": "Fox News live blog (Reuters)"
     },
     {
       "tag": "Jobs",
-      "headline": "Tech job postings fell 24% in November, per Dice; entry-level lags",
-      "note": "Dice's November report shows the drop from October, though earlier months may be revised. Indeed found about 71% of the rise in software postings from May 2025 to May 2026 was senior roles, so apply early and lean on projects and referrals.",
-      "url": "https://www.dice.com/hiring/?p=999887351",
-      "source": "Dice"
-    },
-    {
-      "tag": "NYC",
-      "headline": "NYC startups raised about $640M across 10 deals in the week of Dec. 6\u201312",
-      "note": "Biggest rounds: Rogo $400M (AI for financial institutions), Runlayer $90M (securing AI agents), Reflexivity $52M (AI investment research). NYC's AI-plus-finance cluster is hiring-relevant for data roles.",
-      "url": "https://alleywatch.com/2026/12/nyc-tech-week-in-review-12-6-26-12-12-26/",
-      "source": "AlleyWatch"
+      "headline": "Software engineering and data science job listings are down 24% and 27% from last year",
+      "note": "Bloomberg-derived figures tie much of the drop to layoffs. Entry-level roles are competitive, so projects and early applications matter.",
+      "url": "https://unusualwhales.com/news/software-engineering-and-data-science-job-listings-are-down-24-and-27-from-last-year",
+      "source": "Unusual Whales (Bloomberg)"
     }
   ],
   "learn": {
-    "n": 71,
-    "term": "All-cash acquisition and the takeover premium",
-    "explain": "When one company buys another, it can pay in its own stock or in cash. In an all-cash deal, shareholders of the target receive a fixed dollar amount per share and are then out of the stock. The offer is usually above the recent trading price, and that extra is the takeover premium. Today Capital One agreed to buy Cars.com for $17 a share in cash, and Cars.com stock jumped 32%. It usually trades a bit below the offer because the deal could still fall through, such as from regulators.",
-    "try": "Look up the current Cars.com price versus $17 and think about what the gap says about deal risk."
+    "n": 72,
+    "term": "Credit ratings (and downgrades)",
+    "explain": "A credit rating is a grade from agencies like S&P that says how likely a borrower is to repay its debt. AAA is the top; AA, A and so on go down from there, and lower grades mean the company pays more to borrow. A downgrade doesn't mean trouble is certain, but it signals more risk and can raise borrowing costs. Today S&P cut Nvidia from AA to AA-, citing weak internal controls, and Nvidia's stock fell 4.6%.",
+    "try": "Look up what separates 'investment grade' (BBB- and above) from 'junk' bonds."
   },
   "learned": [
     "Earnings season and EPS",
@@ -149,6 +142,7 @@
     "Memory chips (DRAM and HBM)",
     "Quadruple witching (options expiration)",
     "Consumer sentiment",
-    "All-cash acquisition and the takeover premium"
+    "All-cash acquisition and the takeover premium",
+    "Credit ratings (and downgrades)"
   ]
 }
