@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:20+00:00",
+ "generated": "2026-12-24T15:54+00:00",
  "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
@@ -12,21 +12,21 @@
   },
   "Scale AI": {
    "status": "ok",
-   "open_jobs": 146,
+   "open_jobs": 145,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "scaleai"
   },
   "Databricks": {
    "status": "ok",
-   "open_jobs": 724,
+   "open_jobs": 722,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "databricks"
   },
   "Stripe": {
    "status": "ok",
-   "open_jobs": 725,
+   "open_jobs": 724,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "stripe"
@@ -47,7 +47,7 @@
   },
   "DoorDash": {
    "status": "ok",
-   "open_jobs": 393,
+   "open_jobs": 395,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "doordashusa"
@@ -96,7 +96,7 @@
   },
   "Datadog": {
    "status": "ok",
-   "open_jobs": 379,
+   "open_jobs": 378,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "datadog"
@@ -110,14 +110,14 @@
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 312,
+   "open_jobs": 310,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
   },
   "MongoDB": {
    "status": "ok",
-   "open_jobs": 444,
+   "open_jobs": 443,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "mongodb"
@@ -243,7 +243,7 @@
   },
   "OpenAI": {
    "status": "ok",
-   "open_jobs": 885,
+   "open_jobs": 884,
    "matches": 0,
    "ats": "ashby",
    "slug": "openai"
@@ -353,7 +353,7 @@
   },
   "IMC Trading": {
    "status": "ok",
-   "open_jobs": 140,
+   "open_jobs": 141,
    "matches": 2,
    "ats": "greenhouse",
    "slug": "imc"
@@ -494,7 +494,7 @@
   },
   "Scopely": {
    "status": "ok",
-   "open_jobs": 157,
+   "open_jobs": 158,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "scopely"
@@ -602,8 +602,8 @@
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 306,
-   "matches": 306,
+   "open_jobs": 309,
+   "matches": 309,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }

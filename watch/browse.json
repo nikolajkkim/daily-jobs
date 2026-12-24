@@ -1,23 +1,56 @@
 {
- "generated": "2026-12-24T10:20+00:00",
+ "generated": "2026-12-24T15:54+00:00",
  "jobs": [
+  {
+   "id": "w-bb60fb28dfbb",
+   "company": "Guardant Health",
+   "title": "Performance Analytics Intern",
+   "location": "Palo Alto, CA",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-24",
+   "found": "2026-12-24"
+  },
+  {
+   "id": "w-231b71e831fd",
+   "company": "Guardant Health",
+   "title": "Software AI Intern",
+   "location": "Palo Alto, CA",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-24",
+   "found": "2026-12-24"
+  },
+  {
+   "id": "w-8209a84c7d04",
+   "company": "Guardant Health",
+   "title": "Machine Learning Intern",
+   "location": "Palo Alto, CA",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-24",
+   "found": "2026-12-24"
+  },
+  {
+   "id": "w-26d603e6b86f",
+   "company": "Guardant Health",
+   "title": "AI/Data Science Intern",
+   "location": "Palo Alto, CA",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-24",
+   "found": "2026-12-24"
+  },
   {
    "id": "w-7430e2e73eea",
    "company": "QuEra Computing",
    "title": "Applied AI Engineer Intern",
    "location": "Boston, MA",
    "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-23",
-   "found": "2026-12-24"
-  },
-  {
-   "id": "w-f9cae5ddf897",
-   "company": "Motorola Solutions",
-   "title": "Data Scientist Intern",
-   "location": "Schaumburg, IL",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-23",
@@ -352,17 +385,6 @@
    "category": "tech",
    "posted": "2026-12-18",
    "found": "2026-12-19"
-  },
-  {
-   "id": "w-443c34c26e35",
-   "company": "Element Biosciences",
-   "title": "AI Intern",
-   "location": "San Diego, CA",
-   "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-18",
-   "found": "2026-12-22"
   },
   {
    "id": "w-06c2b351a509",
