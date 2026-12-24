@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks snapped a four-day win streak Tuesday as chip stocks sank",
-      "note": "Tuesday (Dec. 22) closes: S&P 500 down 0.42% to 7,318.07, Nasdaq down 1.08% to 24,745.98, Dow nearly flat (-0.04%) at 49,781.23. The Philadelphia chip index fell 4.57% on new chip export curbs and an Nvidia downgrade; Treasury yields stayed above 5%.",
-      "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/",
-      "source": "Eurasia Business News"
-    },
-    {
-      "tag": "Chips",
-      "headline": "S&P cuts Nvidia's credit rating to AA-; stock closes down 4.6%",
-      "note": "S&P cited weak internal controls and oversight lapses, and warned of another cut if probes find export-control violations. A credit rating is about the company's debt, not its products, but it hit the whole chip group.",
-      "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
-      "source": "Fox News live blog"
+      "headline": "Stocks rebound Wednesday as Nvidia leads chips higher, despite a hot inflation reading",
+      "note": "Wednesday (Dec. 23) closes: Dow up 0.65% to 50,106.46, S&P 500 up 0.82% to 7,378.44, Nasdaq up 1.14% to 25,028.96. Nvidia rose about 4% and recouped much of Tuesday's chip sell-off; trading was choppy in thin holiday volume. Markets close early today and are shut Christmas Day.",
+      "url": "https://devdiscourse.com/article/international/4025364-us-stocks-wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
+      "source": "Devdiscourse (Reuters)"
     },
     {
       "tag": "Economy",
-      "headline": "Fed hike odds stay high ahead of Wednesday's PCE inflation report",
-      "note": "Futures imply about an 85% chance of a hike at the Jan. 27 meeting, per Reuters reporting from Dec. 21. PCE, the Fed's preferred inflation gauge, is the next big data point for rates.",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/wall-street-and-oil-gain-investors-eye-ai-inflation-risks",
-      "source": "Kitco (Reuters)"
+      "headline": "Fed's preferred inflation gauge ran hot: core PCE hits 3.4%, highest since late 2023",
+      "note": "November core PCE rose 0.2% for the month and 3.4% from a year earlier; headline PCE was up 3.8% yearly. CME FedWatch shows about an 83% chance of a January rate hike, which is why higher rates keep weighing on growth stocks.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+      "source": "Yahoo Finance"
     },
     {
-      "tag": "AI",
-      "headline": "Anthropic falls after its Nasdaq-100 debut, extending a two-day drop to about 13%",
-      "note": "Fox reports shares fell nearly 9% in afternoon trading after a pre-inclusion rally; one analyst said it could trade back to its IPO valuation. A look at how AI hype gets priced in public markets.",
-      "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
-      "source": "Fox News live blog"
-    },
-    {
-      "tag": "AI",
-      "headline": "OpenAI now requires an approved 'safety case' before any inference research job runs",
-      "note": "A 'Control Room' system enforces it, and OpenAI cited the 'Hugging Face incident' as the trigger. Safety review is becoming part of the ML engineering workflow.",
-      "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
-      "source": "Fox News live blog"
-    },
-    {
-      "tag": "AI",
-      "headline": "Google DeepMind rolls out an agent that monitors other AI agents' actions in real time",
-      "note": "Google says it cut successful prompt-injection attacks nearly threefold in third-party testing. It's rolling out in Antigravity's Auto mode and Gemini app code execution.",
-      "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
-      "source": "Fox News live blog"
-    },
-    {
-      "tag": "AI",
-      "headline": "Anthropic and OpenAI release models with stronger cybersecurity capabilities",
-      "note": "The Hacker News says this follows Google's Gemini Titanium cyber model, and both labs are giving outside evaluators such as METR deeper access to test them.",
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "source": "The Hacker News"
+      "tag": "Economy",
+      "headline": "Third-quarter GDP confirmed at a 4.3% annualized growth rate",
+      "note": "The revised figure matched the first estimate, so the economy is still growing fast even with high inflation. That strength is one reason investors expect the Fed to keep tightening.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+      "source": "Yahoo Finance"
     },
     {
       "tag": "Chips",
-      "headline": "ByteDance, Alibaba and Tencent reportedly commit to 2M+ Intel AI chips, a deal worth over $20B",
-      "note": "Per Reuters sources via Fox. It comes as Congress sends a bill tightening chip exports to China to President Trump, and Beijing threatens countermeasures.",
-      "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
-      "source": "Fox News live blog (Reuters)"
+      "headline": "Chip export bill awaits Trump's signature as he signals hesitation",
+      "note": "The House passed legislation tightening chip exports to China. Trump has reportedly said signing could ignite a trade war and that curbs should focus on Nvidia's Blackwell and newer chips. This is the main policy swing factor for AI hardware stocks.",
+      "url": "https://devdiscourse.com/article/international/4025364-us-stocks-wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
+      "source": "Devdiscourse (Reuters)"
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic stock bounces 9–11% after a two-day, roughly 11% slide",
+      "note": "Shares were the Nasdaq-100's top performer Wednesday. Analysts point to post-IPO lock-up expiry adding supply, with another tranche due Jan. 5. Anthropic also published research on defending cryptocurrencies against quantum computers.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+      "source": "Yahoo Finance"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Rare-earth stocks jump on reports Beijing may add new export curbs",
+      "note": "MP Materials rose about 6% and USA Rare Earth about 7%. Rare earths are key inputs for electronics and chips, so China's possible retaliation to the US chip bill matters for the whole tech supply chain.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+      "source": "Yahoo Finance"
+    },
+    {
+      "tag": "Tech",
+      "headline": "Tesla delivers its first Cybercab to a private owner",
+      "note": "A milestone for robotaxi hardware heading toward consumers. Separately, Citi called 2027 'the year of personal agents', a sign of where AI product demand is expected to go.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+      "source": "Yahoo Finance"
+    },
+    {
+      "tag": "NYC",
+      "headline": "NYC startups raised a reported $4B+ in the week of Dec. 13–19, led by a Ramp round",
+      "note": "AlleyWatch's weekly roundup lists 18 deals, with fintech Ramp at $3B and NetBox Labs at $85M. The snippet I saw was partly garbled, so treat the total as approximate. Still a sign NYC fintech and enterprise software are hiring-relevant.",
+      "url": "https://alleywatch.com/2026/12/nyc-tech-week-in-review-12-13-26-12-19-26/",
+      "source": "AlleyWatch"
     },
     {
       "tag": "Jobs",
@@ -66,10 +66,10 @@
     }
   ],
   "learn": {
-    "n": 72,
-    "term": "Credit ratings (and downgrades)",
-    "explain": "A credit rating is a grade from agencies like S&P that says how likely a borrower is to repay its debt. AAA is the top; AA, A and so on go down from there, and lower grades mean the company pays more to borrow. A downgrade doesn't mean trouble is certain, but it signals more risk and can raise borrowing costs. Today S&P cut Nvidia from AA to AA-, citing weak internal controls, and Nvidia's stock fell 4.6%.",
-    "try": "Look up what separates 'investment grade' (BBB- and above) from 'junk' bonds."
+    "n": 73,
+    "term": "GDP (gross domestic product)",
+    "explain": "GDP is the total value of everything an economy produces in a period, the broadest scorecard for how the economy is doing. It's usually reported as an annualized growth rate, meaning 'if this pace lasted a full year.' Two straight quarters of falling GDP is the common rule of thumb for a recession. Today the third-quarter figure was confirmed at 4.3% annualized, strong growth that makes it easier for the Fed to keep raising rates even though borrowing costs rise.",
+    "try": "Look up the difference between real GDP (adjusted for inflation) and nominal GDP."
   },
   "learned": [
     "Earnings season and EPS",
@@ -143,6 +143,7 @@
     "Quadruple witching (options expiration)",
     "Consumer sentiment",
     "All-cash acquisition and the takeover premium",
-    "Credit ratings (and downgrades)"
+    "Credit ratings (and downgrades)",
+    "GDP (gross domestic product)"
   ]
 }

@@ -1,6 +1,94 @@
 {
- "generated": "2026-12-23T15:58+00:00",
+ "generated": "2026-12-24T10:20+00:00",
  "jobs": [
+  {
+   "id": "w-7430e2e73eea",
+   "company": "QuEra Computing",
+   "title": "Applied AI Engineer Intern",
+   "location": "Boston, MA",
+   "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-23",
+   "found": "2026-12-24"
+  },
+  {
+   "id": "w-f9cae5ddf897",
+   "company": "Motorola Solutions",
+   "title": "Data Scientist Intern",
+   "location": "Schaumburg, IL",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-23",
+   "found": "2026-12-24"
+  },
+  {
+   "id": "w-42d00dd33740",
+   "company": "Port Authority NY NJ",
+   "title": "Roadside Tolling and Data Analytics Intern",
+   "location": "NYC",
+   "url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-23",
+   "found": "2026-12-24"
+  },
+  {
+   "id": "w-0fd20711cf84",
+   "company": "Evolve Technology",
+   "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
+   "location": "Waltham, MA",
+   "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-23",
+   "found": "2026-12-24"
+  },
+  {
+   "id": "w-5b3816e64181",
+   "company": "Weave",
+   "title": "Data Engineer Intern",
+   "location": "Lehi, UT",
+   "url": "https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-23",
+   "found": "2026-12-24"
+  },
+  {
+   "id": "w-97fd55189431",
+   "company": "Adobe",
+   "title": "GTM AI Product Management Intern",
+   "location": "San Jose, CA",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-23",
+   "found": "2026-12-24"
+  },
+  {
+   "id": "w-b0c77b9bfd55",
+   "company": "Adobe",
+   "title": "GTM AI Engineer Intern",
+   "location": "San Jose, CA",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-23",
+   "found": "2026-12-24"
+  },
+  {
+   "id": "w-796557ccf80c",
+   "company": "Silna Health",
+   "title": "AI Deployment Analyst Intern",
+   "location": "NYC",
+   "url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-23",
+   "found": "2026-12-24"
+  },
   {
    "id": "w-de27cc5b7602",
    "company": "Bosch Home Comfort",
@@ -194,17 +282,6 @@
    "title": "Data Analytics Intern",
    "location": "Indianapolis, IN",
    "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-18",
-   "found": "2026-12-19"
-  },
-  {
-   "id": "w-707e71c9e001",
-   "company": "Proofpoint",
-   "title": "AI Engineer Intern",
-   "location": "California / Texas / NYC",
-   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-18",
@@ -409,28 +486,6 @@
    "found": "2026-12-16"
   },
   {
-   "id": "w-b8d36f08a31a",
-   "company": "T-Mobile",
-   "title": "AI Engineering Intern",
-   "location": "Overland Park, KS",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-16",
-   "found": "2026-12-16"
-  },
-  {
-   "id": "w-26fe2206dafc",
-   "company": "T-Mobile",
-   "title": "AI Product Innovation Intern",
-   "location": "Bellevue, WA",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-16",
-   "found": "2026-12-16"
-  },
-  {
    "id": "w-5dd176a02b1c",
    "company": "Superhuman",
    "title": "Machine Learning Research Intern",
@@ -546,17 +601,6 @@
    "title": "Corporate Summer Internship Program - Mortgage Servicing Analytics Intern",
    "location": "Amherst, NY",
    "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-15",
-   "found": "2026-12-16"
-  },
-  {
-   "id": "w-b3fc8ec49ec9",
-   "company": "University of Arkansas",
-   "title": "Student Cloud Data Integration and Infrastructure Analytics Intern",
-   "location": "Fayetteville, AR",
-   "url": "https://uasys.wd5.myworkdayjobs.com/uasys/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-15",
@@ -1397,17 +1441,6 @@
    "category": "tech",
    "posted": "2026-11-30",
    "found": "2026-12-15"
-  },
-  {
-   "id": "w-1a80691a4184",
-   "company": "Micron Technology",
-   "title": "Product Development AI Intern",
-   "location": "Boise, ID",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-29",
-   "found": "2026-11-30"
   },
   {
    "id": "w-3a7b51031a93",

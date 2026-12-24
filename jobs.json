@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "found": 3,
-    "note": "3 new roles · no new reports · B skipped · Problem: only 3 eligible picks; TD Synnex, NVIDIA, Superhuman, Kontoor, ASML, WSP pages returned empty; Empire State AI Intern already listed; golf search found no data/ML internship."
+    "note": "3 new roles · no new reports (existing report list unchanged) · B skipped · Problem: only 3 eligible picks; Motorola, Superhuman, Mistral, WSP, EPRI, Accenture, Kontoor pages didn't load; QuEra/Tanium/Databricks/Grammarly excluded (term or grad window unclear); golf search found no data/ML internship."
   },
   "jobs": [
     {
@@ -3162,6 +3162,45 @@
       "why": "Summer 2027 internship (master's accepted) on real-time sensor data pipelines, feature analysis and thresholds, which matches your IoT leak-risk and bridge-damage work. It's more signal-processing than ML and located in Minnesota.",
       "found": "2026-12-23",
       "posted": "2026-12-22",
+      "category": "tech"
+    },
+    {
+      "id": "element-biosciences-ai-intern-2027",
+      "company": "Element Biosciences",
+      "title": "AI Intern",
+      "location": "San Diego, CA",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004",
+      "fit": "good",
+      "why": "Summer 2027 internship that wants a master's in data science building ML models (PyTorch, scikit-learn, Pandas, AWS) on large biological datasets. You match the stack and the master's requirement; the gap is bio/multiomics domain knowledge, and it's onsite in California.",
+      "found": "2026-12-24",
+      "posted": "2026-12-18",
+      "category": "tech"
+    },
+    {
+      "id": "evolv-technology-mle-intern-edge-ai-2027",
+      "company": "Evolv Technology",
+      "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
+      "location": "Waltham, MA",
+      "source": "Workable",
+      "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/",
+      "fit": "good",
+      "why": "Summer 2027 role (listed as Summer 27) that accepts bachelor's, master's and PhD students, about making a large AI model run efficiently on constrained devices. Your PyTorch and Hugging Face work fits; edge deployment and model compression would be new, and the page didn't spell out the graduation window.",
+      "found": "2026-12-24",
+      "posted": "2026-12-23",
+      "category": "tech"
+    },
+    {
+      "id": "motorola-solutions-data-scientist-intern-2027",
+      "company": "Motorola Solutions",
+      "title": "Data Scientist Intern",
+      "location": "Schaumburg, IL",
+      "source": "Workday",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914",
+      "fit": "good",
+      "why": "Summer 2027 data science internship open to master's students per Simplify's listing. It lines up with your XGBoost, SQL and Python experience; I couldn't load the Workday page, so check the details when you apply.",
+      "found": "2026-12-24",
+      "posted": "2026-12-23",
       "category": "tech"
     }
   ],
