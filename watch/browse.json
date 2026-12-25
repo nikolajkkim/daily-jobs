@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T15:54+00:00",
+ "generated": "2026-12-25T10:20+00:00",
  "jobs": [
   {
    "id": "w-bb60fb28dfbb",
@@ -46,15 +46,26 @@
    "found": "2026-12-24"
   },
   {
-   "id": "w-7430e2e73eea",
-   "company": "QuEra Computing",
-   "title": "Applied AI Engineer Intern",
-   "location": "Boston, MA",
-   "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
+   "id": "w-5cc8c51ddebd",
+   "company": "Evolve Technology",
+   "title": "Applied Scientist Intern - CV & Sensor Fusion",
+   "location": "Waltham, MA",
+   "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
    "source": "Simplify list",
    "category": "tech",
-   "posted": "2026-12-23",
-   "found": "2026-12-24"
+   "posted": "2026-12-24",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "w-d962c6048a0e",
+   "company": "Kaiser Permanente",
+   "title": "Data Analytics Intern",
+   "location": "Tustin, CA",
+   "url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-24",
+   "found": "2026-12-25"
   },
   {
    "id": "w-42d00dd33740",
@@ -387,6 +398,17 @@
    "found": "2026-12-19"
   },
   {
+   "id": "w-446944eed657",
+   "company": "Sunoco",
+   "title": "Data Analytics Intern",
+   "location": "Dallas, TX",
+   "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-18",
+   "found": "2026-12-25"
+  },
+  {
    "id": "w-06c2b351a509",
    "company": "Apple",
    "title": "AI/ML Resident - Machine Intelligence Neural Design",
@@ -535,17 +557,6 @@
    "title": "Data Engineer Intern",
    "location": "Campbell, CA",
    "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-16",
-   "found": "2026-12-17"
-  },
-  {
-   "id": "w-d10f546046f3",
-   "company": "NetraDyne",
-   "title": "AI Research & Engineering Intern",
-   "location": "San Diego, CA",
-   "url": "https://www.netradyne.com/company/careers?gh_jid=4763270005",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-16",
@@ -1410,6 +1421,17 @@
    "found": "2026-12-01"
   },
   {
+   "id": "w-b540b10da81a",
+   "company": "Meta",
+   "title": "Research Scientist Intern - AI Core Machine Learning",
+   "location": "NYC",
+   "url": "https://www.metacareers.com/jobs/2725531314532977",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-30",
+   "found": "2026-12-01"
+  },
+  {
    "id": "w-9c9d7f29f291",
    "company": "Texas Instruments",
    "title": "Systems Engineer Intern - Edge AI",
@@ -1839,6 +1861,17 @@
    "found": "2026-11-21"
   },
   {
+   "id": "w-27f4ccfd1d9a",
+   "company": "Vibrantz Technologies",
+   "title": "Applied AI & Automation Intern",
+   "location": "Houston, TX",
+   "url": "https://vibrantz.wd503.myworkdayjobs.com/vibrantzcareers/job/Houston-TX/Applied-AI---Automation-Intern_REQ269123",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-19",
+   "found": "2026-12-25"
+  },
+  {
    "id": "w-243536867c0c",
    "company": "Samsung",
    "title": "Architecture Research Engineer Intern - Agentic AI Workload Characterization",
@@ -2202,17 +2235,6 @@
    "found": "2026-11-12"
   },
   {
-   "id": "w-67fde94558bd",
-   "company": "Meta",
-   "title": "Research Scientist Intern - AI Core Machine Learning",
-   "location": "Menlo Park, CA / Sunnyvale, CA",
-   "url": "https://www.metacareers.com/jobs/2432079507324778",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-10",
-   "found": "2026-11-10"
-  },
-  {
    "id": "w-b39949cdf1d5",
    "company": "Arista Networks",
    "title": "Data Analytics Intern",
@@ -2257,17 +2279,6 @@
    "found": "2026-11-11"
   },
   {
-   "id": "w-2e5cb3cfe071",
-   "company": "Parspec",
-   "title": "Product Management Intern - Agentic AI",
-   "location": "San Mateo, CA",
-   "url": "https://jobs.ashbyhq.com/parspec/aa7b7f63-b31f-47fa-a711-b76d93028e56/application?embed=true",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-10",
-   "found": "2026-11-11"
-  },
-  {
    "id": "w-330628393bfb",
    "company": "Judi Health",
    "title": "AI Solutions Intern",
@@ -2277,39 +2288,6 @@
    "category": "tech",
    "posted": "2026-11-10",
    "found": "2026-12-16"
-  },
-  {
-   "id": "w-c0fa48ddfd67",
-   "company": "Epic Games",
-   "title": "AI Programmer Intern",
-   "location": "Cary, NC",
-   "url": "https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004",
-   "source": "Greenhouse",
-   "category": "gaming",
-   "posted": "2026-11-09",
-   "found": "2026-11-10"
-  },
-  {
-   "id": "w-4b87ad5fb319",
-   "company": "Enova",
-   "title": "Analytics Intern",
-   "location": "Chicago, IL",
-   "url": "https://job-boards.greenhouse.io/enova/jobs/8366036",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-09",
-   "found": "2026-11-09"
-  },
-  {
-   "id": "w-2f5f80e2a2a9",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Computational Photography & Computer Vision",
-   "location": "Redmond, WA",
-   "url": "https://www.metacareers.com/jobs/1670489511324528",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-09",
-   "found": "2026-11-10"
   }
  ]
 }

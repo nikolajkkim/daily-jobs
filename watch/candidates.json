@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T15:54+00:00",
+ "generated": "2026-12-25T10:20+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
   {
@@ -19,7 +19,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   {
    "title": "Software AI Intern",
@@ -37,7 +37,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   {
    "title": "Machine Learning Intern",
@@ -55,7 +55,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   {
    "title": "AI/Data Science Intern",
@@ -74,22 +74,41 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   {
-   "title": "Applied AI Engineer Intern",
-   "location": "Boston, MA",
-   "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
-   "posted": "2026-12-23",
-   "company": "QuEra Computing",
+   "title": "Applied Scientist Intern - CV & Sensor Fusion",
+   "location": "Waltham, MA",
+   "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+   "posted": "2026-12-24",
+   "company": "Evolve Technology",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "title": "Data Analytics Intern",
+   "location": "Tustin, CA",
+   "url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655",
+   "posted": "2026-12-24",
+   "company": "Kaiser Permanente",
    "terms": [
     "N/A"
    ],
    "degrees": [],
    "category": "tech",
    "ats": "simplify",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
   },
   {
    "title": "Roadside Tolling and Data Analytics Intern",
@@ -104,7 +123,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   {
    "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
@@ -123,7 +142,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   {
    "title": "Data Engineer Intern",
@@ -141,7 +160,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   {
    "title": "GTM AI Product Management Intern",
@@ -159,7 +178,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   {
    "title": "GTM AI Engineer Intern",
@@ -177,7 +196,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   {
    "title": "AI Deployment Analyst Intern",
@@ -192,58 +211,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "title": "Software Engineer Intern - Agentic AI Platform",
-   "location": "Sunnyvale, CA",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
-   "posted": "2026-12-22",
-   "company": "Bosch Home Comfort",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "title": "Data Engineer Intern",
-   "location": "Superior, AZ",
-   "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032",
-   "posted": "2026-12-22",
-   "company": "Rio Tinto",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "title": "AI Pioneer Internship",
-   "location": "Greenville, SC / Gilbert, AZ / Clearwater, FL",
-   "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324",
-   "posted": "2026-12-22",
-   "company": "TD Synnex",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-24",
-    "found": 3,
-    "note": "3 new roles · no new reports (existing report list unchanged) · B skipped · Problem: only 3 eligible picks; Motorola, Superhuman, Mistral, WSP, EPRI, Accenture, Kontoor pages didn't load; QuEra/Tanium/Databricks/Grammarly excluded (term or grad window unclear); golf search found no data/ML internship."
+    "date": "2026-12-25",
+    "found": 4,
+    "note": "4 new roles (Guardant x2, Evolv x2; only 4 eligible Summer 2027 picks) · no new reports · B skipped · Problem: Workday/Ashby pages mostly didn't load via WebFetch (Guardant verified via Workday API); Superhuman is Toronto, Kontoor undergrad-only, Tanium grad window Spring 2027 so excluded; discovery found nothing new (golf: no data/ML internship)."
   },
   "jobs": [
     {
@@ -3202,6 +3202,58 @@
       "found": "2026-12-24",
       "posted": "2026-12-23",
       "category": "tech"
+    },
+    {
+      "id": "guardant-ml-intern-2027",
+      "company": "Guardant Health",
+      "title": "Machine Learning Intern",
+      "location": "Palo Alto, CA",
+      "source": "Workday",
+      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1",
+      "fit": "strong",
+      "why": "Summer 2027, open to master's students. You would turn clinical and patient-history data into features and trends, which fits your XGBoost and GAM work on messy real-world data. The URL slug says \"Clinical Education Intern\" but the posting is the ML Intern role.",
+      "found": "2026-12-25",
+      "category": "tech",
+      "posted": "2026-12-24"
+    },
+    {
+      "id": "guardant-ai-data-science-intern-2027",
+      "company": "Guardant Health",
+      "title": "AI/Data Science Intern",
+      "location": "Palo Alto, CA",
+      "source": "Workday",
+      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
+      "fit": "good",
+      "why": "Summer 2027 onsite project helping business teams use AI and data; master's accepted. Your LLaMA retrieval pipeline and Python/SQL skills fit, though the work is more business analytics than research.",
+      "found": "2026-12-25",
+      "category": "tech",
+      "posted": "2026-12-24"
+    },
+    {
+      "id": "evolv-mle-edge-ai-intern-2027",
+      "company": "Evolv Technology",
+      "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
+      "location": "Waltham, MA",
+      "source": "Workable",
+      "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/",
+      "fit": "good",
+      "why": "Summer 2027; the feed lists master's eligibility. You would make models run efficiently on limited devices, which relates to your PyTorch and fine-tuning experience, though you have no edge-deployment work yet.",
+      "found": "2026-12-25",
+      "category": "tech",
+      "posted": "2026-12-23"
+    },
+    {
+      "id": "evolv-applied-scientist-cv-sensor-fusion-intern-2027",
+      "company": "Evolv Technology",
+      "title": "Applied Scientist Intern - CV & Sensor Fusion",
+      "location": "Waltham, MA",
+      "source": "Workable",
+      "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/",
+      "fit": "good",
+      "why": "Summer 2027; the feed lists master's eligibility. Combining vision with sensors echoes your PPO quadcopter project with simulated LiDAR, though you have no CV-specific work.",
+      "found": "2026-12-25",
+      "category": "tech",
+      "posted": "2026-12-24"
     }
   ],
   "browse": [

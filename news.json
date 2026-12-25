@@ -1,75 +1,68 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks rebound Wednesday as Nvidia leads chips higher, despite a hot inflation reading",
-      "note": "Wednesday (Dec. 23) closes: Dow up 0.65% to 50,106.46, S&P 500 up 0.82% to 7,378.44, Nasdaq up 1.14% to 25,028.96. Nvidia rose about 4% and recouped much of Tuesday's chip sell-off; trading was choppy in thin holiday volume. Markets close early today and are shut Christmas Day.",
-      "url": "https://devdiscourse.com/article/international/4025364-us-stocks-wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
-      "source": "Devdiscourse (Reuters)"
-    },
-    {
-      "tag": "Economy",
-      "headline": "Fed's preferred inflation gauge ran hot: core PCE hits 3.4%, highest since late 2023",
-      "note": "November core PCE rose 0.2% for the month and 3.4% from a year earlier; headline PCE was up 3.8% yearly. CME FedWatch shows about an 83% chance of a January rate hike, which is why higher rates keep weighing on growth stocks.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-      "source": "Yahoo Finance"
-    },
-    {
-      "tag": "Economy",
-      "headline": "Third-quarter GDP confirmed at a 4.3% annualized growth rate",
-      "note": "The revised figure matched the first estimate, so the economy is still growing fast even with high inflation. That strength is one reason investors expect the Fed to keep tightening.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-      "source": "Yahoo Finance"
+      "headline": "Wall Street's last full session before Christmas: stocks rise as chip stocks rebound",
+      "note": "Wednesday (Dec. 23) closes: Dow up 0.7% to 50,106.46, S&P 500 up 0.8% to 7,378.44, Nasdaq up 1.1% to 25,028.96. Gains picked up late after the US and China extended their trade truce. I couldn't confirm Dec. 24's early-close numbers; markets are shut today.",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
+      "source": "CommBank Newsroom (AAP)"
     },
     {
       "tag": "Chips",
-      "headline": "Chip export bill awaits Trump's signature as he signals hesitation",
-      "note": "The House passed legislation tightening chip exports to China. Trump has reportedly said signing could ignite a trade war and that curbs should focus on Nvidia's Blackwell and newer chips. This is the main policy swing factor for AI hardware stocks.",
-      "url": "https://devdiscourse.com/article/international/4025364-us-stocks-wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
-      "source": "Devdiscourse (Reuters)"
+      "headline": "Nvidia jumps 4.4% to recover from Tuesday's sell-off",
+      "note": "Broadcom rose 2.8% and AMD 2.5%. The chip drop on Tuesday came after Congress passed a bill limiting China's access to advanced chips and chipmaking equipment.",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
+      "source": "CommBank Newsroom (AAP)"
+    },
+    {
+      "tag": "Economy",
+      "headline": "US and China extend their trade truce six months, to July 10",
+      "note": "Treasury Secretary Bessent and Trade Representative Greer announced it. Less trade-war risk is good for chip and tech companies.",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
+      "source": "CommBank Newsroom (AAP)"
+    },
+    {
+      "tag": "Economy",
+      "headline": "Inflation gauge runs 3.8% yearly; 10-year yield holds at 5.02%",
+      "note": "The Fed's preferred inflation measure came in slightly worse than expected, and markets expect at least two Fed rate hikes in 2027. Oil fell 3.5% (Brent $90.65), which helped airlines.",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
+      "source": "CommBank Newsroom (AAP)"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Chip export bill is on Trump's desk; he has until Jan. 1",
+      "note": "The Export Controls Modernization Act passed the Senate and then the House 331-0. It keeps top chips from China for at least 18 months, requires location trackers on chips, and bars training models on US models. If Trump doesn't act it becomes law anyway.",
+      "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/",
+      "source": "OPB"
     },
     {
       "tag": "AI",
-      "headline": "Anthropic stock bounces 9–11% after a two-day, roughly 11% slide",
-      "note": "Shares were the Nasdaq-100's top performer Wednesday. Analysts point to post-IPO lock-up expiry adding supply, with another tranche due Jan. 5. Anthropic also published research on defending cryptocurrencies against quantum computers.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-      "source": "Yahoo Finance"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Rare-earth stocks jump on reports Beijing may add new export curbs",
-      "note": "MP Materials rose about 6% and USA Rare Earth about 7%. Rare earths are key inputs for electronics and chips, so China's possible retaliation to the US chip bill matters for the whole tech supply chain.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-      "source": "Yahoo Finance"
-    },
-    {
-      "tag": "Tech",
-      "headline": "Tesla delivers its first Cybercab to a private owner",
-      "note": "A milestone for robotaxi hardware heading toward consumers. Separately, Citi called 2027 'the year of personal agents', a sign of where AI product demand is expected to go.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-      "source": "Yahoo Finance"
-    },
-    {
-      "tag": "NYC",
-      "headline": "NYC startups raised a reported $4B+ in the week of Dec. 13–19, led by a Ramp round",
-      "note": "AlleyWatch's weekly roundup lists 18 deals, with fintech Ramp at $3B and NetBox Labs at $85M. The snippet I saw was partly garbled, so treat the total as approximate. Still a sign NYC fintech and enterprise software are hiring-relevant.",
-      "url": "https://alleywatch.com/2026/12/nyc-tech-week-in-review-12-13-26-12-19-26/",
-      "source": "AlleyWatch"
+      "headline": "Nvidia faces scandal pressure as Congress moves on chip curbs",
+      "note": "Per OPB, CEO Jensen Huang admitted to Congress that some advanced chips were diverted to China, which revived the export-control push. Worth watching if you follow AI hardware.",
+      "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/",
+      "source": "OPB"
     },
     {
       "tag": "Jobs",
-      "headline": "Software engineering and data science job listings are down 24% and 27% from last year",
-      "note": "Bloomberg-derived figures tie much of the drop to layoffs. Entry-level roles are competitive, so projects and early applications matter.",
-      "url": "https://unusualwhales.com/news/software-engineering-and-data-science-job-listings-are-down-24-and-27-from-last-year",
-      "source": "Unusual Whales (Bloomberg)"
+      "headline": "AI/ML job postings up 3% in a year while total US postings fall 4%",
+      "note": "Revelio Labs data: AI/ML postings average $167,000 in pay, but data center postings rose 65%. For your search, AI roles are holding up better than the overall market.",
+      "url": "https://opendatascience.com/week-in-ai-careers-december-16-2026/",
+      "source": "Open Data Science (Revelio Labs)"
+    },
+    {
+      "tag": "NYC",
+      "headline": "Entry-level computer and math postings in NYC down 49% from 2022 to 2025",
+      "note": "A NY FutureWorks Commission report found early-career postings in AI-exposed jobs fell 20% statewide. It's a reminder to start internship applications early and target roles that work with AI.",
+      "url": "https://opendatascience.com/week-in-ai-careers-december-16-2026/",
+      "source": "Open Data Science (NY FutureWorks)"
     }
   ],
   "learn": {
-    "n": 73,
-    "term": "GDP (gross domestic product)",
-    "explain": "GDP is the total value of everything an economy produces in a period, the broadest scorecard for how the economy is doing. It's usually reported as an annualized growth rate, meaning 'if this pace lasted a full year.' Two straight quarters of falling GDP is the common rule of thumb for a recession. Today the third-quarter figure was confirmed at 4.3% annualized, strong growth that makes it easier for the Fed to keep raising rates even though borrowing costs rise.",
-    "try": "Look up the difference between real GDP (adjusted for inflation) and nominal GDP."
+    "n": 74,
+    "term": "Export controls",
+    "explain": "Export controls are government rules limiting what products or technology can be sold to other countries, usually for security reasons. The US already bars the most advanced AI chips from going to China. The bill now waiting for Trump's signature would keep that ban for at least 18 months and require chips to carry location trackers. Rules like these can move stocks: chip shares fell Tuesday when the bill passed, then rebounded Wednesday.",
+    "try": "Look up why Nvidia's China sales matter to its revenue."
   },
   "learned": [
     "Earnings season and EPS",
@@ -144,6 +137,7 @@
     "Consumer sentiment",
     "All-cash acquisition and the takeover premium",
     "Credit ratings (and downgrades)",
-    "GDP (gross domestic product)"
+    "GDP (gross domestic product)",
+    "Export controls"
   ]
 }
