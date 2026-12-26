@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:20+00:00",
+ "generated": "2026-12-26T15:14+00:00",
  "jobs": [
   {
    "id": "w-cd6b8ca65cad",
@@ -13,15 +13,279 @@
    "found": "2026-12-26"
   },
   {
-   "id": "w-c25b1a6cec19",
-   "company": "Stanford University",
-   "title": "Research in Energy of Computing in AI & Scientific Applications Intern",
-   "location": "Menlo Park, CA",
-   "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053",
+   "id": "w-6f6d6214a242",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors",
    "source": "Simplify list",
    "category": "tech",
-   "posted": "2026-12-25",
-   "found": "2026-12-25"
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-f0b8cb02fe93",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-bc46c6172282",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern - Embedded and AI Systems Group",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Embedded-and-AI-Systems-(Group-10-02)-MA-02420/1452673700/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-c39977406ef3",
+   "company": "Yazaki",
+   "title": "Data Management Intern - General Purchasing",
+   "location": "Canton, MI",
+   "url": "https://careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-b614ab610d34",
+   "company": "SPX Technologies",
+   "title": "Procurement Analytics Intern",
+   "location": "Elk Grove Village, IL",
+   "url": "https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-afe2ef3655f6",
+   "company": "SPX Technologies",
+   "title": "Software Engineer Generative AI Intern",
+   "location": "Elk Grove Village, IL",
+   "url": "https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-168b79c51650",
+   "company": "Valley National Bank",
+   "title": "Consumer Data Analytics Intern",
+   "location": "Morristown, NJ",
+   "url": "https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001244242606",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-8d7ef9f0c28b",
+   "company": "CRH",
+   "title": "Data Engineering Intern",
+   "location": "Atlanta, GA",
+   "url": "https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-c5e7442f8f5e",
+   "company": "Valley National Bank",
+   "title": "AI & Data Science Intern",
+   "location": "Morristown, NJ",
+   "url": "https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001244033300",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-fc992366e876",
+   "company": "Valley National Bank",
+   "title": "Data Engineering Intern",
+   "location": "Morristown, NJ / NYC",
+   "url": "https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001239933000",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-5961c054f5d3",
+   "company": "Hubbell",
+   "title": "Finance – Pricing Data Analytics Intern",
+   "location": "St. Louis, MO",
+   "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Pricing-Data-Analytics-Intern-MO-63146/1427571200/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-ce2b76ee9992",
+   "company": "Hubbell",
+   "title": "Operations Intern - SAP Data Analytics",
+   "location": "St. Louis, MO",
+   "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-SAP-Data-Analytics-MO-63146/1421642600/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-9034336d25ea",
+   "company": "Hubbell",
+   "title": "Engineering Intern - AI Software",
+   "location": "Herndon, VA",
+   "url": "https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-f852e84d4778",
+   "company": "Hubbell",
+   "title": "Finance Intern - Analytics & Reporting",
+   "location": "St. Louis, MO",
+   "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Analytics-&-Reporting-MO-63146/1428998700/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-6c1fc0be694e",
+   "company": "Chiesi",
+   "title": "Data Governance Intern",
+   "location": "Cary, NC",
+   "url": "https://careers.chiesi.com/job/Cary,-NC-Intern,-Data-Governance-Summer-2027-NC/1380111957/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-dd09034ea42c",
+   "company": "Chiesi",
+   "title": "Data Science & Analytics Intern",
+   "location": "Boston, MA",
+   "url": "https://careers.chiesi.com/job/Boston,-MA-Intern,-Data-Science-&-Analytics-Summer-2027-MA-02108/1379730757/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-689760d54c63",
+   "company": "Chiesi",
+   "title": "AI Analyst Intern",
+   "location": "Cary, NC",
+   "url": "https://careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-107e1ac99e15",
+   "company": "Arrow Senior Living",
+   "title": "Analytics Intern",
+   "location": "St Charles, MO",
+   "url": "https://jobs.jobvite.com/arrowseniorliving/job/ogK7Afwr?nl=1&nl=1&fr=false",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-4b6abe597b10",
+   "company": "TGS",
+   "title": "Data Science Intern - R&T",
+   "location": "Houston, TX",
+   "url": "https://careers.tgs.com/job/Houston-Data-Science-Intern-(R&T)-TX-77001/1376626855/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-57cc6350a034",
+   "company": "MACOM",
+   "title": "Big Data Factory Automation Intern",
+   "location": "Durham, NC",
+   "url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3731/application?c=macomtech",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-fae882f3299f",
+   "company": "National Basketball Players Association",
+   "title": "Player Operations, Research & Analytics Intern",
+   "location": "NYC",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-da2cd9adf0b4",
+   "company": "Southwire",
+   "title": "Senior Analyst Intern - Quality Data & Systems",
+   "location": "Carrollton, GA",
+   "url": "https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-3f0ad866516b",
+   "company": "New York Power Authority",
+   "title": "AI Engineer Intern",
+   "location": "White Plains, NY",
+   "url": "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-d02953d1b2c4",
+   "company": "New York Power Authority",
+   "title": "Data Management Intern",
+   "location": "White Plains, NY",
+   "url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-4e73fe0f189b",
+   "company": "The Energy Authority",
+   "title": "Energy Market Analytics Intern",
+   "location": "Bellevue, WA",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09dede8a-c0c9-4db8-a7e5-418d9ef9deb1&jobId=9202977653249_1&requisitionId=9202977653249_1",
+   "source": "Simplify list",
+   "category": "finance",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
   },
   {
    "id": "w-ffbb8e82a6b9",
@@ -68,28 +332,6 @@
    "found": "2026-12-26"
   },
   {
-   "id": "w-731944c176ac",
-   "company": "IBM",
-   "title": "Quantum Data Scientist Intern",
-   "location": "Yorktown Heights, NY",
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-25",
-   "found": "2026-12-26"
-  },
-  {
-   "id": "w-1d527a5067f7",
-   "company": "IBM",
-   "title": "AI-Native Hardware-Software Co-design Research Intern",
-   "location": "San Jose, CA / Yorktown Heights, NY",
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-25",
-   "found": "2026-12-26"
-  },
-  {
    "id": "w-af739e4f6399",
    "company": "IBM",
    "title": "AI Foundations Research Intern - Software Engineer",
@@ -117,17 +359,6 @@
    "title": "AI Software Engineer Intern",
    "location": "San Jose, CA / Durham, NC / NYC / Poughkeepsie, NY",
    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-25",
-   "found": "2026-12-26"
-  },
-  {
-   "id": "w-cd0e977912d0",
-   "company": "IBM",
-   "title": "AI Foundations Research Intern - Research Scientist",
-   "location": "Cambridge, MA / San Jose, CA / Yorktown Heights, NY",
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-25",
@@ -172,17 +403,6 @@
    "title": "AI Software Engineer Intern - Enterprise Business Services",
    "location": "Atlanta, GA",
    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478497993",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-25",
-   "found": "2026-12-26"
-  },
-  {
-   "id": "w-c9a7ca1062ca",
-   "company": "Lockheed Martin",
-   "title": "Computer Vision Summer Intern - Space",
-   "location": "Littleton, CO",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-25",
@@ -253,6 +473,17 @@
    "category": "tech",
    "posted": "2026-12-24",
    "found": "2026-12-25"
+  },
+  {
+   "id": "w-e16b6804d871",
+   "company": "Willis Re",
+   "title": "Catastrophe Analytics & Advisory Intern",
+   "location": "Atlanta, GA",
+   "url": "https://willisre.wd107.myworkdayjobs.com/careers/job/Atlanta-US/Intern---Catastrophe-Analytics---Advisory_JR309",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-24",
+   "found": "2026-12-26"
   },
   {
    "id": "w-42d00dd33740",
@@ -805,6 +1036,17 @@
    "found": "2026-12-25"
   },
   {
+   "id": "w-3f7aee9233ea",
+   "company": "Endeavour",
+   "title": "BIM & VDC AI Automation Intern",
+   "location": "Remote in USA",
+   "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-26"
+  },
+  {
    "id": "w-e9483bc7bf8e",
    "company": "AMETEK",
    "title": "Engineering Automation and AI Intern",
@@ -902,6 +1144,17 @@
    "category": "tech",
    "posted": "2026-12-15",
    "found": "2026-12-16"
+  },
+  {
+   "id": "w-f3d1c91780e1",
+   "company": "iManage",
+   "title": "Applied AI Intern",
+   "location": "Chicago, IL",
+   "url": "https://job-boards.greenhouse.io/imanage/jobs/4551811009",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-15",
+   "found": "2026-12-26"
   },
   {
    "id": "w-4c18ef3c7eca",
@@ -1091,6 +1344,17 @@
    "found": "2026-12-12"
   },
   {
+   "id": "w-6473d782ef8e",
+   "company": "MiTek",
+   "title": "AI Intern",
+   "location": "Greenwood Village, CO",
+   "url": "https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-11",
+   "found": "2026-12-26"
+  },
+  {
    "id": "w-b21a1e964e57",
    "company": "John Deere",
    "title": "Student Data Science and Engineering Intern - Data Science and Engineering",
@@ -1232,6 +1496,17 @@
    "category": "tech",
    "posted": "2026-12-09",
    "found": "2026-12-10"
+  },
+  {
+   "id": "w-87a273b507d6",
+   "company": "Imerys",
+   "title": "Industrial Engineering Intern - Process Data Intelligence",
+   "location": "Marble Hill, GA",
+   "url": "https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Marble-Hill-Georgia-USA/Industrial-Engineering-Intern_REQ-12361",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-09",
+   "found": "2026-12-26"
   },
   {
    "id": "w-6676f87527b4",
@@ -2015,6 +2290,17 @@
    "found": "2026-12-17"
   },
   {
+   "id": "w-fad25387440e",
+   "company": "Fund for Public Health in New York City",
+   "title": "Food Access Data Intern",
+   "location": "Brooklyn, NY",
+   "url": "https://jobs.dayforcehcm.com/en-US/fphny/candidateportal/jobs/3882",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-20",
+   "found": "2026-12-26"
+  },
+  {
    "id": "w-4b7e31798f27",
    "company": "Meta",
    "title": "Research Scientist Intern - Physics-Grounded Multimodal Robot Learning",
@@ -2244,6 +2530,17 @@
    "category": "tech",
    "posted": "2026-11-16",
    "found": "2026-11-28"
+  },
+  {
+   "id": "w-fb603d0171e6",
+   "company": "Regeneron Pharmaceuticals",
+   "title": "Workplace Strategy & Planning Analytics Intern",
+   "location": "Tarrytown, NY",
+   "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-11-16",
+   "found": "2026-12-26"
   },
   {
    "id": "w-fb5ceb83171f",
