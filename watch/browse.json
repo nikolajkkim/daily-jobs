@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-25T15:57+00:00",
+ "generated": "2026-12-26T10:20+00:00",
  "jobs": [
+  {
+   "id": "w-cd6b8ca65cad",
+   "company": "Atlas Oil",
+   "title": "AI Projects Intern",
+   "location": "Houston, TX",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-26"
+  },
   {
    "id": "w-c25b1a6cec19",
    "company": "Stanford University",
@@ -33,6 +44,171 @@
    "category": "tech",
    "posted": "2026-12-25",
    "found": "2026-12-25"
+  },
+  {
+   "id": "w-342ba6e18f14",
+   "company": "Siemens",
+   "title": "AI Software Developer Intern - T&I",
+   "location": "Mason, OH",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-93e71da1d0d4",
+   "company": "PennEngineering",
+   "title": "AI & Data Intern",
+   "location": "Danboro, PA / United States",
+   "url": "https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-731944c176ac",
+   "company": "IBM",
+   "title": "Quantum Data Scientist Intern",
+   "location": "Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-1d527a5067f7",
+   "company": "IBM",
+   "title": "AI-Native Hardware-Software Co-design Research Intern",
+   "location": "San Jose, CA / Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-af739e4f6399",
+   "company": "IBM",
+   "title": "AI Foundations Research Intern - Software Engineer",
+   "location": "Cambridge, MA / San Jose, CA / Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-e072e9c9758a",
+   "company": "IBM",
+   "title": "Quantum Algorithms and Quantum Machine Learning Intern",
+   "location": "Chicago, IL",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-85dcc601cbd2",
+   "company": "IBM",
+   "title": "AI Software Engineer Intern",
+   "location": "San Jose, CA / Durham, NC / NYC / Poughkeepsie, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-cd0e977912d0",
+   "company": "IBM",
+   "title": "AI Foundations Research Intern - Research Scientist",
+   "location": "Cambridge, MA / San Jose, CA / Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-2785e734b3e6",
+   "company": "IBM",
+   "title": "Microarchitecture / Software Intern - AI Accelerators Research",
+   "location": "Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-8b12c091ed97",
+   "company": "Siemens",
+   "title": "Scientific ML for Fluid Dynamics Simulations Intern",
+   "location": "Remote in USA / Princeton, NJ",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531764",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-31aa381f8e6c",
+   "company": "Siemens",
+   "title": "System Simulation and AI-driven Design Engineer Intern",
+   "location": "Remote in USA / Princeton, NJ",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531763",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-b77388d6416d",
+   "company": "Lockheed Martin",
+   "title": "AI Software Engineer Intern - Enterprise Business Services",
+   "location": "Atlanta, GA",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478497993",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-c9a7ca1062ca",
+   "company": "Lockheed Martin",
+   "title": "Computer Vision Summer Intern - Space",
+   "location": "Littleton, CO",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-f3cd1d7f0a0f",
+   "company": "Lockheed Martin",
+   "title": "Data Engineer Intern - Enterprise Business Services",
+   "location": "Colorado Springs, CO",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478360115",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "w-6fe943883bf9",
+   "company": "Mapei",
+   "title": "Analytics Specialist Intern",
+   "location": "Deerfield Beach, FL",
+   "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-25",
+   "found": "2026-12-26"
   },
   {
    "id": "w-bb60fb28dfbb",
@@ -1157,17 +1333,6 @@
    "found": "2026-12-08"
   },
   {
-   "id": "w-9563f2ce0653",
-   "company": "CNX Resources",
-   "title": "AI Intern",
-   "location": "Canonsburg, PA",
-   "url": "https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-07",
-   "found": "2026-12-15"
-  },
-  {
    "id": "w-3955326419fc",
    "company": "RTX",
    "title": "Statistics & Data Analytics Intern",
@@ -1938,17 +2103,6 @@
    "found": "2026-11-28"
   },
   {
-   "id": "w-1da03cc50d82",
-   "company": "State Street",
-   "title": "AI Engineer Intern",
-   "location": "Cambridge, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-18",
-   "found": "2026-11-28"
-  },
-  {
    "id": "w-d309411335a0",
    "company": "State Street",
    "title": "Data Engineering & Product Intern",
@@ -2202,39 +2356,6 @@
    "found": "2026-12-02"
   },
   {
-   "id": "w-2c436a24a488",
-   "company": "Riot Games",
-   "title": "Data Engineer Intern",
-   "location": "Remote in USA",
-   "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716",
-   "source": "Greenhouse",
-   "category": "gaming",
-   "posted": "2026-11-11",
-   "found": "2026-11-11"
-  },
-  {
-   "id": "w-2995518af49d",
-   "company": "Bask Health",
-   "title": "AI Product Intern",
-   "location": "Remote in USA",
-   "url": "https://apply.workable.com/bask-health-1/j/9D7E69054E/apply",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-11",
-   "found": "2026-11-11"
-  },
-  {
-   "id": "w-03ffe594b1dd",
-   "company": "SHOPLINE",
-   "title": "AI Skill Developer Intern",
-   "location": "United States",
-   "url": "https://shopline.applytojob.com/apply/Ujgi4rGMS1/AI-Skill-Agent-Skill-Builder-Intern",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-11",
-   "found": "2026-11-11"
-  },
-  {
    "id": "w-dd3cb9d28eee",
    "company": "The Marzetti Company",
    "title": "AI Solutions Intern - Human Resources",
@@ -2266,61 +2387,6 @@
    "category": "tech",
    "posted": "2026-11-11",
    "found": "2026-11-12"
-  },
-  {
-   "id": "w-b39949cdf1d5",
-   "company": "Arista Networks",
-   "title": "Data Analytics Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000160961018",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-10",
-   "found": "2026-11-11"
-  },
-  {
-   "id": "w-2cbf2cae7bf5",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Audio Systems",
-   "location": "Sunnyvale, CA",
-   "url": "https://www.metacareers.com/jobs/1100150399514897",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-10",
-   "found": "2026-11-11"
-  },
-  {
-   "id": "w-682f09f6e49b",
-   "company": "Addepar",
-   "title": "Data Engineer Intern",
-   "location": "NYC",
-   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910327002",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-10",
-   "found": "2026-11-11"
-  },
-  {
-   "id": "w-6e5a9a4a699a",
-   "company": "Palantir",
-   "title": "Software Engineer Intern - Data Connectors",
-   "location": "NYC",
-   "url": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a/apply",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-10",
-   "found": "2026-11-11"
-  },
-  {
-   "id": "w-330628393bfb",
-   "company": "Judi Health",
-   "title": "AI Solutions Intern",
-   "location": "NYC",
-   "url": "https://job-boards.greenhouse.io/judihealth/jobs/5477146008",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-10",
-   "found": "2026-12-16"
   }
  ]
 }

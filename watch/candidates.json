@@ -1,7 +1,22 @@
 {
- "generated": "2026-12-25T15:57+00:00",
+ "generated": "2026-12-26T10:20+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
+  {
+   "title": "AI Projects Intern",
+   "location": "Houston, TX",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934",
+   "posted": "2026-12-26",
+   "company": "Atlas Oil",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
   {
    "title": "Research in Energy of Computing in AI & Scientific Applications Intern",
    "location": "Menlo Park, CA",
@@ -18,7 +33,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "GIS Intern - Infrastructure Management & Data Analytics",
@@ -36,7 +51,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Summer Intern - Data",
@@ -51,7 +66,249 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "AI Software Developer Intern - T&I",
+   "location": "Mason, OH",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443",
+   "posted": "2026-12-25",
+   "company": "Siemens",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "AI & Data Intern",
+   "location": "Danboro, PA / United States",
+   "url": "https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406",
+   "posted": "2026-12-25",
+   "company": "PennEngineering",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "Quantum Data Scientist Intern",
+   "location": "Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776",
+   "posted": "2026-12-25",
+   "company": "IBM",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "AI-Native Hardware-Software Co-design Research Intern",
+   "location": "San Jose, CA / Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725",
+   "posted": "2026-12-25",
+   "company": "IBM",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "AI Foundations Research Intern - Software Engineer",
+   "location": "Cambridge, MA / San Jose, CA / Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307",
+   "posted": "2026-12-25",
+   "company": "IBM",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "Quantum Algorithms and Quantum Machine Learning Intern",
+   "location": "Chicago, IL",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433",
+   "posted": "2026-12-25",
+   "company": "IBM",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "AI Software Engineer Intern",
+   "location": "San Jose, CA / Durham, NC / NYC / Poughkeepsie, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214",
+   "posted": "2026-12-25",
+   "company": "IBM",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "AI Foundations Research Intern - Research Scientist",
+   "location": "Cambridge, MA / San Jose, CA / Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827",
+   "posted": "2026-12-25",
+   "company": "IBM",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "Microarchitecture / Software Intern - AI Accelerators Research",
+   "location": "Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416",
+   "posted": "2026-12-25",
+   "company": "IBM",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "Scientific ML for Fluid Dynamics Simulations Intern",
+   "location": "Remote in USA / Princeton, NJ",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531764",
+   "posted": "2026-12-25",
+   "company": "Siemens",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "System Simulation and AI-driven Design Engineer Intern",
+   "location": "Remote in USA / Princeton, NJ",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531763",
+   "posted": "2026-12-25",
+   "company": "Siemens",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "AI Software Engineer Intern - Enterprise Business Services",
+   "location": "Atlanta, GA",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478497993",
+   "posted": "2026-12-25",
+   "company": "Lockheed Martin",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "Computer Vision Summer Intern - Space",
+   "location": "Littleton, CO",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396",
+   "posted": "2026-12-25",
+   "company": "Lockheed Martin",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "Data Engineer Intern - Enterprise Business Services",
+   "location": "Colorado Springs, CO",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478360115",
+   "posted": "2026-12-25",
+   "company": "Lockheed Martin",
+   "terms": [
+    "N/A"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "Analytics Specialist Intern",
+   "location": "Deerfield Beach, FL",
+   "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868",
+   "posted": "2026-12-25",
+   "company": "Mapei",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Performance Analytics Intern",
@@ -70,7 +327,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Software AI Intern",
@@ -88,7 +345,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Applied Scientist Intern - CV & Sensor Fusion",
@@ -107,7 +364,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Data Analytics Intern",
@@ -122,128 +379,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "title": "Roadside Tolling and Data Analytics Intern",
-   "location": "NYC",
-   "url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false",
-   "posted": "2026-12-23",
-   "company": "Port Authority NY NJ",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
-   "location": "Waltham, MA",
-   "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
-   "posted": "2026-12-23",
-   "company": "Evolve Technology",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "title": "Data Engineer Intern",
-   "location": "Lehi, UT",
-   "url": "https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true",
-   "posted": "2026-12-23",
-   "company": "Weave",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "title": "GTM AI Product Management Intern",
-   "location": "San Jose, CA",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
-   "posted": "2026-12-23",
-   "company": "Adobe",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "title": "GTM AI Engineer Intern",
-   "location": "San Jose, CA",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
-   "posted": "2026-12-23",
-   "company": "Adobe",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "title": "AI Deployment Analyst Intern",
-   "location": "NYC",
-   "url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true",
-   "posted": "2026-12-23",
-   "company": "Silna Health",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "title": "Manufacturing Science AI/ML Intern",
-   "location": "Round Lake, IL",
-   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740",
-   "posted": "2026-12-23",
-   "company": "Takeda",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   }
  ]
 }

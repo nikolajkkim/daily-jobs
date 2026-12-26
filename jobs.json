@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-25",
-    "found": 4,
-    "note": "4 new roles (Guardant x2, Evolv x2; only 4 eligible Summer 2027 picks) · no new reports · B skipped · Problem: Workday/Ashby pages mostly didn't load via WebFetch (Guardant verified via Workday API); Superhuman is Toronto, Kontoor undergrad-only, Tanium grad window Spring 2027 so excluded; discovery found nothing new (golf: no data/ML internship)."
+    "date": "2026-12-26",
+    "found": 5,
+    "note": "5 new roles (all posted Dec 25; none verified open because posting pages wouldn't load; eligibility from Simplify tags) · 1 more to browse (Databricks, open) · no new reports · B skipped · Problem: IBM/Lockheed/Stanford/Penn pages returned no content; Siemens fluid-dynamics role excluded (no summer term); discovery: golf found no data/ML internship."
   },
   "jobs": [
     {
@@ -3254,6 +3254,71 @@
       "found": "2026-12-25",
       "category": "tech",
       "posted": "2026-12-24"
+    },
+    {
+      "id": "ibm-ai-foundations-research-scientist-intern-2027",
+      "company": "IBM",
+      "title": "AI Foundations Research Intern - Research Scientist",
+      "location": "Cambridge, MA / San Jose, CA / Yorktown Heights, NY",
+      "source": "Company site",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827",
+      "fit": "strong",
+      "why": "Summer 2027 research internship on foundation models; your LLaMA 3.2 retrieval pipeline and DistilBERT fine-tuning are directly relevant. Feed lists no degree restriction, but the posting page would not load, so confirm master's eligibility when you apply.",
+      "found": "2026-12-26",
+      "category": "tech",
+      "posted": "2026-12-25"
+    },
+    {
+      "id": "ibm-quantum-data-scientist-intern-2027",
+      "company": "IBM",
+      "title": "Quantum Data Scientist Intern",
+      "location": "Yorktown Heights, NY",
+      "source": "Company site",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776",
+      "fit": "good",
+      "why": "Summer 2027 data science role in New York State; your XGBoost and GAM/LASSO modeling transfer, but you have no quantum background, which is the gap. The posting page would not load, so confirm details when you apply.",
+      "found": "2026-12-26",
+      "category": "tech",
+      "posted": "2026-12-25"
+    },
+    {
+      "id": "lockheed-computer-vision-summer-intern-space-2027",
+      "company": "Lockheed Martin",
+      "title": "Computer Vision Summer Intern - Space",
+      "location": "Littleton, CO",
+      "source": "Company site",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396",
+      "fit": "good",
+      "why": "Summer 2027, tagged for master's students; your PyFlyt quadcopter work with simulated LiDAR is the closest match to perception work. Likely needs US citizenship/clearance eligibility, and you have no CV-specific project.",
+      "found": "2026-12-26",
+      "category": "tech",
+      "posted": "2026-12-25"
+    },
+    {
+      "id": "stanford-slac-ai-computing-energy-intern-2027",
+      "company": "Stanford University",
+      "title": "Research in Energy of Computing in AI & Scientific Applications Intern",
+      "location": "Menlo Park, CA",
+      "source": "Company site",
+      "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053",
+      "fit": "stretch",
+      "why": "Summer 2027, open to master's students, in California. It leans toward compute efficiency of AI workloads, so your PyTorch and ML experience helps but systems-level experience is the gap.",
+      "found": "2026-12-26",
+      "category": "tech",
+      "posted": "2026-12-25"
+    },
+    {
+      "id": "ibm-ai-native-hw-sw-codesign-research-intern-2027",
+      "company": "IBM",
+      "title": "AI-Native Hardware-Software Co-design Research Intern",
+      "location": "San Jose, CA / Yorktown Heights, NY",
+      "source": "Company site",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725",
+      "fit": "stretch",
+      "why": "Summer 2027 research internship open to master's students, in California or New York. Your PyTorch and RL work apply, but it expects hardware/architecture knowledge you have not shown.",
+      "found": "2026-12-26",
+      "category": "tech",
+      "posted": "2026-12-25"
     }
   ],
   "browse": [
@@ -3937,6 +4002,18 @@
       "fit": "good",
       "why": "Summer 2027 (early June to early August), open to master's students entering their final year, which matches your Dec 2027 graduation. You'd design experiments and build ML systems on donor behavior, which fits your XGBoost and imbalanced-data work; pay is $50/hr.",
       "found": "2026-12-14",
+      "category": "tech"
+    },
+    {
+      "id": "databricks-data-science-intern-2027",
+      "company": "Databricks",
+      "title": "Data Science Intern (2027 Start)",
+      "location": "Mountain View, CA / San Francisco, CA",
+      "source": "Company site",
+      "url": "https://www.databricks.com/company/careers/university-recruiting---engineering/data-science-intern-2027-start-6866538002",
+      "fit": "good",
+      "why": "Open to master's students graduating fall 2027, which matches your Dec 2027 date; recommender and causal-inference work fits your modeling background. Page does not state the exact term, so check it is summer.",
+      "found": "2026-12-26",
       "category": "tech"
     }
   ]

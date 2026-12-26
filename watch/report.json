@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T15:57+00:00",
+ "generated": "2026-12-26T10:20+00:00",
  "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
@@ -68,7 +68,7 @@
   },
   "Pinterest": {
    "status": "ok",
-   "open_jobs": 136,
+   "open_jobs": 135,
    "matches": 3,
    "ats": "greenhouse",
    "slug": "pinterest"
@@ -89,7 +89,7 @@
   },
   "Robinhood": {
    "status": "ok",
-   "open_jobs": 218,
+   "open_jobs": 217,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "robinhood"
@@ -110,7 +110,7 @@
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 312,
+   "open_jobs": 311,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
@@ -173,7 +173,7 @@
   },
   "Klaviyo": {
    "status": "ok",
-   "open_jobs": 114,
+   "open_jobs": 113,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "klaviyo"
@@ -215,7 +215,7 @@
   },
   "Waymo": {
    "status": "ok",
-   "open_jobs": 304,
+   "open_jobs": 303,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "waymo"
@@ -480,7 +480,7 @@
   },
   "Roblox": {
    "status": "ok",
-   "open_jobs": 255,
+   "open_jobs": 254,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "roblox"
@@ -494,7 +494,7 @@
   },
   "Scopely": {
    "status": "ok",
-   "open_jobs": 158,
+   "open_jobs": 159,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "scopely"
@@ -602,8 +602,8 @@
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 312,
-   "matches": 312,
+   "open_jobs": 317,
+   "matches": 317,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }

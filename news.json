@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Wall Street's last full session before Christmas: stocks rise as chip stocks rebound",
-      "note": "Wednesday (Dec. 23) closes: Dow up 0.7% to 50,106.46, S&P 500 up 0.8% to 7,378.44, Nasdaq up 1.1% to 25,028.96. Gains picked up late after the US and China extended their trade truce. I couldn't confirm Dec. 24's early-close numbers; markets are shut today.",
-      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
-      "source": "CommBank Newsroom (AAP)"
-    },
-    {
-      "tag": "Chips",
-      "headline": "Nvidia jumps 4.4% to recover from Tuesday's sell-off",
-      "note": "Broadcom rose 2.8% and AMD 2.5%. The chip drop on Tuesday came after Congress passed a bill limiting China's access to advanced chips and chipmaking equipment.",
-      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
-      "source": "CommBank Newsroom (AAP)"
+      "headline": "Stocks end the Christmas Eve half-day higher, with the Dow and S&P 500 at record highs",
+      "note": "Thursday (Dec. 24) closes, per search summaries: S&P 500 about 7,431 (+0.71%), Dow about 50,539 (+0.86%), Nasdaq about 25,187 (+0.63%); sources differ slightly. All 11 sectors rose after the US-China truce extension. Markets reopen Monday, Dec. 28.",
+      "url": "https://finance.yahoo.com/news/stock-market-today-santa-rally-212308789.html",
+      "source": "Yahoo Finance"
     },
     {
       "tag": "Economy",
-      "headline": "US and China extend their trade truce six months, to July 10",
-      "note": "Treasury Secretary Bessent and Trade Representative Greer announced it. Less trade-war risk is good for chip and tech companies.",
-      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
-      "source": "CommBank Newsroom (AAP)"
-    },
-    {
-      "tag": "Economy",
-      "headline": "Inflation gauge runs 3.8% yearly; 10-year yield holds at 5.02%",
-      "note": "The Fed's preferred inflation measure came in slightly worse than expected, and markets expect at least two Fed rate hikes in 2027. Oil fell 3.5% (Brent $90.65), which helped airlines.",
-      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
-      "source": "CommBank Newsroom (AAP)"
+      "headline": "Markets are largely pricing in a quarter-point Fed rate hike in January",
+      "note": "Sticky inflation is behind it. Higher rates raise borrowing costs and tend to pressure growth and tech stocks, which matters for the tech companies you may apply to.",
+      "url": "https://gvwire.com/2026/12/24/wall-street-rises-on-trade-optimism-megacap-gains-ahead-of-christmas/",
+      "source": "GV Wire (Reuters)"
     },
     {
       "tag": "Chips",
-      "headline": "Chip export bill is on Trump's desk; he has until Jan. 1",
-      "note": "The Export Controls Modernization Act passed the Senate and then the House 331-0. It keeps top chips from China for at least 18 months, requires location trackers on chips, and bars training models on US models. If Trump doesn't act it becomes law anyway.",
-      "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/",
-      "source": "OPB"
+      "headline": "Trump says he will sign the chip export bill; Beijing threatens countermeasures",
+      "note": "The Export Controls Modernization Act passed the House 331-0. He told NBC it \"can cause lots of problems,\" but he will sign it. I found no report that he has signed it yet.",
+      "url": "https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/",
+      "source": "Washington Times"
+    },
+    {
+      "tag": "Chips",
+      "headline": "What the bill does: bars Blackwell-class chip licenses to China and tracks chips abroad",
+      "note": "It splits chips into \"restricted\" (e.g. Blackwell, no licenses) and \"covered\" (e.g. H200, licensable with 15 days' notice to Congress). It also targets Chinese firms renting US chips via the cloud.",
+      "url": "https://abc7ny.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097",
+      "source": "ABC7 NY"
+    },
+    {
+      "tag": "Economy",
+      "headline": "China weighs rare-earth export curbs in response; rare-earth miners fell on truce news",
+      "note": "Reuters reported Beijing is considering broad new rare-earth restrictions if the bill becomes law. MP Materials fell 7.1% on Dec. 24 as the truce eased supply worries. The truce extension doesn't cover export controls.",
+      "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718",
+      "source": "Arab News (Reuters)"
     },
     {
       "tag": "AI",
-      "headline": "Nvidia faces scandal pressure as Congress moves on chip curbs",
-      "note": "Per OPB, CEO Jensen Huang admitted to Congress that some advanced chips were diverted to China, which revived the export-control push. Worth watching if you follow AI hardware.",
-      "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/",
-      "source": "OPB"
+      "headline": "Nvidia chip diversion probe fed the push for chip curbs",
+      "note": "The House vote came after bipartisan criticism of export enforcement and an investigation into Singapore-based Megaspeed, which Commerce blacklisted last month for allegedly diverting Nvidia chips to China.",
+      "url": "https://abc7ny.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097",
+      "source": "ABC7 NY"
     },
     {
       "tag": "Jobs",
-      "headline": "AI/ML job postings up 3% in a year while total US postings fall 4%",
-      "note": "Revelio Labs data: AI/ML postings average $167,000 in pay, but data center postings rose 65%. For your search, AI roles are holding up better than the overall market.",
+      "headline": "AI/ML postings grew only 3% while data center postings jumped 65%",
+      "note": "Per Revelio Labs via Open Data Science, all US postings fell 4%. AI/ML titles average $167,000 in posted pay. Infrastructure skills are where demand is growing fastest.",
       "url": "https://opendatascience.com/week-in-ai-careers-december-16-2026/",
-      "source": "Open Data Science (Revelio Labs)"
+      "source": "Open Data Science"
     },
     {
       "tag": "NYC",
-      "headline": "Entry-level computer and math postings in NYC down 49% from 2022 to 2025",
-      "note": "A NY FutureWorks Commission report found early-career postings in AI-exposed jobs fell 20% statewide. It's a reminder to start internship applications early and target roles that work with AI.",
+      "headline": "Early-career tech postings in New York City are down sharply",
+      "note": "The same report says computer and math early-career postings fell 49% in NYC from 2022 to 2025. Healthcare and legal early-career postings grew. Target internships early and stand out with projects.",
       "url": "https://opendatascience.com/week-in-ai-careers-december-16-2026/",
-      "source": "Open Data Science (NY FutureWorks)"
+      "source": "Open Data Science"
     }
   ],
   "learn": {
-    "n": 74,
-    "term": "Export controls",
-    "explain": "Export controls are government rules limiting what products or technology can be sold to other countries, usually for security reasons. The US already bars the most advanced AI chips from going to China. The bill now waiting for Trump's signature would keep that ban for at least 18 months and require chips to carry location trackers. Rules like these can move stocks: chip shares fell Tuesday when the bill passed, then rebounded Wednesday.",
-    "try": "Look up why Nvidia's China sales matter to its revenue."
+    "n": 75,
+    "term": "The Santa Claus rally",
+    "explain": "The Santa Claus rally is a seasonal pattern where stocks tend to rise in the last five trading days of December and the first two of January. Explanations include holiday optimism, year-end investor buying, and thin trading because many professionals are off. It is a tendency, not a rule, and some years it fails. This week the Dow and S&P 500 closed at records on the Christmas Eve half-day, which fits the pattern.",
+    "try": "Look up the Stock Trader's Almanac and how often the S&P 500 rose over that seven-day window."
   },
   "learned": [
     "Earnings season and EPS",
@@ -138,6 +138,7 @@
     "All-cash acquisition and the takeover premium",
     "Credit ratings (and downgrades)",
     "GDP (gross domestic product)",
-    "Export controls"
+    "Export controls",
+    "The Santa Claus rally"
   ]
 }
