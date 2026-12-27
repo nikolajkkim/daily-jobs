@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:20+00:00",
+ "generated": "2026-12-27T15:37+00:00",
  "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
@@ -26,7 +26,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "open_jobs": 721,
+   "open_jobs": 722,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "stripe"
@@ -110,7 +110,7 @@
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 324,
+   "open_jobs": 319,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
@@ -602,8 +602,8 @@
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 360,
-   "matches": 360,
+   "open_jobs": 358,
+   "matches": 358,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }
