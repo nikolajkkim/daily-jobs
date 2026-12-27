@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "found": 5,
-    "note": "5 new roles (all posted Dec 25; none verified open because posting pages wouldn't load; eligibility from Simplify tags) · 1 more to browse (Databricks, open) · no new reports · B skipped · Problem: IBM/Lockheed/Stanford/Penn pages returned no content; Siemens fluid-dynamics role excluded (no summer term); discovery: golf found no data/ML internship."
+    "note": "5 new roles (4 verified open; NBPA page wouldn't load, eligibility from Simplify tags) · 0 browse adds · no new reports · removed 1 closed (EA) · Problem: discovery searches skipped; Fishbeck DS/ML intern excluded (closed) and Siemens/IBM/Lockheed not checked."
   },
   "jobs": [
     {
@@ -124,7 +124,11 @@
       "why": "Master's-level role building LLM/RAG agent workflows with Python and SQL, close to his LLaMA 3.2 retrieval pipeline and embeddings work. Needs Dec 2027 or later graduation (he fits); more data-engineering than modeling, and no visa sponsorship.",
       "found": "2026-10-13",
       "category": "gaming",
-      "posted": "2026-10-12"
+      "posted": "2026-10-12",
+      "removed": {
+        "date": "2026-12-27",
+        "reason": "Posting closed: \"This position is no longer accepting applications.\""
+      }
     },
     {
       "id": "general-motors-ml-automation-intern-2027",
@@ -3319,6 +3323,72 @@
       "found": "2026-12-26",
       "category": "tech",
       "posted": "2026-12-25"
+    },
+    {
+      "id": "nypa-ai-engineer-intern-2027",
+      "company": "New York Power Authority",
+      "title": "AI Engineer Intern",
+      "location": "White Plains, NY",
+      "source": "Company site",
+      "url": "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors",
+      "fit": "strong",
+      "why": "Summer 2027 (June 8–Aug 13). You'd build a RAG/embeddings and AI-agent solution on Azure OpenAI, which is close to your LLaMA retrieval pipeline. Graduate students are accepted; applications close Dec 31, so apply now.",
+      "found": "2026-12-27",
+      "posted": "2026-12-26",
+      "category": "tech",
+      "deadline": "Dec 31"
+    },
+    {
+      "id": "chiesi-data-science-analytics-intern-2027",
+      "company": "Chiesi",
+      "title": "Data Science & Analytics Intern",
+      "location": "Boston, MA",
+      "source": "Company site",
+      "url": "https://careers.chiesi.com/job/Boston,-MA-Intern,-Data-Science-&-Analytics-Summer-2027-MA-02108/1379730757/?ats=successfactors",
+      "fit": "good",
+      "why": "Summer 2027 (11 weeks), master's students only, and you must return to school afterward, which fits your Dec 2027 graduation. Python/SQL/R modeling and forecasting match your skills; the gap is that it's pharma analytics rather than ML research.",
+      "found": "2026-12-27",
+      "posted": "2026-12-26",
+      "category": "tech"
+    },
+    {
+      "id": "clear-conversational-ai-intern-2027",
+      "company": "CLEAR",
+      "title": "Conversational AI & Member Experience Intern",
+      "location": "NYC",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+      "fit": "good",
+      "why": "Summer 2027 (June–Aug) in NYC, open to master's students graduating through Spring 2028. Evaluating an AI support agent's prompts and resolutions ties into your LLM and few-shot prompting work; it leans analytical and product-facing more than modeling.",
+      "found": "2026-12-27",
+      "posted": "2026-12-27",
+      "category": "tech"
+    },
+    {
+      "id": "hubbell-ai-software-intern-2027",
+      "company": "Hubbell",
+      "title": "Engineering Intern - AI Software",
+      "location": "Herndon, VA",
+      "source": "Company site",
+      "url": "https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/?ats=successfactors",
+      "fit": "good",
+      "why": "Summer 2027 (May–Aug), master's accepted with a 3.0 GPA minimum, which you clear easily. You'd build a natural-language AI assistant over device data, which matches your LLM work. It's a software-heavy role outside NYC/California.",
+      "found": "2026-12-27",
+      "posted": "2026-12-26",
+      "category": "tech"
+    },
+    {
+      "id": "nbpa-player-ops-research-analytics-intern-2027",
+      "company": "National Basketball Players Association",
+      "title": "Player Operations, Research & Analytics Intern",
+      "location": "NYC",
+      "source": "Company site",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12",
+      "fit": "stretch",
+      "why": "Tagged Summer 2027 in NYC, in sports and entertainment. Your modeling and Tableau work fit the research and analytics side, but this is more analyst than ML. I couldn't load the page to confirm it's open or its degree requirements, so check before applying.",
+      "found": "2026-12-27",
+      "posted": "2026-12-26",
+      "category": "entertainment"
     }
   ],
   "browse": [

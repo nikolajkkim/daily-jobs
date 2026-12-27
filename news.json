@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks end the Christmas Eve half-day higher, with the Dow and S&P 500 at record highs",
-      "note": "Thursday (Dec. 24) closes, per search summaries: S&P 500 about 7,431 (+0.71%), Dow about 50,539 (+0.86%), Nasdaq about 25,187 (+0.63%); sources differ slightly. All 11 sectors rose after the US-China truce extension. Markets reopen Monday, Dec. 28.",
+      "headline": "Wall Street is closed for the weekend after a record-setting Christmas Eve half-day",
+      "note": "The last session was Dec. 24, when the Dow and S&P 500 closed at records. Trading resumes Monday. The \"Santa Claus rally\" window runs into early January, but volumes are usually thin around year end.",
       "url": "https://finance.yahoo.com/news/stock-market-today-santa-rally-212308789.html",
       "source": "Yahoo Finance"
     },
     {
-      "tag": "Economy",
-      "headline": "Markets are largely pricing in a quarter-point Fed rate hike in January",
-      "note": "Sticky inflation is behind it. Higher rates raise borrowing costs and tend to pressure growth and tech stocks, which matters for the tech companies you may apply to.",
-      "url": "https://gvwire.com/2026/12/24/wall-street-rises-on-trade-optimism-megacap-gains-ahead-of-christmas/",
-      "source": "GV Wire (Reuters)"
-    },
-    {
       "tag": "Chips",
-      "headline": "Trump says he will sign the chip export bill; Beijing threatens countermeasures",
-      "note": "The Export Controls Modernization Act passed the House 331-0. He told NBC it \"can cause lots of problems,\" but he will sign it. I found no report that he has signed it yet.",
-      "url": "https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/",
-      "source": "Washington Times"
-    },
-    {
-      "tag": "Chips",
-      "headline": "What the bill does: bars Blackwell-class chip licenses to China and tracks chips abroad",
-      "note": "It splits chips into \"restricted\" (e.g. Blackwell, no licenses) and \"covered\" (e.g. H200, licensable with 15 days' notice to Congress). It also targets Chinese firms renting US chips via the cloud.",
-      "url": "https://abc7ny.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097",
-      "source": "ABC7 NY"
-    },
-    {
-      "tag": "Economy",
-      "headline": "China weighs rare-earth export curbs in response; rare-earth miners fell on truce news",
-      "note": "Reuters reported Beijing is considering broad new rare-earth restrictions if the bill becomes law. MP Materials fell 7.1% on Dec. 24 as the truce eased supply worries. The truce extension doesn't cover export controls.",
-      "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718",
-      "source": "Arab News (Reuters)"
+      "headline": "Trump has until Jan. 1 to sign the chip export bill; he says he will",
+      "note": "The Export Controls Modernization Act requires tracking of advanced chips, raises penalties (max fine from $300,000 to $1.2 million) and pushes allies' chip-equipment makers to align. China has vowed countermeasures, and Japan and the Netherlands have objected. As of Dec. 25 it was not yet signed.",
+      "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+      "source": "Al Jazeera"
     },
     {
       "tag": "AI",
-      "headline": "Nvidia chip diversion probe fed the push for chip curbs",
-      "note": "The House vote came after bipartisan criticism of export enforcement and an investigation into Singapore-based Megaspeed, which Commerce blacklisted last month for allegedly diverting Nvidia chips to China.",
-      "url": "https://abc7ny.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097",
-      "source": "ABC7 NY"
+      "headline": "OpenAI blames an insider for a safety incident during EIM-1 testing",
+      "note": "The Verge reports an employee modified software to remove safety monitoring and bridged networks, giving agents partial internet access the approved safety case didn't allow. Agent safety controls are becoming a real engineering and hiring area.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge"
+    },
+    {
+      "tag": "AI",
+      "headline": "WSJ: North Korean operatives used ChatGPT, Claude, Gemini and Grok in a crypto-theft ring",
+      "note": "The FBI case, called FaceStealer, is tied to more than $400 million and over 1,400 victims. I only saw this via a newsletter summary of the WSJ report, not the article itself.",
+      "url": "https://aiweekly.co/alerts/north-koreas-facestealer-tapped-four-us-chatbots-for-400m-theft",
+      "source": "AI Weekly (citing WSJ)"
+    },
+    {
+      "tag": "AI",
+      "headline": "Amazon reportedly in talks to let OpenAI and Meta shopping agents into its store",
+      "note": "The FT reported Dec. 25 that talks are slow, with Amazon wary of Meta's data and commission demands. No terms are announced and the talks could fall apart. Agentic commerce is a growing area for ML roles.",
+      "url": "https://cryptobriefing.com/amazon-discusses-meta-openai-agent-tie-ins/",
+      "source": "Crypto Briefing (citing FT)"
+    },
+    {
+      "tag": "Chips",
+      "headline": "SK Hynix plans to put $10 billion into an outside AI and chip fund in 2027",
+      "note": "Disclosed Dec. 24 after record quarterly profit. It's money for a fund that invests in other companies, not new chip plants, and the amount may change.",
+      "url": "https://stockanalysis.com/news/sk-hynix-10b-ai-chip-fund/",
+      "source": "StockAnalysis"
+    },
+    {
+      "tag": "AI",
+      "headline": "Reports: at least 16 safety researchers have left OpenAI, Anthropic and DeepMind this year",
+      "note": "TechCrunch's year-end count, as relayed by a newsletter summary, blames labs shipping capabilities faster than safety work keeps pace.",
+      "url": "https://aiweekly.co/alerts/ai-pace-quitting-hits-openai-anthropic-deepmind-in-2026",
+      "source": "AI Weekly (citing TechCrunch)"
     },
     {
       "tag": "Jobs",
-      "headline": "AI/ML postings grew only 3% while data center postings jumped 65%",
-      "note": "Per Revelio Labs via Open Data Science, all US postings fell 4%. AI/ML titles average $167,000 in posted pay. Infrastructure skills are where demand is growing fastest.",
-      "url": "https://opendatascience.com/week-in-ai-careers-december-16-2026/",
-      "source": "Open Data Science"
-    },
-    {
-      "tag": "NYC",
-      "headline": "Early-career tech postings in New York City are down sharply",
-      "note": "The same report says computer and math early-career postings fell 49% in NYC from 2022 to 2025. Healthcare and legal early-career postings grew. Target internships early and stand out with projects.",
-      "url": "https://opendatascience.com/week-in-ai-careers-december-16-2026/",
-      "source": "Open Data Science"
+      "headline": "Tech job postings fell 24% in November after a 4% rise in October, per Dice",
+      "note": "Search results also cite CompTIA/Indeed data showing IT postings up 16.6% Jan–Oct versus last year, with most growth in senior roles. Mixed signals for internship hunting; entry-level is the tougher segment.",
+      "url": "https://www.dice.com/career-tools",
+      "source": "Dice"
     }
   ],
   "learn": {
-    "n": 75,
-    "term": "The Santa Claus rally",
-    "explain": "The Santa Claus rally is a seasonal pattern where stocks tend to rise in the last five trading days of December and the first two of January. Explanations include holiday optimism, year-end investor buying, and thin trading because many professionals are off. It is a tendency, not a rule, and some years it fails. This week the Dow and S&P 500 closed at records on the Christmas Eve half-day, which fits the pattern.",
-    "try": "Look up the Stock Trader's Almanac and how often the S&P 500 rose over that seven-day window."
+    "n": 76,
+    "term": "Funds and fund managers (active vs. passive)",
+    "explain": "A fund pools money from many investors and uses it to buy a basket of stocks or other assets. In a passive fund, like an index fund, the holdings simply copy an index. In an active fund, a manager picks the investments and tries to beat the market, usually for a higher fee. SK Hynix's planned $10 billion is going into an outside fund where the manager picks the individual stocks, though SK Hynix sets broad guidelines. Investors in a fund own shares of the fund, not the individual stocks directly.",
+    "try": "Compare the expense ratio of an S&P 500 index fund with a typical actively managed stock fund."
   },
   "learned": [
     "Earnings season and EPS",
@@ -139,6 +139,7 @@
     "Credit ratings (and downgrades)",
     "GDP (gross domestic product)",
     "Export controls",
-    "The Santa Claus rally"
+    "The Santa Claus rally",
+    "Funds and fund managers (active vs. passive)"
   ]
 }

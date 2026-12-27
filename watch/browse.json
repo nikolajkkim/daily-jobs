@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-26T15:14+00:00",
+ "generated": "2026-12-27T10:20+00:00",
  "jobs": [
+  {
+   "id": "w-ba847d23a26e",
+   "company": "CLEAR",
+   "title": "Conversational AI & Member Experience Intern",
+   "location": "NYC",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-27",
+   "found": "2026-12-27"
+  },
   {
    "id": "w-cd6b8ca65cad",
    "company": "Atlas Oil",
@@ -286,6 +297,127 @@
    "category": "finance",
    "posted": "2026-12-26",
    "found": "2026-12-26"
+  },
+  {
+   "id": "w-9c1b74385962",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Data-Driven Estimation and Control for Spatiotemporal Dynamics Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/8ee0515f-30c3-2dc9-a26e-72e6966451e5/apply",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-27"
+  },
+  {
+   "id": "w-ce27c99bd6db",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Embodied AI & Humanoid Robotics Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-27"
+  },
+  {
+   "id": "w-e7a31b665743",
+   "company": "Edible Brands",
+   "title": "Data Analytics Intern",
+   "location": "Sandy Springs, GA",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768639550_60&requisitionId=9205768639550_60",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-27"
+  },
+  {
+   "id": "w-dbdd9303a662",
+   "company": "Chartway Credit Union",
+   "title": "Data Engineering Intern",
+   "location": "Virginia Beach, VA",
+   "url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-27"
+  },
+  {
+   "id": "w-86a3e3a80ae6",
+   "company": "University of New Mexico",
+   "title": "Student Research Data Assistant Intern",
+   "location": "Albuquerque, NM",
+   "url": "https://unm.csod.com/ux/ats/careersite/18/requisition/38627/application?c=unm",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-27"
+  },
+  {
+   "id": "w-af86aead2d7a",
+   "company": "Barge Design Solutions",
+   "title": "Digital Data and Analytics Intern",
+   "location": "Nashville, TN",
+   "url": "https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-27"
+  },
+  {
+   "id": "w-768262229eee",
+   "company": "Air Transport Services Group",
+   "title": "ATG Intern Enterprise Data Analytics",
+   "location": "Wilmington, OH",
+   "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-27"
+  },
+  {
+   "id": "w-c38631662583",
+   "company": "Air Transport Services Group",
+   "title": "Data Analytics AI Intern",
+   "location": "Wilmington, OH",
+   "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-27"
+  },
+  {
+   "id": "w-7c692092f12c",
+   "company": "Advanced Assembly Products",
+   "title": "AI & Automation Engineer Intern",
+   "location": "Van Buren Twp, MI",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-27"
+  },
+  {
+   "id": "w-7d1458d67213",
+   "company": "Fishbeck",
+   "title": "Data Science and AI/Machine Learning Intern",
+   "location": "Grand Rapids, MI",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-27"
+  },
+  {
+   "id": "w-99763ccbe792",
+   "company": "Kentucky Personnel Cabinet",
+   "title": "Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics",
+   "location": "Frankfort, KY",
+   "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-26",
+   "found": "2026-12-27"
   },
   {
    "id": "w-ffbb8e82a6b9",
@@ -684,6 +816,17 @@
    "found": "2026-12-22"
   },
   {
+   "id": "w-877be2335a2f",
+   "company": "VSE Aviation",
+   "title": "Data Management and Governance Intern",
+   "location": "Miramar, FL",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7fad41e489f0e4db4546880755bb9e49/jobs/104263",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-21",
+   "found": "2026-12-27"
+  },
+  {
    "id": "w-97770e78bb4e",
    "company": "Corsair",
    "title": "Systems Analytics Intern",
@@ -948,6 +1091,17 @@
    "found": "2026-12-18"
   },
   {
+   "id": "w-0c3a4c227356",
+   "company": "Central Arizona Project",
+   "title": "Data Science Intern - Water Resources",
+   "location": "Phoenix, AZ",
+   "url": "https://www.governmentjobs.com/careers/capaz/jobs/5582298-0",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-17",
+   "found": "2026-12-27"
+  },
+  {
    "id": "w-e386971301fc",
    "company": "CareSource",
    "title": "AI Healthcare Operations Intern",
@@ -986,6 +1140,17 @@
    "title": "Data Engineer Intern",
    "location": "Campbell, CA",
    "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-16",
+   "found": "2026-12-17"
+  },
+  {
+   "id": "w-d10f546046f3",
+   "company": "NetraDyne",
+   "title": "AI Research & Engineering Intern",
+   "location": "San Diego, CA",
+   "url": "https://www.netradyne.com/company/careers?gh_jid=4763270005",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-16",
@@ -1421,6 +1586,17 @@
    "found": "2026-12-11"
   },
   {
+   "id": "w-802187f12359",
+   "company": "City of Lawrence, Kansas",
+   "title": "Homeless Solutions Data and Performance Intern",
+   "location": "Lawrence, KS",
+   "url": "https://jobs.dayforcehcm.com/en-US/cityoflawrence/CANDIDATEPORTAL/jobs/4865",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-10",
+   "found": "2026-12-27"
+  },
+  {
    "id": "w-26b10fbb45c7",
    "company": "EPRI",
    "title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
@@ -1740,6 +1916,17 @@
    "found": "2026-12-17"
   },
   {
+   "id": "w-befc727deeb9",
+   "company": "State of Iowa",
+   "title": "Data Analytics and Visualization Intern",
+   "location": "Des Moines, IA",
+   "url": "https://www.governmentjobs.com/careers/iowa/jobs/5567242-0",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-02",
+   "found": "2026-12-27"
+  },
+  {
    "id": "w-a17ed8ba8f5e",
    "company": "Meta",
    "title": "Research Scientist Intern - Multimodal Agentic Post-Training",
@@ -1826,6 +2013,17 @@
    "category": "tech",
    "posted": "2026-12-01",
    "found": "2026-12-10"
+  },
+  {
+   "id": "w-d641e8a1b62c",
+   "company": "Girl Scouts of Eastern Missouri",
+   "title": "Data Quality Intern",
+   "location": "St. Louis, MO",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1dd871d3f35d320c2e0886b85a9ba42e/jobs/291679",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-01",
+   "found": "2026-12-27"
   },
   {
    "id": "w-972bf25ac712",
@@ -2609,33 +2807,11 @@
    "found": "2026-11-15"
   },
   {
-   "id": "w-57611f6e3173",
-   "company": "Environmental Defense Fund",
-   "title": "Consumer Energy Analytics Intern",
-   "location": "Remote in USA / St. Petersburg, FL",
-   "url": "https://osv-edf.wd5.myworkdayjobs.com/Confidential/job/Remote---US-Home/Florida-Consumer-Energy-Analytics-Intern_REQ-002752",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-12",
-   "found": "2026-11-13"
-  },
-  {
    "id": "w-f2fed49b62c9",
    "company": "Bask Health",
    "title": "Machine Learning Engineer Intern",
    "location": "Remote in USA",
    "url": "https://apply.workable.com/bask-health-1/j/71AEBBCADE/apply",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-12",
-   "found": "2026-11-13"
-  },
-  {
-   "id": "w-a37ef93d867b",
-   "company": "White Cap Supply Holdings",
-   "title": "Product Data Management Intern",
-   "location": "Remote in USA",
-   "url": "https://whitecap.wd1.myworkdayjobs.com/careers/job/Corporate-Intern---Product-Data-Management_WCJR-036650",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-11-12",
@@ -2651,39 +2827,6 @@
    "category": "tech",
    "posted": "2026-11-12",
    "found": "2026-12-02"
-  },
-  {
-   "id": "w-dd3cb9d28eee",
-   "company": "The Marzetti Company",
-   "title": "AI Solutions Intern - Human Resources",
-   "location": "Columbus, OH",
-   "url": "https://careers.marzetticompany.com/jobs/8128?icims=1&lang=en-us",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-11",
-   "found": "2026-11-11"
-  },
-  {
-   "id": "w-58c152a39a69",
-   "company": "Meta",
-   "title": "Research Scientist Intern - LLM Memory and Skills",
-   "location": "Seattle, WA / NYC / Bellevue, WA",
-   "url": "https://www.metacareers.com/jobs/1676116714093186",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-11",
-   "found": "2026-11-12"
-  },
-  {
-   "id": "w-51bcec0b888a",
-   "company": "Toyota Research Institute",
-   "title": "Future Product Innovation Research Intern - Human-AI Computational Design",
-   "location": "Los Altos, CA",
-   "url": "https://jobs.lever.co/tri/ad346610-e4a6-4cd2-a357-11d731b136a2/apply",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-11",
-   "found": "2026-11-12"
   }
  ]
 }

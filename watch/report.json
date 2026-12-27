@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-26T15:14+00:00",
+ "generated": "2026-12-27T10:20+00:00",
  "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
   "Anthropic": {
    "status": "ok",
-   "open_jobs": 736,
+   "open_jobs": 738,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "anthropic"
   },
   "Scale AI": {
    "status": "ok",
-   "open_jobs": 145,
+   "open_jobs": 150,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "scaleai"
   },
   "Databricks": {
    "status": "ok",
-   "open_jobs": 719,
+   "open_jobs": 717,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "databricks"
@@ -89,7 +89,7 @@
   },
   "Robinhood": {
    "status": "ok",
-   "open_jobs": 217,
+   "open_jobs": 218,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "robinhood"
@@ -103,14 +103,14 @@
   },
   "Cloudflare": {
    "status": "ok",
-   "open_jobs": 542,
+   "open_jobs": 541,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "cloudflare"
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 312,
+   "open_jobs": 324,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
@@ -166,7 +166,7 @@
   },
   "Toast": {
    "status": "ok",
-   "open_jobs": 306,
+   "open_jobs": 307,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "toast"
@@ -222,7 +222,7 @@
   },
   "Anduril": {
    "status": "ok",
-   "open_jobs": 2649,
+   "open_jobs": 2646,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "andurilindustries"
@@ -257,7 +257,7 @@
   },
   "Perplexity": {
    "status": "ok",
-   "open_jobs": 152,
+   "open_jobs": 153,
    "matches": 0,
    "ats": "ashby",
    "slug": "perplexity"
@@ -339,7 +339,7 @@
   },
   "Zoox": {
    "status": "ok",
-   "open_jobs": 286,
+   "open_jobs": 284,
    "matches": 4,
    "ats": "lever",
    "slug": "zoox"
@@ -602,8 +602,8 @@
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 350,
-   "matches": 350,
+   "open_jobs": 360,
+   "matches": 360,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }
