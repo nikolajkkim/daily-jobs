@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T10:20+00:00",
+ "generated": "2026-12-28T19:24+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
   {
@@ -10,6 +10,21 @@
    "company": "Milwaukee Bucks",
    "terms": [
     "Summer 2027"
+   ],
+   "degrees": [],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Workforce Analytics Intern",
+   "location": "Dayton, OH / United States",
+   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766",
+   "posted": "2026-12-28",
+   "company": "CareSource",
+   "terms": [
+    "N/A"
    ],
    "degrees": [],
    "category": "tech",
@@ -40,36 +55,6 @@
    "company": "Atlas Oil",
    "terms": [
     "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
-  },
-  {
-   "title": "Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards",
-   "location": "Lexington, MA",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors",
-   "posted": "2026-12-26",
-   "company": "MIT Lincoln Laboratory",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
-  },
-  {
-   "title": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
-   "location": "Lexington, MA",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
-   "posted": "2026-12-26",
-   "company": "MIT Lincoln Laboratory",
-   "terms": [
-    "Summer 2027"
    ],
    "degrees": [],
    "category": "tech",
