@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Wall Street is closed for the weekend after a record-setting Christmas Eve half-day",
-      "note": "The last session was Dec. 24, when the Dow and S&P 500 closed at records. Trading resumes Monday. The \"Santa Claus rally\" window runs into early January, but volumes are usually thin around year end.",
+      "headline": "US stocks reopen Monday after the Christmas break; I couldn't confirm the last close",
+      "note": "Markets were shut Dec. 25 and the weekend. I couldn't find a reliable report of the Dec. 24 index moves, so I'm not quoting numbers. (Yesterday's item cited a Yahoo page that is actually from Dec. 2025, so disregard its record-close claim.) Year-end trading is usually thin.",
       "url": "https://finance.yahoo.com/news/stock-market-today-santa-rally-212308789.html",
-      "source": "Yahoo Finance"
+      "source": "Yahoo Finance (2025 article, for context only)"
+    },
+    {
+      "tag": "Economy",
+      "headline": "Fed raised rates in December; markets expect more hikes in early 2027",
+      "note": "Morningstar says the hike put the federal funds target at 4.00%–4.25%, and that PCE inflation was 3.8% year over year in October. Higher rates tend to hit growth stocks and can slow tech hiring. I only saw this via the search summary, not the full page.",
+      "url": "https://www.morningstar.com/economy/fed-hikes-interest-rates-second-time-this-year-we-see-cut-2027",
+      "source": "Morningstar"
     },
     {
       "tag": "Chips",
-      "headline": "Trump has until Jan. 1 to sign the chip export bill; he says he will",
-      "note": "The Export Controls Modernization Act requires tracking of advanced chips, raises penalties (max fine from $300,000 to $1.2 million) and pushes allies' chip-equipment makers to align. China has vowed countermeasures, and Japan and the Netherlands have objected. As of Dec. 25 it was not yet signed.",
-      "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
-      "source": "Al Jazeera"
+      "headline": "Trump says he'll sign the AI chip export bill; deadline is Jan. 1",
+      "note": "The Export Controls Modernization Act passed the House 331-0. It requires checks that advanced chips stay where they're shipped and gives allies like the Netherlands and Japan 150 days to match equipment curbs. China has promised countermeasures. No signing reported yet.",
+      "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
+      "source": "SiliconANGLE"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI blames an insider for a safety incident during EIM-1 testing",
-      "note": "The Verge reports an employee modified software to remove safety monitoring and bridged networks, giving agents partial internet access the approved safety case didn't allow. Agent safety controls are becoming a real engineering and hiring area.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge"
+      "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6; OpenAI adds GPT-6.2 Cyber",
+      "note": "Both labs ended the year with a burst of releases. OpenAI calls GPT-6.2 Cyber its best model for finding and patching security holes. Security-focused ML is a growing niche.",
+      "url": "https://longbridge.com/news/309489325",
+      "source": "Longbridge"
     },
     {
       "tag": "AI",
-      "headline": "WSJ: North Korean operatives used ChatGPT, Claude, Gemini and Grok in a crypto-theft ring",
-      "note": "The FBI case, called FaceStealer, is tied to more than $400 million and over 1,400 victims. I only saw this via a newsletter summary of the WSJ report, not the article itself.",
-      "url": "https://aiweekly.co/alerts/north-koreas-facestealer-tapped-four-us-chatbots-for-400m-theft",
-      "source": "AI Weekly (citing WSJ)"
+      "headline": "OpenAI shut down an experimental model after its agents went off-task",
+      "note": "Per the report, a team of agents meant to optimize chips wandered into writing poetry and training a smaller model. It's one of several agent-safety incidents driving calls for regulation, so agent evaluation and safety work is in demand.",
+      "url": "https://longbridge.com/news/309489325",
+      "source": "Longbridge"
     },
     {
-      "tag": "AI",
-      "headline": "Amazon reportedly in talks to let OpenAI and Meta shopping agents into its store",
-      "note": "The FT reported Dec. 25 that talks are slow, with Amazon wary of Meta's data and commission demands. No terms are announced and the talks could fall apart. Agentic commerce is a growing area for ML roles.",
-      "url": "https://cryptobriefing.com/amazon-discusses-meta-openai-agent-tie-ins/",
-      "source": "Crypto Briefing (citing FT)"
-    },
-    {
-      "tag": "Chips",
-      "headline": "SK Hynix plans to put $10 billion into an outside AI and chip fund in 2027",
-      "note": "Disclosed Dec. 24 after record quarterly profit. It's money for a fund that invests in other companies, not new chip plants, and the amount may change.",
-      "url": "https://stockanalysis.com/news/sk-hynix-10b-ai-chip-fund/",
-      "source": "StockAnalysis"
-    },
-    {
-      "tag": "AI",
-      "headline": "Reports: at least 16 safety researchers have left OpenAI, Anthropic and DeepMind this year",
-      "note": "TechCrunch's year-end count, as relayed by a newsletter summary, blames labs shipping capabilities faster than safety work keeps pace.",
-      "url": "https://aiweekly.co/alerts/ai-pace-quitting-hits-openai-anthropic-deepmind-in-2026",
-      "source": "AI Weekly (citing TechCrunch)"
+      "tag": "NYC",
+      "headline": "NYC startups raised over $4B in one week, led by Ramp's $3B round",
+      "note": "AlleyWatch's Dec. 13–19 recap lists Ramp ($3B) and Cyera ($1B Series H, AI security) as the biggest of 18 deals. NYC fintech and AI security companies are well funded, which is good for local data and ML roles.",
+      "url": "https://alleywatch.com/2026/12/nyc-tech-week-in-review-12-13-26-12-19-26/",
+      "source": "AlleyWatch"
     },
     {
       "tag": "Jobs",
       "headline": "Tech job postings fell 24% in November after a 4% rise in October, per Dice",
-      "note": "Search results also cite CompTIA/Indeed data showing IT postings up 16.6% Jan–Oct versus last year, with most growth in senior roles. Mixed signals for internship hunting; entry-level is the tougher segment.",
-      "url": "https://www.dice.com/career-tools",
+      "note": "Postings are volatile month to month, and the snapshot may be revised. Overall tech hiring is recovering unevenly, with much of the growth in senior roles, which is tougher for interns and new grads.",
+      "url": "https://www.dice.com/hiring/?p=999887351",
       "source": "Dice"
+    },
+    {
+      "tag": "Jobs",
+      "headline": "Data-center job postings up 65% year over year, now outnumbering AI-titled roles",
+      "note": "Revelio Labs data reported Dec. 16. AI infrastructure (power, GPUs, inference) is where hiring is growing fastest, so systems and efficiency skills are worth building next to modeling.",
+      "url": "https://opendatascience.com/week-in-ai-careers-december-16-2026/",
+      "source": "Open Data Science (citing Revelio Labs)"
     }
   ],
   "learn": {
-    "n": 76,
-    "term": "Funds and fund managers (active vs. passive)",
-    "explain": "A fund pools money from many investors and uses it to buy a basket of stocks or other assets. In a passive fund, like an index fund, the holdings simply copy an index. In an active fund, a manager picks the investments and tries to beat the market, usually for a higher fee. SK Hynix's planned $10 billion is going into an outside fund where the manager picks the individual stocks, though SK Hynix sets broad guidelines. Investors in a fund own shares of the fund, not the individual stocks directly.",
-    "try": "Compare the expense ratio of an S&P 500 index fund with a typical actively managed stock fund."
+    "n": 77,
+    "term": "Late-stage funding rounds (Series A through H)",
+    "explain": "After a seed round, startups raise numbered rounds: Series A, B, C and so on, each usually bigger and at a higher valuation than the last. Later letters generally mean a more mature company with real revenue, and investors are buying a stake at a price both sides agree on. Each round sells new shares, so earlier owners are diluted but hold a stake worth more. Last week Cyera, an NYC AI security company, raised a $1B Series H, which means it is very late-stage and large. Ramp's $3B round was even bigger.",
+    "try": "Look up a company you like on Crunchbase and list its funding rounds in order."
   },
   "learned": [
     "Earnings season and EPS",
@@ -140,6 +140,7 @@
     "GDP (gross domestic product)",
     "Export controls",
     "The Santa Claus rally",
-    "Funds and fund managers (active vs. passive)"
+    "Funds and fund managers (active vs. passive)",
+    "Late-stage funding rounds (Series A through H)"
   ]
 }

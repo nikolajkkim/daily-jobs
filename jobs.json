@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-27",
-    "found": 5,
-    "note": "5 new roles (4 verified open; NBPA page wouldn't load, eligibility from Simplify tags) · 0 browse adds · no new reports · removed 1 closed (EA) · Problem: discovery searches skipped; Fishbeck DS/ML intern excluded (closed) and Siemens/IBM/Lockheed not checked."
+    "date": "2026-12-28",
+    "found": 2,
+    "note": "2 new roles (only 2 verified-open eligible Summer 2027 roles; both MIT Lincoln Lab, US citizenship required) · 1 more to browse · no new reports · no closures found in 5 checked (Coinbase 403) · Problem: Workday/IBM/ADP pages wouldn't load, so Accenture, Guardant, IBM and Valley National roles were left out; Tanium excluded (grad-date mismatch)."
   },
   "jobs": [
     {
@@ -3389,6 +3389,32 @@
       "found": "2026-12-27",
       "posted": "2026-12-26",
       "category": "entertainment"
+    },
+    {
+      "id": "mit-lincoln-lab-ai-ml-researcher-intern-2027",
+      "company": "MIT Lincoln Laboratory",
+      "title": "Summer Research Program Intern - AI & Machine Learning Researcher (Group 05-52)",
+      "location": "Lexington, MA",
+      "source": "Company site",
+      "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
+      "fit": "good",
+      "why": "Summer 2027 research internship open to master's students; it prefers ML, NLP and adversarial ML, which matches your LLaMA retrieval pipeline and PyTorch work. Catch: it requires U.S. citizenship and a Secret clearance, so only apply if that fits you.",
+      "found": "2026-12-28",
+      "posted": "2026-12-26",
+      "category": "tech"
+    },
+    {
+      "id": "mit-lincoln-lab-ai-geospatial-natural-hazards-intern-2027",
+      "company": "MIT Lincoln Laboratory",
+      "title": "Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards (Group 04-47)",
+      "location": "Lexington, MA",
+      "source": "Company site",
+      "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors",
+      "fit": "good",
+      "why": "Summer 2027, master's eligible, asks for Python plus LLMs/RAG or geospatial work; your NSF bridge-damage modeling and retrieval pipeline both line up. Catch: it requires U.S. citizenship and a Secret clearance, so only apply if that fits you.",
+      "found": "2026-12-28",
+      "posted": "2026-12-19",
+      "category": "tech"
     }
   ],
   "browse": [
@@ -4084,6 +4110,19 @@
       "fit": "good",
       "why": "Open to master's students graduating fall 2027, which matches your Dec 2027 date; recommender and causal-inference work fits your modeling background. Page does not state the exact term, so check it is summer.",
       "found": "2026-12-26",
+      "category": "tech"
+    },
+    {
+      "id": "draper-machine-intelligence-intern-2027",
+      "company": "Draper",
+      "title": "Machine Intelligence Intern (Summer 2027)",
+      "location": "Cambridge, MA",
+      "source": "Company site",
+      "url": "https://www.interndock.com/internships/draper/machine-intelligence-intern-summer-2027-eb48625d-b640-4245-9bd1-b38410de991f",
+      "fit": "good",
+      "why": "Summer 2027, open to M.S. students in ML and CV-type projects; your PPO/LiDAR navigation and DistilBERT work fit. Posted Dec 4, and the listing is via a job aggregator, so confirm on Draper's site; a clearance may be needed.",
+      "found": "2026-12-28",
+      "posted": "2026-12-04",
       "category": "tech"
     }
   ]

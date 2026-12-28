@@ -1,6 +1,28 @@
 {
- "generated": "2026-12-27T15:37+00:00",
+ "generated": "2026-12-28T10:20+00:00",
  "jobs": [
+  {
+   "id": "w-d4bee4c4b05f",
+   "company": "Milwaukee Bucks",
+   "title": "Business Strategy & Analytics Intern",
+   "location": "Milwaukee, WI",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-28",
+   "found": "2026-12-28"
+  },
+  {
+   "id": "w-de0b7f8c2a60",
+   "company": "Boston Public Health Commission",
+   "title": "AI Engineer Intern",
+   "location": "Boston, MA",
+   "url": "https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-27",
+   "found": "2026-12-28"
+  },
   {
    "id": "w-cd6b8ca65cad",
    "company": "Atlas Oil",
@@ -2686,17 +2708,6 @@
    "found": "2026-12-26"
   },
   {
-   "id": "w-fb5ceb83171f",
-   "company": "Zoox",
-   "title": "Data Scientist Intern",
-   "location": "Foster City, CA",
-   "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db/apply",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-13",
-   "found": "2026-11-13"
-  },
-  {
    "id": "w-80a8da4fc443",
    "company": "Meta",
    "title": "Research Scientist Intern - Materials Architecture & Device Integration",
@@ -2717,61 +2728,6 @@
    "category": "tech",
    "posted": "2026-11-13",
    "found": "2026-11-14"
-  },
-  {
-   "id": "w-27321110ef01",
-   "company": "Nexus Cognitive Technologies",
-   "title": "Data Engineer Intern",
-   "location": "Atlanta, GA",
-   "url": "https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5/application?embed=true",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-13",
-   "found": "2026-11-14"
-  },
-  {
-   "id": "w-05a7863de200",
-   "company": "Camping World",
-   "title": "Data Engineering Intern",
-   "location": "Chicago, IL / Lincolnshire, IL",
-   "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-13",
-   "found": "2026-11-15"
-  },
-  {
-   "id": "w-dbe19b292f54",
-   "company": "Martin Marietta",
-   "title": "Data Scientist Intern",
-   "location": "Raleigh, NC",
-   "url": "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Data-Scientist_JR024144-1",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-13",
-   "found": "2026-11-15"
-  },
-  {
-   "id": "w-f2fed49b62c9",
-   "company": "Bask Health",
-   "title": "Machine Learning Engineer Intern",
-   "location": "Remote in USA",
-   "url": "https://apply.workable.com/bask-health-1/j/71AEBBCADE/apply",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-12",
-   "found": "2026-11-13"
-  },
-  {
-   "id": "w-cae27350bf4f",
-   "company": "PhysicsX",
-   "title": "Data Science Intern",
-   "location": "NYC",
-   "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5034033101",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-12",
-   "found": "2026-12-02"
   }
  ]
 }
