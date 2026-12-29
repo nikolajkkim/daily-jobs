@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-28T19:24+00:00",
- "feeds_ok": 84,
+ "generated": "2026-12-29T10:20+00:00",
+ "feeds_ok": 85,
  "feeds_total": 88,
  "companies": {
   "Anthropic": {
    "status": "ok",
-   "open_jobs": 738,
+   "open_jobs": 737,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "anthropic"
@@ -19,14 +19,14 @@
   },
   "Databricks": {
    "status": "ok",
-   "open_jobs": 710,
+   "open_jobs": 695,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "databricks"
   },
   "Stripe": {
    "status": "ok",
-   "open_jobs": 723,
+   "open_jobs": 720,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "stripe"
@@ -54,7 +54,7 @@
   },
   "Lyft": {
    "status": "ok",
-   "open_jobs": 150,
+   "open_jobs": 149,
    "matches": 2,
    "ats": "greenhouse",
    "slug": "lyft"
@@ -82,42 +82,42 @@
   },
   "Coinbase": {
    "status": "ok",
-   "open_jobs": 213,
+   "open_jobs": 211,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "coinbase"
   },
   "Robinhood": {
    "status": "ok",
-   "open_jobs": 215,
+   "open_jobs": 214,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "robinhood"
   },
   "Datadog": {
    "status": "ok",
-   "open_jobs": 374,
+   "open_jobs": 375,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "datadog"
   },
   "Cloudflare": {
    "status": "ok",
-   "open_jobs": 537,
+   "open_jobs": 536,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "cloudflare"
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 320,
+   "open_jobs": 317,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
   },
   "MongoDB": {
    "status": "ok",
-   "open_jobs": 436,
+   "open_jobs": 433,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "mongodb"
@@ -152,7 +152,7 @@
   },
   "SoFi": {
    "status": "ok",
-   "open_jobs": 74,
+   "open_jobs": 75,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "sofi"
@@ -166,7 +166,7 @@
   },
   "Toast": {
    "status": "ok",
-   "open_jobs": 303,
+   "open_jobs": 299,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "toast"
@@ -187,7 +187,7 @@
   },
   "Dropbox": {
    "status": "ok",
-   "open_jobs": 83,
+   "open_jobs": 84,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "dropbox"
@@ -215,14 +215,14 @@
   },
   "Waymo": {
    "status": "ok",
-   "open_jobs": 297,
+   "open_jobs": 296,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "waymo"
   },
   "Anduril": {
    "status": "ok",
-   "open_jobs": 2648,
+   "open_jobs": 2642,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "andurilindustries"
@@ -243,7 +243,7 @@
   },
   "OpenAI": {
    "status": "ok",
-   "open_jobs": 875,
+   "open_jobs": 874,
    "matches": 0,
    "ats": "ashby",
    "slug": "openai"
@@ -269,14 +269,14 @@
   },
   "Linear": {
    "status": "ok",
-   "open_jobs": 30,
+   "open_jobs": 31,
    "matches": 0,
    "ats": "ashby",
    "slug": "linear"
   },
   "Harvey": {
    "status": "ok",
-   "open_jobs": 325,
+   "open_jobs": 324,
    "matches": 0,
    "ats": "ashby",
    "slug": "harvey"
@@ -290,7 +290,7 @@
   },
   "ElevenLabs": {
    "status": "ok",
-   "open_jobs": 63,
+   "open_jobs": 65,
    "matches": 0,
    "ats": "ashby",
    "slug": "elevenlabs"
@@ -353,7 +353,7 @@
   },
   "IMC Trading": {
    "status": "ok",
-   "open_jobs": 139,
+   "open_jobs": 141,
    "matches": 2,
    "ats": "greenhouse",
    "slug": "imc"
@@ -367,21 +367,21 @@
   },
   "Jump Trading": {
    "status": "ok",
-   "open_jobs": 57,
+   "open_jobs": 56,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "jumptrading"
   },
   "Akuna Capital": {
    "status": "ok",
-   "open_jobs": 31,
+   "open_jobs": 32,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "akunacapital"
   },
   "DRW": {
    "status": "ok",
-   "open_jobs": 138,
+   "open_jobs": 137,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "drweng"
@@ -395,7 +395,7 @@
   },
   "Tower Research Capital": {
    "status": "ok",
-   "open_jobs": 89,
+   "open_jobs": 87,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "towerresearchcapital"
@@ -434,9 +434,7 @@
    "slug": "clearstreet"
   },
   "Wealthfront": {
-   "status": "ok",
-   "open_jobs": 12,
-   "matches": 0,
+   "status": "http 502",
    "ats": "lever",
    "slug": "wealthfront"
   },
@@ -455,7 +453,9 @@
    "slug": "capitalone"
   },
   "BlackRock": {
-   "status": "http 429",
+   "status": "ok",
+   "open_jobs": 45,
+   "matches": 0,
    "ats": "workday",
    "slug": "blackrock"
   },
@@ -489,7 +489,7 @@
   },
   "Discord": {
    "status": "ok",
-   "open_jobs": 27,
+   "open_jobs": 26,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "discord"
@@ -510,7 +510,7 @@
   },
   "PlayStation": {
    "status": "ok",
-   "open_jobs": 170,
+   "open_jobs": 169,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "sonyinteractiveentertainmentglobal"
@@ -537,7 +537,9 @@
    "slug": "twitch"
   },
   "Warner Bros. Discovery": {
-   "status": "http 429",
+   "status": "ok",
+   "open_jobs": 45,
+   "matches": 0,
    "ats": "workday",
    "slug": "warnerbros"
   },
@@ -599,15 +601,15 @@
   },
   "Oura": {
    "status": "ok",
-   "open_jobs": 95,
+   "open_jobs": 94,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "oura"
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 350,
-   "matches": 350,
+   "open_jobs": 362,
+   "matches": 362,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }

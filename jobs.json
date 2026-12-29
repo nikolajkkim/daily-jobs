@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-28",
-    "found": 2,
-    "note": "2 new roles (only 2 verified-open eligible Summer 2027 roles; both MIT Lincoln Lab, US citizenship required) · 1 more to browse · no new reports · no closures found in 5 checked (Coinbase 403) · Problem: Workday/IBM/ADP pages wouldn't load, so Accenture, Guardant, IBM and Valley National roles were left out; Tanium excluded (grad-date mismatch)."
+    "date": "2026-12-29",
+    "found": 5,
+    "note": "5 new roles (1 strong, 1 good for IFM, 1 good for RWE, 2 stretch; Altren, Evolv and Gallup pages only partly loaded) · 1 more to browse · no new reports · no closures in 6 checked (GM and Kensho unclear: Kensho page lists a Summer 2026 role) · Problem: Intel, Takeda and Siemens pages could not confirm a Summer 2027 term, so they were left out."
   },
   "jobs": [
     {
@@ -3415,6 +3415,71 @@
       "found": "2026-12-28",
       "posted": "2026-12-19",
       "category": "tech"
+    },
+    {
+      "id": "altren-ai-ds-intern-sim-opt-rl-2027",
+      "company": "ALTREN AI",
+      "title": "AI Data Science Intern - Simulation Optimization and Reinforcement Learning (Summer 2027)",
+      "location": "Santa Monica, CA",
+      "source": "Workable",
+      "url": "https://apply.workable.com/altrenai/j/263B34D737/apply",
+      "fit": "strong",
+      "why": "Summer 2027 role asking for Master's/PhD students, built around reinforcement learning and simulation optimization, which is your PPO quadcopter work in PyFlyt almost directly. Santa Monica, CA. The page only loaded the title, so confirm it is still open when you apply.",
+      "found": "2026-12-29",
+      "category": "tech",
+      "posted": "2026-12-29"
+    },
+    {
+      "id": "institute-of-foundation-models-ai-research-intern-2027",
+      "company": "Institute of Foundation Models",
+      "title": "AI Research Intern - Product (Summer)",
+      "location": "Sunnyvale, CA",
+      "source": "Lever",
+      "url": "https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8/apply",
+      "fit": "good",
+      "why": "Summer internship open to Master's students, centered on LLM compression, fine-tuning and on-device deployment. Your fine-tuned DistilBERT and LLaMA 3.2 pipeline are relevant, but it prefers on-device inference and C++ experience you don't show yet.",
+      "found": "2026-12-29",
+      "category": "tech",
+      "posted": "2026-12-29"
+    },
+    {
+      "id": "rwe-ai-engineer-intern-2027",
+      "company": "RWE",
+      "title": "AI Engineer Intern (Summer 2027)",
+      "location": "Austin, TX / Chicago, IL",
+      "source": "Company site",
+      "url": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors",
+      "fit": "good",
+      "why": "Summer 2027 internship that asks for RAG, agentic AI and LLM application experience, which matches your LLaMA 3.2 retrieval pipeline and AWS certification. Master's students are welcome; there is no visa sponsorship, and energy-sector interest is preferred.",
+      "found": "2026-12-29",
+      "category": "tech",
+      "posted": "2026-12-28"
+    },
+    {
+      "id": "jwagner-analytics-ai-intern-2027",
+      "company": "J. Wagner",
+      "title": "Analytics and AI Intern (Summer 2027)",
+      "location": "Plymouth, MN",
+      "source": "Company site",
+      "url": "https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors",
+      "fit": "stretch",
+      "why": "10-12 week summer role using Python, pandas, SQL and AI tools, open to Master's students. It is lighter on modeling than your projects and hybrid in Minnesota, so it is a fallback.",
+      "found": "2026-12-29",
+      "category": "tech",
+      "posted": "2026-12-28"
+    },
+    {
+      "id": "evolv-technology-ml-engineer-intern-edge-ai-2027",
+      "company": "Evolv Technology",
+      "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization (Summer 27)",
+      "location": "Waltham, MA",
+      "source": "Workable",
+      "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
+      "fit": "stretch",
+      "why": "Summer 2027 ML internship on running models on low-power devices. It lines up with your PyTorch and applied ML work, but edge optimization is a gap. The page didn't show degree level, location details or open status, so check it when you apply.",
+      "found": "2026-12-29",
+      "category": "tech",
+      "posted": "2026-12-23"
     }
   ],
   "browse": [
@@ -4124,6 +4189,19 @@
       "found": "2026-12-28",
       "posted": "2026-12-04",
       "category": "tech"
+    },
+    {
+      "id": "gallup-data-science-intern-2027",
+      "company": "Gallup",
+      "title": "Data Science Intern (Summer 2027)",
+      "location": "San Francisco, CA",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/gallup/jobs/4395491009",
+      "fit": "good",
+      "why": "12-week summer 2027 internship that needs Python, paying $45-50/hr, with no visa sponsorship. The page I fetched only showed the openings list, so check the degree level and that it is still open.",
+      "found": "2026-12-29",
+      "category": "tech",
+      "posted": "2026-12-29"
     }
   ]
 }
