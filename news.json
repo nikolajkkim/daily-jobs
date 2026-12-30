@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Last confirmed close (Dec. 24): all three indexes rose in a thin holiday session",
-      "note": "The Dow closed at 50,539.15 (+0.86%), the S&P 500 at 7,430.92 (+0.71%) and the Nasdaq at 25,187.15 (+0.63%), helped by megacap stocks and an extension of the US-China trade truce. For the week the S&P gained 1.78%. I couldn't find a report on Monday's (Dec. 28) session.",
-      "url": "https://spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-",
-      "source": "Spokesman-Review (Reuters)"
+      "headline": "Stocks slip on Dec. 28 as US strikes on Cuba and a chip-export law weigh on tech",
+      "note": "The S&P 500 fell 0.2% to 7,418.97, the Dow 0.1% to 50,481.92 and the Nasdaq 0.4% to 25,090.63 in a thin holiday session. Cruise lines and airlines led the declines while defense stocks rose. I couldn't find a close for Dec. 29. Markets are closed Friday for New Year's Day.",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike",
+      "source": "Al Jazeera"
     },
     {
       "tag": "Chips",
@@ -14,6 +14,13 @@
       "note": "He called the controls \"ridiculous\" yet said he'll let the bill move forward. It requires location verification on exported advanced chips, tougher penalties, and bans Blackwell sales to China. This reverses his earlier statement that he would sign it, and it affects Nvidia and AI hardware supply.",
       "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
       "source": "Global News (AP)"
+    },
+    {
+      "tag": "Economy",
+      "headline": "Fed releases December meeting minutes this week; another hike expected in January",
+      "note": "The committee voted unanimously to raise rates and signaled more hikes could follow. Every inflation measure is above 3%, and hiring has slowed, with employers cutting 6,000 jobs in November. Higher rates can weigh on growth stocks and tech hiring.",
+      "url": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244",
+      "source": "ABC News (AP)"
     },
     {
       "tag": "AI",
@@ -31,10 +38,10 @@
     },
     {
       "tag": "AI",
-      "headline": "Anthropic says its next Opus will refuse to help with pretraining; valuation reportedly ~$2T",
-      "note": "Per a year-end CNBC roundup relayed by Longbridge, co-founder Sam McCandlish said the aim is to slow the spread of techniques for building powerful models without safeguards. The $2T valuation figure follows a reported record IPO last month; I didn't see it confirmed elsewhere.",
-      "url": "https://longbridge.com/news/309489325",
-      "source": "Longbridge (citing CNBC)"
+      "headline": "Amazon reportedly releases Ergo, its first in-house open-weight model",
+      "note": "A December release roundup describes it as a 1.1-trillion-parameter model aimed at long-horizon agent work. Only one tracker listed it, so treat details as unconfirmed.",
+      "url": "https://essamamdani.com/blog/ai-model-releases-december-2026",
+      "source": "essamamdani.com"
     },
     {
       "tag": "Economy",
@@ -66,10 +73,10 @@
     }
   ],
   "learn": {
-    "n": 78,
-    "term": "Capital gains tax (short-term vs. long-term)",
-    "explain": "When you sell a stock for more than you paid, the profit is a capital gain, and it is taxed. If you held the shares for a year or less, the gain is short-term and taxed like ordinary income. If you held more than a year, it is long-term and usually taxed at a lower rate. You only owe tax when you sell, not while the price is just moving around. For example, if you bought $1,000 of an index fund and sold it for $1,200 after two years, the $200 profit would be a long-term gain.",
-    "try": "Look up the current long-term capital gains tax brackets on the IRS website."
+    "n": 79,
+    "term": "The US dollar and interest rates",
+    "explain": "When the Fed is expected to raise rates, holding dollars becomes more attractive because dollar savings and Treasury bonds pay more. Investors buy dollars, which pushes the dollar's value up against other currencies. A stronger dollar makes assets priced in dollars, like gold, more expensive for foreign buyers, so their prices often fall. That happened Dec. 28: the dollar gained 0.3% on rate-hike expectations while gold fell 1.3%.",
+    "try": "Look up the US Dollar Index (DXY) and see how it moved after the Fed's December hike."
   },
   "learned": [
     "Earnings season and EPS",
@@ -149,6 +156,7 @@
     "The Santa Claus rally",
     "Funds and fund managers (active vs. passive)",
     "Late-stage funding rounds (Series A through H)",
-    "Capital gains tax (short-term vs. long-term)"
+    "Capital gains tax (short-term vs. long-term)",
+    "The US dollar and interest rates"
   ]
 }

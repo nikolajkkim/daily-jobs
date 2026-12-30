@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-29",
-    "found": 5,
-    "note": "5 new roles (1 strong, 1 good for IFM, 1 good for RWE, 2 stretch; Altren, Evolv and Gallup pages only partly loaded) · 1 more to browse · no new reports · no closures in 6 checked (GM and Kensho unclear: Kensho page lists a Summer 2026 role) · Problem: Intel, Takeda and Siemens pages could not confirm a Summer 2027 term, so they were left out."
+    "date": "2026-12-30",
+    "found": 1,
+    "note": "1 new role (stretch) · 0 added to browse · no new reports · no closures in 6 checked (GM, Tencent, KLA, Nissan pages did not load) · Problem: only 1 eligible new role found; other candidates were analyst-only, undergrad-only, graduation window excluded Dec 2027 (Tanium), Jun–Dec term (Gallo), or had no confirmable Summer 2027 term; discovery finds were already in the lists."
   },
   "jobs": [
     {
@@ -3480,6 +3480,19 @@
       "found": "2026-12-29",
       "category": "tech",
       "posted": "2026-12-23"
+    },
+    {
+      "id": "parsons-eo-computer-vision-intern-2027",
+      "company": "Parsons",
+      "title": "Electro-Optical Systems / Computer Vision Intern",
+      "location": "Westminster, CO",
+      "source": "Workday",
+      "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936",
+      "fit": "stretch",
+      "why": "Summer 2027 internship open to bachelor's and master's students per Simplify. It's computer vision on electro-optical sensors, which connects to the simulated LiDAR in your PPO quadcopter project, but it's more sensor and imaging engineering than your ML work. It's a defense contractor, so check for citizenship or clearance requirements. The page wouldn't load here, so confirm it's still open.",
+      "found": "2026-12-30",
+      "posted": "2026-12-29",
+      "category": "tech"
     }
   ],
   "browse": [

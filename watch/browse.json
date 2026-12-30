@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T16:45+00:00",
+ "generated": "2026-12-30T10:20+00:00",
  "jobs": [
   {
    "id": "w-7efb04ad1d80",
@@ -22,6 +22,28 @@
    "category": "tech",
    "posted": "2026-12-29",
    "found": "2026-12-29"
+  },
+  {
+   "id": "w-3e2b9792e2d0",
+   "company": "Parsons",
+   "title": "Electro-Optical Systems / Computer Vision Intern",
+   "location": "Westminster, CO",
+   "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-29",
+   "found": "2026-12-30"
+  },
+  {
+   "id": "w-403e33571990",
+   "company": "FHLBank Topeka",
+   "title": "Data Management and Analytics Intern",
+   "location": "Topeka, KS",
+   "url": "https://fhlbtopeka.wd1.myworkdayjobs.com/FHLBT/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-29",
+   "found": "2026-12-30"
   },
   {
    "id": "w-d4bee4c4b05f",
@@ -62,17 +84,6 @@
    "title": "AI & Automation Analyst Intern",
    "location": "Providence, RI",
    "url": "https://careers.brightstarlottery.com/job/Providence-Automation-Analyst-Intern-RI-02903/1459303533/?ats=successfactors",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-28",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "w-1984d2396cd4",
-   "company": "Intel",
-   "title": "AI Software Engineer Intern",
-   "location": "Phoenix, AZ",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-28",
@@ -827,17 +838,6 @@
    "found": "2026-12-22"
   },
   {
-   "id": "w-a517ca5fdeda",
-   "company": "T-Mobile",
-   "title": "Product Manager Intern - AI Consumer Services",
-   "location": "Bellevue, WA",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-21",
-   "found": "2026-12-22"
-  },
-  {
    "id": "w-273faa4ed7ee",
    "company": "Port Authority NY NJ",
    "title": "Business & Data Analytics Intern",
@@ -1122,17 +1122,6 @@
    "category": "tech",
    "posted": "2026-12-17",
    "found": "2026-12-27"
-  },
-  {
-   "id": "w-e386971301fc",
-   "company": "CareSource",
-   "title": "AI Healthcare Operations Intern",
-   "location": "Remote in USA",
-   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-16",
-   "found": "2026-12-16"
   },
   {
    "id": "w-5dd176a02b1c",
