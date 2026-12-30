@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:20+00:00",
+ "generated": "2026-12-30T16:29+00:00",
  "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
@@ -19,7 +19,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "open_jobs": 685,
+   "open_jobs": 684,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "databricks"
@@ -54,7 +54,7 @@
   },
   "Lyft": {
    "status": "ok",
-   "open_jobs": 155,
+   "open_jobs": 156,
    "matches": 2,
    "ats": "greenhouse",
    "slug": "lyft"
@@ -103,21 +103,21 @@
   },
   "Cloudflare": {
    "status": "ok",
-   "open_jobs": 534,
+   "open_jobs": 535,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "cloudflare"
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 314,
+   "open_jobs": 313,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
   },
   "MongoDB": {
    "status": "ok",
-   "open_jobs": 431,
+   "open_jobs": 430,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "mongodb"
@@ -145,7 +145,7 @@
   },
   "Affirm": {
    "status": "ok",
-   "open_jobs": 199,
+   "open_jobs": 197,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "affirm"
@@ -166,7 +166,7 @@
   },
   "Toast": {
    "status": "ok",
-   "open_jobs": 297,
+   "open_jobs": 293,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "toast"
@@ -194,7 +194,7 @@
   },
   "Asana": {
    "status": "ok",
-   "open_jobs": 117,
+   "open_jobs": 114,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "asana"
@@ -276,7 +276,7 @@
   },
   "Harvey": {
    "status": "ok",
-   "open_jobs": 323,
+   "open_jobs": 319,
    "matches": 0,
    "ats": "ashby",
    "slug": "harvey"
@@ -360,7 +360,7 @@
   },
   "Point72": {
    "status": "ok",
-   "open_jobs": 201,
+   "open_jobs": 200,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "point72"
@@ -416,7 +416,7 @@
   },
   "Schonfeld": {
    "status": "ok",
-   "open_jobs": 60,
+   "open_jobs": 61,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "schonfeld"
@@ -480,7 +480,7 @@
   },
   "Roblox": {
    "status": "ok",
-   "open_jobs": 253,
+   "open_jobs": 252,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "roblox"
@@ -588,7 +588,7 @@
   },
   "Peloton": {
    "status": "ok",
-   "open_jobs": 56,
+   "open_jobs": 55,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "peloton"
