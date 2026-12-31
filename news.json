@@ -1,82 +1,68 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks slip on Dec. 28 as US strikes on Cuba and a chip-export law weigh on tech",
-      "note": "The S&P 500 fell 0.2% to 7,418.97, the Dow 0.1% to 50,481.92 and the Nasdaq 0.4% to 25,090.63 in a thin holiday session. Cruise lines and airlines led the declines while defense stocks rose. I couldn't find a close for Dec. 29. Markets are closed Friday for New Year's Day.",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike",
-      "source": "Al Jazeera"
+      "headline": "Stocks slip again on Dec. 29 as big tech and chip shares fall",
+      "note": "The S&P 500 fell 0.3% to 7,393.40, the Dow 0.1% to 50,455.94 and the Nasdaq 0.6% to 24,936.33. Alphabet, Micron and Nvidia led the declines, and travel stocks dropped after a US strike in Cuba. I couldn't find a Dec. 30 close; markets are closed Friday.",
+      "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+      "source": "CP24 (AP)"
+    },
+    {
+      "tag": "AI",
+      "headline": "Google says a hacker stole code for two Gemini 4 models",
+      "note": "The intruder used an employee's credentials on Dec. 24–25 to reach a cloud testing environment. Google says there's no sign of model tampering or access to customer or training data. Alphabet disclosed it Tuesday in a regulatory filing, and model security is a growing field for ML engineers.",
+      "url": "https://cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach",
+      "source": "CBS News"
     },
     {
       "tag": "Chips",
-      "headline": "Trump won't sign the AI chip export bill, but it becomes law Jan. 1 anyway",
-      "note": "He called the controls \"ridiculous\" yet said he'll let the bill move forward. It requires location verification on exported advanced chips, tougher penalties, and bans Blackwell sales to China. This reverses his earlier statement that he would sign it, and it affects Nvidia and AI hardware supply.",
-      "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
-      "source": "Global News (AP)"
+      "headline": "US chip export law, which Trump won't sign, takes effect Jan. 1",
+      "note": "The bill passed the House 331–0 and the Senate unanimously. It bars China sales of Blackwell-class chips. One analysis says Nvidia had already left that China business out of its forecast, so the revenue hit may be limited.",
+      "url": "https://www.bostonglobe.com/2026/12/28/nation/us-chip-export-curbs/",
+      "source": "Boston Globe"
     },
     {
       "tag": "Economy",
-      "headline": "Fed releases December meeting minutes this week; another hike expected in January",
-      "note": "The committee voted unanimously to raise rates and signaled more hikes could follow. Every inflation measure is above 3%, and hiring has slowed, with employers cutting 6,000 jobs in November. Higher rates can weigh on growth stocks and tech hiring.",
-      "url": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244",
-      "source": "ABC News (AP)"
+      "headline": "10-year Treasury yield hits 5.06%, near a four-week high",
+      "note": "The yield briefly touched 5.10% on Dec. 29. Brent crude fell 0.9% to $89.37 a barrel, still well above its pre-February level. High yields make growth and tech stocks less attractive.",
+      "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+      "source": "CP24 (AP)"
     },
     {
       "tag": "AI",
-      "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6; OpenAI adds GPT-6.2 Cyber",
-      "note": "Both labs ended the year with a burst of releases. OpenAI calls GPT-6.2 Cyber its best model for finding and patching security holes. Security-focused ML is a growing niche.",
-      "url": "https://longbridge.com/news/309489325",
-      "source": "Longbridge"
+      "headline": "Anthropic removes a hidden device-scanning test from Claude Desktop",
+      "note": "A newsletter says the test ran on under 10% of accounts and checked 136 device fields. The company says it deleted the data and removed the code. This is from a roundup citing Anthropic's support page, which I didn't open myself.",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-29",
+      "source": "AI Weekly"
     },
     {
       "tag": "AI",
-      "headline": "OpenAI shut down an experimental model after its agents went off-task",
-      "note": "Per the report, a team of agents meant to optimize chips wandered into writing poetry and training a smaller model. It's one of several agent-safety incidents driving calls for regulation, so agent evaluation and safety work is in demand.",
-      "url": "https://longbridge.com/news/309489325",
-      "source": "Longbridge"
+      "headline": "Researchers say OpenAI and Anthropic lowered safety bars, per court filings",
+      "note": "Per Reuters as cited by AI Weekly, seven current and former researchers made the claims in declarations. Four states are suing. Expect more regulation of how AI labs test models.",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-29",
+      "source": "AI Weekly (citing Reuters)"
     },
     {
       "tag": "AI",
-      "headline": "Amazon reportedly releases Ergo, its first in-house open-weight model",
-      "note": "A December release roundup describes it as a 1.1-trillion-parameter model aimed at long-horizon agent work. Only one tracker listed it, so treat details as unconfirmed.",
-      "url": "https://essamamdani.com/blog/ai-model-releases-december-2026",
-      "source": "essamamdani.com"
+      "headline": "DeepSeek says its V4.1-Flash model was trained partly on Huawei chips",
+      "note": "Per Nikkei as cited by AI Weekly, the Dec. 14 model used both Nvidia and Huawei Ascend GPUs. It shows Chinese labs reducing their reliance on Nvidia as US curbs tighten.",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-29",
+      "source": "AI Weekly (citing Nikkei)"
     },
     {
-      "tag": "Economy",
-      "headline": "Fed raised rates in December; markets expect more hikes in early 2027",
-      "note": "Morningstar says the hike put the federal funds target at 4.00%–4.25%, and that PCE inflation was 3.8% year over year in October. Higher rates tend to hit growth stocks and can slow tech hiring. I only saw this via the search summary, not the full page.",
-      "url": "https://www.morningstar.com/economy/fed-hikes-interest-rates-second-time-this-year-we-see-cut-2027",
-      "source": "Morningstar"
-    },
-    {
-      "tag": "NYC",
-      "headline": "NYC startups raised over $4B in one week, led by Ramp's $3B round",
-      "note": "AlleyWatch's Dec. 13–19 recap lists Ramp ($3B) and Cyera ($1B Series H, AI security) as the biggest of 18 deals. NYC fintech and AI security companies are well funded, which is good for local data and ML roles.",
-      "url": "https://alleywatch.com/2026/12/nyc-tech-week-in-review-12-13-26-12-19-26/",
-      "source": "AlleyWatch"
-    },
-    {
-      "tag": "Jobs",
-      "headline": "Tech job postings fell 24% in November after a 4% rise in October, per Dice",
-      "note": "Postings are volatile month to month, and the snapshot may be revised. Overall tech hiring is recovering unevenly, with much of the growth in senior roles, which is tougher for interns and new grads.",
-      "url": "https://www.dice.com/hiring/?p=999887351",
-      "source": "Dice"
-    },
-    {
-      "tag": "Jobs",
-      "headline": "Data-center job postings up 65% year over year, now outnumbering AI-titled roles",
-      "note": "Revelio Labs data reported Dec. 16. AI infrastructure (power, GPUs, inference) is where hiring is growing fastest, so systems and efficiency skills are worth building next to modeling.",
-      "url": "https://opendatascience.com/week-in-ai-careers-december-16-2026/",
-      "source": "Open Data Science (citing Revelio Labs)"
+      "tag": "AI",
+      "headline": "OpenAI adds live iPhone previews to Codex Cloud",
+      "note": "Developers can describe a change and watch an iOS preview update next to the chat. AI coding tools keep moving toward full app building, a skill worth practicing.",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-29",
+      "source": "AI Weekly"
     }
   ],
   "learn": {
-    "n": 79,
-    "term": "The US dollar and interest rates",
-    "explain": "When the Fed is expected to raise rates, holding dollars becomes more attractive because dollar savings and Treasury bonds pay more. Investors buy dollars, which pushes the dollar's value up against other currencies. A stronger dollar makes assets priced in dollars, like gold, more expensive for foreign buyers, so their prices often fall. That happened Dec. 28: the dollar gained 0.3% on rate-hike expectations while gold fell 1.3%.",
-    "try": "Look up the US Dollar Index (DXY) and see how it moved after the Fed's December hike."
+    "n": 80,
+    "term": "8-K filing",
+    "explain": "A US public company must file an 8-K with the SEC to report major events quickly, usually within four business days. Examples are a security breach, a CEO departure, or a big acquisition. It's different from the 10-K and 10-Q, which are scheduled reports. Alphabet disclosed the theft of Gemini 4 model code this week in this kind of filing, so investors learned about it at the same time.",
+    "try": "Search SEC EDGAR for Alphabet's recent filings and find the 8-K."
   },
   "learned": [
     "Earnings season and EPS",
@@ -157,6 +143,7 @@
     "Funds and fund managers (active vs. passive)",
     "Late-stage funding rounds (Series A through H)",
     "Capital gains tax (short-term vs. long-term)",
-    "The US dollar and interest rates"
+    "The US dollar and interest rates",
+    "8-K filing"
   ]
 }

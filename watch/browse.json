@@ -1,6 +1,138 @@
 {
- "generated": "2026-12-30T16:29+00:00",
+ "generated": "2026-12-31T10:20+00:00",
  "jobs": [
+  {
+   "id": "w-a00cd87c598b",
+   "company": "The Church of Jesus Christ of Latter-day Saints",
+   "title": "Data Scientist Intern",
+   "location": "Salt Lake City, UT",
+   "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-31",
+   "found": "2026-12-31"
+  },
+  {
+   "id": "w-9e835ae4dc47",
+   "company": "The Church of Jesus Christ of Latter-day Saints",
+   "title": "Data Analytics Intern - Meetinghouse Facilities",
+   "location": "Salt Lake City, UT",
+   "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-31",
+   "found": "2026-12-31"
+  },
+  {
+   "id": "w-0495b97895a7",
+   "company": "CAPITAL Services",
+   "title": "Data Scientist Intern",
+   "location": "Sioux Falls, SD",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-30",
+   "found": "2026-12-31"
+  },
+  {
+   "id": "w-1d78a69f0e48",
+   "company": "Brooks Running",
+   "title": "AI and Data Innovation Intern",
+   "location": "Seattle, WA",
+   "url": "https://careers.brooksrunning.com/us/en/job/P-100098",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-30",
+   "found": "2026-12-31"
+  },
+  {
+   "id": "w-d3ce4413e96e",
+   "company": "MITRE",
+   "title": "Trustworthy AI Intern",
+   "location": "McLean, VA",
+   "url": "https://careers.mitre.org/us/en/job/R117833",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-30",
+   "found": "2026-12-31"
+  },
+  {
+   "id": "w-0078318ad517",
+   "company": "MITRE",
+   "title": "Data Science and Engineering Intern",
+   "location": "McLean, VA",
+   "url": "https://careers.mitre.org/us/en/job/R117661",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-30",
+   "found": "2026-12-31"
+  },
+  {
+   "id": "w-c37e956184b9",
+   "company": "MITRE",
+   "title": "AI Engineer Intern",
+   "location": "McLean, VA / Bedford, MA",
+   "url": "https://careers.mitre.org/us/en/job/R117620",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-30",
+   "found": "2026-12-31"
+  },
+  {
+   "id": "w-9643d512d793",
+   "company": "Genmab",
+   "title": "US Market Data & Technology Intern",
+   "location": "Princeton, NJ",
+   "url": "https://careers.genmab.com/global/en/job/R18523",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-30",
+   "found": "2026-12-31"
+  },
+  {
+   "id": "w-9e8bcec6d03b",
+   "company": "Genmab",
+   "title": "Data Engineer and Analyst Intern - Databricks",
+   "location": "Princeton, NJ",
+   "url": "https://careers.genmab.com/global/en/job/R18979",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-30",
+   "found": "2026-12-31"
+  },
+  {
+   "id": "w-68e8dc349e62",
+   "company": "U.S. Venture",
+   "title": "Data Analytics Engineer Intern",
+   "location": "Green Bay, WI",
+   "url": "https://careers.usventure.com/us/en/job/R8572",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-30",
+   "found": "2026-12-31"
+  },
+  {
+   "id": "w-387b1bc30aec",
+   "company": "ITI Engineering",
+   "title": "Applied AI Intern",
+   "location": "Winter Springs, FL",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8bd854a2-487e-4cb7-8a54-aded80e03e26&jobId=9201885573435_1&requisitionId=9201885573435_1",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-30",
+   "found": "2026-12-31"
+  },
+  {
+   "id": "w-12b230bd8fb5",
+   "company": "Sweetwater",
+   "title": "Data Products Intern",
+   "location": "Fort Wayne, IN",
+   "url": "https://careers.sweetwater.com/us/en/job/P-101809",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-30",
+   "found": "2026-12-31"
+  },
   {
    "id": "w-7efb04ad1d80",
    "company": "Progress Rail",
@@ -673,17 +805,6 @@
    "found": "2026-12-25"
   },
   {
-   "id": "w-d962c6048a0e",
-   "company": "Kaiser Permanente",
-   "title": "Data Analytics Intern",
-   "location": "Tustin, CA",
-   "url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-24",
-   "found": "2026-12-25"
-  },
-  {
    "id": "w-e16b6804d871",
    "company": "Willis Re",
    "title": "Catastrophe Analytics & Advisory Intern",
@@ -761,17 +882,6 @@
    "found": "2026-12-25"
   },
   {
-   "id": "w-de27cc5b7602",
-   "company": "Bosch Home Comfort",
-   "title": "Software Engineer Intern - Agentic AI Platform",
-   "location": "Sunnyvale, CA",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-22",
-   "found": "2026-12-23"
-  },
-  {
    "id": "w-cf3454df1ce1",
    "company": "Rio Tinto",
    "title": "Data Engineer Intern",
@@ -803,17 +913,6 @@
    "category": "tech",
    "posted": "2026-12-21",
    "found": "2026-12-21"
-  },
-  {
-   "id": "w-13a2b24313e5",
-   "company": "State Street",
-   "title": "Software Engineer/AI Engineering Technology Intern",
-   "location": "Boston, MA / Quincy, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-21",
-   "found": "2026-12-22"
   },
   {
    "id": "w-a23a14bc11fc",
@@ -1476,17 +1575,6 @@
    "found": "2026-12-12"
   },
   {
-   "id": "w-94f0e03319fa",
-   "company": "CarMax",
-   "title": "Software Engineering & AI Intern",
-   "location": "Richmond, VA",
-   "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-11",
-   "found": "2026-12-12"
-  },
-  {
    "id": "w-d54f8e3e35bf",
    "company": "Port Authority NY NJ",
    "title": "Summer Intern - Data Analysis & Performance Reporting",
@@ -1877,6 +1965,17 @@
    "title": "Research Intern on Generative and Protective AI for Content Creation",
    "location": "California / Washington, DC / NYC",
    "url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Remote---California/Research-Intern-on-Generative-and-Protective-AI-for-Content-Creation_JR-119975",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-02",
+   "found": "2026-12-03"
+  },
+  {
+   "id": "w-bff5d51d3afc",
+   "company": "W.R. Berkley",
+   "title": "Data Science Intern",
+   "location": "Chesterfield, MO",
+   "url": "https://careers-berkley.icims.com/jobs/15835/job?mobile=true&needsRedirect=false",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-02",
@@ -2411,17 +2510,6 @@
    "found": "2026-11-21"
   },
   {
-   "id": "w-e014bd06e0b4",
-   "company": "First PREMIER Bank",
-   "title": "Analytics Intern",
-   "location": "Sioux Falls, SD",
-   "url": "https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Analytics-Internship_R-507-1",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-20",
-   "found": "2026-11-21"
-  },
-  {
    "id": "w-291140a60481",
    "company": "Plains All American Pipeline",
    "title": "Operations Management System Intern - Digital & AI Innovation",
@@ -2554,17 +2642,6 @@
    "found": "2026-11-19"
   },
   {
-   "id": "w-d309411335a0",
-   "company": "State Street",
-   "title": "Data Engineering & Product Intern",
-   "location": "Quincy, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-18",
-   "found": "2026-11-28"
-  },
-  {
    "id": "w-f1537c46244b",
    "company": "Texas Instruments",
    "title": "Analog IC Design Engineer Intern - AI/ML",
@@ -2651,61 +2728,6 @@
    "category": "tech",
    "posted": "2026-11-16",
    "found": "2026-11-17"
-  },
-  {
-   "id": "w-7c5f1902d153",
-   "company": "Constellation Brands",
-   "title": "Data Science Intern",
-   "location": "Rochester, NY",
-   "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Science_R-41527",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-16",
-   "found": "2026-11-22"
-  },
-  {
-   "id": "w-141a42d7b2b5",
-   "company": "Constellation Brands",
-   "title": "Data and AI Enablement Intern",
-   "location": "Rochester, NY / Chicago, IL",
-   "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-and-AI-Enablement_R-41721",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-16",
-   "found": "2026-11-22"
-  },
-  {
-   "id": "w-03f13fbded06",
-   "company": "Lumentum",
-   "title": "Data Science & Analytics Intern",
-   "location": "San Jose, CA",
-   "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Data-Science---Analytics_20261771",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-16",
-   "found": "2026-11-23"
-  },
-  {
-   "id": "w-6f01063f0edb",
-   "company": "Regeneron Pharmaceuticals",
-   "title": "Environment Intern - Health & Safety Training & Analytics",
-   "location": "Tarrytown, NY",
-   "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Environment--Health---Safety-Training---Analytics_R53151-2",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-16",
-   "found": "2026-11-28"
-  },
-  {
-   "id": "w-fb603d0171e6",
-   "company": "Regeneron Pharmaceuticals",
-   "title": "Workplace Strategy & Planning Analytics Intern",
-   "location": "Tarrytown, NY",
-   "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-16",
-   "found": "2026-12-26"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "found": 1,
-    "note": "1 new role (stretch) · 0 added to browse · no new reports · no closures in 6 checked (GM, Tencent, KLA, Nissan pages did not load) · Problem: only 1 eligible new role found; other candidates were analyst-only, undergrad-only, graduation window excluded Dec 2027 (Tanium), Jun–Dec term (Gallo), or had no confirmable Summer 2027 term; discovery finds were already in the lists."
+    "note": "1 recent role (Chiesi, posted Dec 14) · 0 added to browse · no new reports · no closures in 6 checked · Problem: only 1 eligible role found; today's new candidates (Brooks, MITRE x3, Genmab) were closed, others were analyst-only or had no confirmable Summer 2027 term; Takeda, Guardant and several ADP pages did not load."
   },
   "jobs": [
     {
@@ -3492,6 +3492,19 @@
       "why": "Summer 2027 internship open to bachelor's and master's students per Simplify. It's computer vision on electro-optical sensors, which connects to the simulated LiDAR in your PPO quadcopter project, but it's more sensor and imaging engineering than your ML work. It's a defense contractor, so check for citizenship or clearance requirements. The page wouldn't load here, so confirm it's still open.",
       "found": "2026-12-30",
       "posted": "2026-12-29",
+      "category": "tech"
+    },
+    {
+      "id": "chiesi-ai-analyst-intern-2027",
+      "company": "Chiesi",
+      "title": "AI Analyst Intern",
+      "location": "Cary, NC (hybrid)",
+      "source": "Company site",
+      "url": "https://careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157/?ats=successfactors",
+      "fit": "good",
+      "why": "Summer 2027 11-week internship open to master's students; you'd test LLM/AI-assisted analytics on large pharma datasets in Databricks, which lines up with your LLaMA retrieval pipeline and SQL/Python skills. It's analyst-leaning and in Cary, NC (not NYC/CA), and has no graduation-window requirement.",
+      "found": "2026-12-31",
+      "posted": "2026-12-14",
       "category": "tech"
     }
   ],
