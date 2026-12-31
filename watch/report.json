@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T10:20+00:00",
- "feeds_ok": 83,
+ "generated": "2026-12-31T16:43+00:00",
+ "feeds_ok": 85,
  "feeds_total": 88,
  "companies": {
   "Anthropic": {
@@ -19,7 +19,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "open_jobs": 684,
+   "open_jobs": 682,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "databricks"
@@ -89,7 +89,7 @@
   },
   "Robinhood": {
    "status": "ok",
-   "open_jobs": 217,
+   "open_jobs": 216,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "robinhood"
@@ -103,21 +103,21 @@
   },
   "Cloudflare": {
    "status": "ok",
-   "open_jobs": 533,
+   "open_jobs": 531,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "cloudflare"
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 306,
+   "open_jobs": 305,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
   },
   "MongoDB": {
    "status": "ok",
-   "open_jobs": 430,
+   "open_jobs": 431,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "mongodb"
@@ -166,21 +166,21 @@
   },
   "Toast": {
    "status": "ok",
-   "open_jobs": 289,
+   "open_jobs": 288,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "toast"
   },
   "Klaviyo": {
    "status": "ok",
-   "open_jobs": 111,
+   "open_jobs": 112,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "klaviyo"
   },
   "Squarespace": {
    "status": "ok",
-   "open_jobs": 28,
+   "open_jobs": 27,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "squarespace"
@@ -381,7 +381,7 @@
   },
   "DRW": {
    "status": "ok",
-   "open_jobs": 137,
+   "open_jobs": 138,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "drweng"
@@ -455,14 +455,14 @@
    "slug": "capitalone"
   },
   "BlackRock": {
-   "status": "ok",
-   "open_jobs": 45,
-   "matches": 0,
+   "status": "http 429",
    "ats": "workday",
    "slug": "blackrock"
   },
   "Morgan Stanley": {
-   "status": "http 429",
+   "status": "ok",
+   "open_jobs": 54,
+   "matches": 0,
    "ats": "workday",
    "slug": "ms"
   },
@@ -537,12 +537,16 @@
    "slug": "twitch"
   },
   "Warner Bros. Discovery": {
-   "status": "http 429",
+   "status": "ok",
+   "open_jobs": 45,
+   "matches": 0,
    "ats": "workday",
    "slug": "warnerbros"
   },
   "Disney": {
-   "status": "http 429",
+   "status": "ok",
+   "open_jobs": 8,
+   "matches": 0,
    "ats": "workday",
    "slug": "disney"
   },
