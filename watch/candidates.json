@@ -1,7 +1,25 @@
 {
- "generated": "2027-01-01T10:20+00:00",
+ "generated": "2027-01-01T16:54+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
+  {
+   "title": "AI & Automation Engineering Intern - Software Engineering",
+   "location": "Portland, OR",
+   "url": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors",
+   "posted": "2027-01-01",
+   "company": "Adidas",
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "category": "tech",
+   "ats": "simplify",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
   {
    "title": "Data Scientist Intern",
    "location": "Salt Lake City, UT",
@@ -51,24 +69,6 @@
    "last_seen": "2027-01-01"
   },
   {
-   "title": "Data Scientist Intern",
-   "location": "Greenwood Village, CO",
-   "url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444",
-   "posted": "2026-12-31",
-   "company": "Empower",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
-  },
-  {
    "title": "Computer Vision Intern - Computer Vision/AI",
    "location": "Hood River, OR",
    "url": "https://overwatchimaging.bamboohr.com/careers/102/",
@@ -84,39 +84,6 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "title": "AI Native Hardware & Software Codesign Intern",
-   "location": "San Jose, CA / Yorktown Heights, NY",
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488",
-   "posted": "2026-12-31",
-   "company": "IBM",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "title": "Data Scientist Intern",
-   "location": "Sioux Falls, SD",
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89",
-   "posted": "2026-12-30",
-   "company": "CAPITAL Services",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-31",
    "last_seen": "2027-01-01"
   },
   {

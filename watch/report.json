@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:20+00:00",
+ "generated": "2027-01-01T16:54+00:00",
  "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
@@ -68,7 +68,7 @@
   },
   "Pinterest": {
    "status": "ok",
-   "open_jobs": 135,
+   "open_jobs": 136,
    "matches": 3,
    "ats": "greenhouse",
    "slug": "pinterest"
@@ -110,7 +110,7 @@
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 304,
+   "open_jobs": 306,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
@@ -222,7 +222,7 @@
   },
   "Anduril": {
    "status": "ok",
-   "open_jobs": 2637,
+   "open_jobs": 2638,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "andurilindustries"
@@ -508,7 +508,7 @@
   },
   "PlayStation": {
    "status": "ok",
-   "open_jobs": 168,
+   "open_jobs": 169,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "sonyinteractiveentertainmentglobal"
@@ -602,8 +602,8 @@
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 349,
-   "matches": 349,
+   "open_jobs": 348,
+   "matches": 348,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }
