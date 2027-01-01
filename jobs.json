@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2026-12-31",
-    "found": 1,
-    "note": "1 recent role (Chiesi, posted Dec 14) · 0 added to browse · no new reports · no closures in 6 checked · Problem: only 1 eligible role found; today's new candidates (Brooks, MITRE x3, Genmab) were closed, others were analyst-only or had no confirmable Summer 2027 term; Takeda, Guardant and several ADP pages did not load."
+    "date": "2027-01-01",
+    "found": 3,
+    "note": "3 new roles (Empower, IBM, CAPITAL Services; Summer 2027 per Simplify feed, pages didn't render so open status unconfirmed) · 0 added to browse · no new reports · closure check skipped · Problem: only 3 eligible new roles; Workday/ADP/IBM pages returned empty, McKinsey QuantumBlack fetch timed out, and the top-up candidates couldn't be confirmed open; New York Life and Intuit listings found by search were closed."
   },
   "jobs": [
     {
@@ -3506,6 +3506,45 @@
       "found": "2026-12-31",
       "posted": "2026-12-14",
       "category": "tech"
+    },
+    {
+      "id": "empower-data-scientist-intern-2027",
+      "company": "Empower",
+      "title": "Data Scientist Intern",
+      "location": "Greenwood Village, CO",
+      "source": "Workday",
+      "url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444",
+      "fit": "good",
+      "why": "Summer 2027 data scientist internship that lists master's students, so your XGBoost risk model on 14M+ IoT readings and scikit-learn/SQL work carry over to financial-services data. Catch: Colorado onsite, and the page didn't render for me, so confirm it's still open when you apply.",
+      "found": "2027-01-01",
+      "posted": "2026-12-31",
+      "category": "finance"
+    },
+    {
+      "id": "ibm-ai-native-hw-sw-codesign-intern-2027",
+      "company": "IBM",
+      "title": "AI Native Hardware & Software Codesign Intern",
+      "location": "San Jose, CA / Yorktown Heights, NY",
+      "source": "Company site",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488",
+      "fit": "stretch",
+      "why": "Summer 2027, open to master's students, in California or Yorktown Heights NY. It leans toward systems and hardware co-design, which is a gap, but your PyTorch/Hugging Face and LLM pipeline work give you an angle. Page didn't render for me, so confirm it's open.",
+      "found": "2027-01-01",
+      "posted": "2026-12-31",
+      "category": "tech"
+    },
+    {
+      "id": "capital-services-data-scientist-intern-2027",
+      "company": "CAPITAL Services",
+      "title": "Data Scientist Intern",
+      "location": "Sioux Falls, SD",
+      "source": "Simplify",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89",
+      "fit": "stretch",
+      "why": "Summer 2027 data scientist internship, with your modeling and SQL/Python background as the match. Degree requirements aren't listed and the page didn't render for me, so check that master's students are accepted. Sioux Falls onsite.",
+      "found": "2027-01-01",
+      "posted": "2026-12-30",
+      "category": "finance"
     }
   ],
   "browse": [

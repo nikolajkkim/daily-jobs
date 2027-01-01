@@ -1,68 +1,54 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks slip again on Dec. 29 as big tech and chip shares fall",
-      "note": "The S&P 500 fell 0.3% to 7,393.40, the Dow 0.1% to 50,455.94 and the Nasdaq 0.6% to 24,936.33. Alphabet, Micron and Nvidia led the declines, and travel stocks dropped after a US strike in Cuba. I couldn't find a Dec. 30 close; markets are closed Friday.",
-      "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
-      "source": "CP24 (AP)"
-    },
-    {
-      "tag": "AI",
-      "headline": "Google says a hacker stole code for two Gemini 4 models",
-      "note": "The intruder used an employee's credentials on Dec. 24–25 to reach a cloud testing environment. Google says there's no sign of model tampering or access to customer or training data. Alphabet disclosed it Tuesday in a regulatory filing, and model security is a growing field for ML engineers.",
-      "url": "https://cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach",
-      "source": "CBS News"
+      "headline": "Stocks fall for a third straight day on Dec. 30, led by tech",
+      "note": "The S&P 500 fell 0.8% to 7,331.44, the Dow 1% to 49,962.51 and the Nasdaq 0.8% to 24,729.82. Alphabet fell 1.2% and Nvidia 2.5%, and trading was light at year-end. I couldn't find a report on the Dec. 31 close; markets are closed today.",
+      "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383",
+      "source": "AP via ABC News"
     },
     {
       "tag": "Chips",
-      "headline": "US chip export law, which Trump won't sign, takes effect Jan. 1",
-      "note": "The bill passed the House 331–0 and the Senate unanimously. It bars China sales of Blackwell-class chips. One analysis says Nvidia had already left that China business out of its forecast, so the revenue hit may be limited.",
-      "url": "https://www.bostonglobe.com/2026/12/28/nation/us-chip-export-curbs/",
-      "source": "Boston Globe"
+      "headline": "US chip export law takes effect today without Trump's signature",
+      "note": "The Export Controls Modernization Act stops licenses for advanced AI chips to China and other countries of concern; less advanced chips like Nvidia's H200 stay eligible. Penalties rise to about $1.2 million per violation. Reuters reported China is weighing rare-earth export limits in response, which is under consideration, not announced.",
+      "url": "https://cbsnews.com/news/export-controls-modernization-act-ai-chips-china",
+      "source": "CBS News"
+    },
+    {
+      "tag": "NYC",
+      "headline": "New York's RAISE Act on frontier AI models takes effect today",
+      "note": "Developers of very large models must publish safety frameworks and transparency reports, and report critical safety incidents to a new state Department of Financial Services office within 72 hours. The Attorney General enforces it, with fines up to $1 million for a first violation. It's a local sign that AI safety work is becoming a real job category.",
+      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+      "source": "Wiley"
     },
     {
       "tag": "Economy",
-      "headline": "10-year Treasury yield hits 5.06%, near a four-week high",
-      "note": "The yield briefly touched 5.10% on Dec. 29. Brent crude fell 0.9% to $89.37 a barrel, still well above its pre-February level. High yields make growth and tech stocks less attractive.",
-      "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
-      "source": "CP24 (AP)"
+      "headline": "10-year Treasury yield stays above 5%",
+      "note": "A Xinhua report says the yield rose as high as about 5.11% on Dec. 30 before easing to around 5.06%, its ninth straight rise, amid soft demand at recent note auctions. The AP said yields mostly eased by the close. High yields tend to weigh on tech and growth stocks.",
+      "url": "https://www.chinadailyhk.com/article/644964",
+      "source": "China Daily (Xinhua)"
     },
     {
       "tag": "AI",
-      "headline": "Anthropic removes a hidden device-scanning test from Claude Desktop",
-      "note": "A newsletter says the test ran on under 10% of accounts and checked 136 device fields. The company says it deleted the data and removed the code. This is from a roundup citing Anthropic's support page, which I didn't open myself.",
-      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-29",
-      "source": "AI Weekly"
+      "headline": "Google says an attacker copied code from two Gemini 4 models",
+      "note": "Alphabet's Dec. 29 SEC filing says the intruder got into a cloud testing environment on Dec. 24–25 using an employee-credential weakness. Google reports no sign of tampering or access to customer or training data, but hasn't said whether model weights were taken. Model security is a growing area for ML engineers.",
+      "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
+      "source": "BleepingComputer"
     },
     {
-      "tag": "AI",
-      "headline": "Researchers say OpenAI and Anthropic lowered safety bars, per court filings",
-      "note": "Per Reuters as cited by AI Weekly, seven current and former researchers made the claims in declarations. Four states are suing. Expect more regulation of how AI labs test models.",
-      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-29",
-      "source": "AI Weekly (citing Reuters)"
-    },
-    {
-      "tag": "AI",
-      "headline": "DeepSeek says its V4.1-Flash model was trained partly on Huawei chips",
-      "note": "Per Nikkei as cited by AI Weekly, the Dec. 14 model used both Nvidia and Huawei Ascend GPUs. It shows Chinese labs reducing their reliance on Nvidia as US curbs tighten.",
-      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-29",
-      "source": "AI Weekly (citing Nikkei)"
-    },
-    {
-      "tag": "AI",
-      "headline": "OpenAI adds live iPhone previews to Codex Cloud",
-      "note": "Developers can describe a change and watch an iOS preview update next to the chat. AI coding tools keep moving toward full app building, a skill worth practicing.",
-      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-29",
-      "source": "AI Weekly"
+      "tag": "Jobs",
+      "headline": "Tech layoffs in 2026 are the worst since 2023, but software postings are recovering",
+      "note": "Layoffs.fyi counts 165,118 tech layoffs at 407 companies through Dec. 20, with about 65.6% tied to AI by the company or press. Indeed Hiring Lab data shows software postings up roughly 23% from a year ago but still below pre-pandemic levels. One Bloomberg-sourced report says data science listings are down 27%, so for internship hunting, start early and aim wide.",
+      "url": "https://unusualwhales.com/news/software-engineering-and-data-science-job-listings-are-down-24-and-27-from-last-year",
+      "source": "Unusual Whales (citing Bloomberg)"
     }
   ],
   "learn": {
-    "n": 80,
-    "term": "8-K filing",
-    "explain": "A US public company must file an 8-K with the SEC to report major events quickly, usually within four business days. Examples are a security breach, a CEO departure, or a big acquisition. It's different from the 10-K and 10-Q, which are scheduled reports. Alphabet disclosed the theft of Gemini 4 model code this week in this kind of filing, so investors learned about it at the same time.",
-    "try": "Search SEC EDGAR for Alphabet's recent filings and find the 8-K."
+    "n": 81,
+    "term": "Tax-loss harvesting",
+    "explain": "Tax-loss harvesting means selling an investment that has lost value so the loss can cancel out taxable gains from other investments. If you sold one stock for a $1,000 gain and another for a $600 loss, you'd be taxed on only $400. Investors often do it near year-end, because the tax year closes on Dec. 31. The catch is the wash-sale rule, which disallows the loss if you buy the same or a nearly identical investment within 30 days. It only matters in taxable brokerage accounts, not 401(k)s or IRAs.",
+    "try": "Search for the IRS 'wash sale' rule and read the short definition."
   },
   "learned": [
     "Earnings season and EPS",
@@ -144,6 +130,7 @@
     "Late-stage funding rounds (Series A through H)",
     "Capital gains tax (short-term vs. long-term)",
     "The US dollar and interest rates",
-    "8-K filing"
+    "8-K filing",
+    "Tax-loss harvesting"
   ]
 }

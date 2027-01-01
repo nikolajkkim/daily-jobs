@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T16:43+00:00",
+ "generated": "2027-01-01T10:20+00:00",
  "jobs": [
   {
    "id": "w-a00cd87c598b",
@@ -22,6 +22,50 @@
    "category": "tech",
    "posted": "2026-12-31",
    "found": "2026-12-31"
+  },
+  {
+   "id": "w-1a94b6db2cbd",
+   "company": "Great West Casualty Company",
+   "title": "Data Science Intern",
+   "location": "South Sioux City, NE / Sioux City, IA",
+   "url": "https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-31",
+   "found": "2027-01-01"
+  },
+  {
+   "id": "w-d84566acae9e",
+   "company": "Empower",
+   "title": "Data Scientist Intern",
+   "location": "Greenwood Village, CO",
+   "url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-31",
+   "found": "2027-01-01"
+  },
+  {
+   "id": "w-dc2e47fcab7d",
+   "company": "Overwatch Imaging",
+   "title": "Computer Vision Intern - Computer Vision/AI",
+   "location": "Hood River, OR",
+   "url": "https://overwatchimaging.bamboohr.com/careers/102/",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-31",
+   "found": "2027-01-01"
+  },
+  {
+   "id": "w-b1bd612c5869",
+   "company": "IBM",
+   "title": "AI Native Hardware & Software Codesign Intern",
+   "location": "San Jose, CA / Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488",
+   "source": "Simplify list",
+   "category": "tech",
+   "posted": "2026-12-31",
+   "found": "2027-01-01"
   },
   {
    "id": "w-0495b97895a7",
@@ -255,17 +299,6 @@
    "found": "2026-12-29"
   },
   {
-   "id": "w-e8d24719dd02",
-   "company": "Gallo",
-   "title": "Geospatial Data Science Intern",
-   "location": "Modesto, CA",
-   "url": "https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-28",
-   "found": "2026-12-29"
-  },
-  {
    "id": "w-861763b82888",
    "company": "Boston Children's Hospital",
    "title": "Research Data Quality Intern - College COACH Program",
@@ -469,17 +502,6 @@
    "title": "Senior Analyst Intern - Quality Data & Systems",
    "location": "Carrollton, GA",
    "url": "https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-26",
-   "found": "2026-12-26"
-  },
-  {
-   "id": "w-d02953d1b2c4",
-   "company": "New York Power Authority",
-   "title": "Data Management Intern",
-   "location": "White Plains, NY",
-   "url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors",
    "source": "Simplify list",
    "category": "tech",
    "posted": "2026-12-26",
@@ -1245,17 +1267,6 @@
    "found": "2026-12-17"
   },
   {
-   "id": "w-2c9e43b90593",
-   "company": "ASML",
-   "title": "Engineering Intern - Data Science & Computer Vision",
-   "location": "San Diego, CA",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-16",
-   "found": "2026-12-17"
-  },
-  {
    "id": "w-9aaec95ae802",
    "company": "Port Authority NY NJ",
    "title": "Summer Intern - Data Analytics & Business Intelligence",
@@ -1993,17 +2004,6 @@
    "found": "2026-12-17"
   },
   {
-   "id": "w-befc727deeb9",
-   "company": "State of Iowa",
-   "title": "Data Analytics and Visualization Intern",
-   "location": "Des Moines, IA",
-   "url": "https://www.governmentjobs.com/careers/iowa/jobs/5567242-0",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-02",
-   "found": "2026-12-27"
-  },
-  {
    "id": "w-a17ed8ba8f5e",
    "company": "Meta",
    "title": "Research Scientist Intern - Multimodal Agentic Post-Training",
@@ -2367,17 +2367,6 @@
    "found": "2026-11-24"
   },
   {
-   "id": "w-d31fba5dde42",
-   "company": "The Toro Company",
-   "title": "Data Science Intern",
-   "location": "Bloomington, MN",
-   "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-23",
-   "found": "2026-11-28"
-  },
-  {
    "id": "w-4135c841cd1b",
    "company": "Federal Home Loan Bank of Indianapolis",
    "title": "Data Platform Engineer Intern",
@@ -2521,17 +2510,6 @@
    "found": "2026-11-28"
   },
   {
-   "id": "w-41621a76fb9b",
-   "company": "GlobalFoundries",
-   "title": "AI-Enabled Device Modeling Intern",
-   "location": "Malta, NY",
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Device-Modeling-Intern--Summer-2027-_JR-2604437",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-20",
-   "found": "2026-11-28"
-  },
-  {
    "id": "w-75c92ec2200b",
    "company": "Rivian",
    "title": "Software Engineer Intern - AI Platform, Autonomy",
@@ -2653,28 +2631,6 @@
    "found": "2026-11-18"
   },
   {
-   "id": "w-f6bc3577dcbd",
-   "company": "Marvell",
-   "title": "AI Infrastructure Engineer Intern",
-   "location": "Santa Clara, CA",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-17",
-   "found": "2026-11-28"
-  },
-  {
-   "id": "w-a8c4a809501d",
-   "company": "Hewlett Packard Enterprise",
-   "title": "AI Enablement Intern",
-   "location": "Milpitas, CA",
-   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---AI-Enablement-Intern_1217939",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-17",
-   "found": "2026-11-28"
-  },
-  {
    "id": "w-286cabae4304",
    "company": "Boston Scientific",
    "title": "R&D Research Data Science Intern",
@@ -2684,50 +2640,6 @@
    "category": "tech",
    "posted": "2026-11-17",
    "found": "2026-12-08"
-  },
-  {
-   "id": "w-29779161b620",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Intelligent Camera Systems",
-   "location": "Redmond, WA",
-   "url": "https://www.metacareers.com/jobs/971210335715482",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-16",
-   "found": "2026-11-17"
-  },
-  {
-   "id": "w-58e6c3e6cd2f",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Perception - Displays and Graphics",
-   "location": "Sunnyvale, CA",
-   "url": "https://www.metacareers.com/jobs/1500136678656794",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-16",
-   "found": "2026-11-17"
-  },
-  {
-   "id": "w-952baccb4b85",
-   "company": "NeuroSpark",
-   "title": "AI Inference & Training Framework Engineer Intern",
-   "location": "Santa Clara, CA",
-   "url": "https://ats.rippling.com/neurospark/jobs/349c061d-1b7b-4876-acf0-57f53c7263ea",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-16",
-   "found": "2026-11-17"
-  },
-  {
-   "id": "w-9f822874272a",
-   "company": "NeuroSpark",
-   "title": "AI Hardware Optimization Engineer Intern",
-   "location": "Santa Clara, CA",
-   "url": "https://ats.rippling.com/neurospark/jobs/ef320ab6-de30-40f6-bfdf-ebe648838ac3",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-16",
-   "found": "2026-11-17"
   }
  ]
 }
