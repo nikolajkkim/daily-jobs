@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T16:54+00:00",
+ "generated": "2027-01-02T10:20+00:00",
  "jobs": [
   {
    "id": "w-6d61630d6cad",
@@ -1707,17 +1707,6 @@
    "found": "2026-12-09"
   },
   {
-   "id": "w-7c817fbad759",
-   "company": "ASML",
-   "title": "Algorithm/Deep Learning Intern",
-   "location": "San Jose, CA",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-12-09",
-   "found": "2026-12-10"
-  },
-  {
    "id": "w-87a273b507d6",
    "company": "Imerys",
    "title": "Industrial Engineering Intern - Process Data Intelligence",
@@ -2585,39 +2574,6 @@
    "category": "tech",
    "posted": "2026-11-18",
    "found": "2026-11-19"
-  },
-  {
-   "id": "w-d309411335a0",
-   "company": "State Street",
-   "title": "Data Engineering & Product Intern",
-   "location": "Quincy, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-18",
-   "found": "2026-11-28"
-  },
-  {
-   "id": "w-f1537c46244b",
-   "company": "Texas Instruments",
-   "title": "Analog IC Design Engineer Intern - AI/ML",
-   "location": "Dallas, TX",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020319",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-17",
-   "found": "2026-11-18"
-  },
-  {
-   "id": "w-286cabae4304",
-   "company": "Boston Scientific",
-   "title": "R&D Research Data Science Intern",
-   "location": "United States",
-   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813968810",
-   "source": "Simplify list",
-   "category": "tech",
-   "posted": "2026-11-17",
-   "found": "2026-12-08"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T16:54+00:00",
+ "generated": "2027-01-02T10:20+00:00",
  "note": "Postings posted in the last 2 days (or first seen then, when no date is known) and not yet on the site.",
  "candidates": [
   {
@@ -18,7 +18,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Data Scientist Intern",
@@ -33,7 +33,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Data Analytics Intern - Meetinghouse Facilities",
@@ -48,7 +48,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Data Science Intern",
@@ -66,7 +66,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Computer Vision Intern - Computer Vision/AI",
@@ -84,154 +84,7 @@
    "category": "tech",
    "ats": "simplify",
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "title": "AI and Data Innovation Intern",
-   "location": "Seattle, WA",
-   "url": "https://careers.brooksrunning.com/us/en/job/P-100098",
-   "posted": "2026-12-30",
-   "company": "Brooks Running",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "title": "Trustworthy AI Intern",
-   "location": "McLean, VA",
-   "url": "https://careers.mitre.org/us/en/job/R117833",
-   "posted": "2026-12-30",
-   "company": "MITRE",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "title": "Data Science and Engineering Intern",
-   "location": "McLean, VA",
-   "url": "https://careers.mitre.org/us/en/job/R117661",
-   "posted": "2026-12-30",
-   "company": "MITRE",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "title": "AI Engineer Intern",
-   "location": "McLean, VA / Bedford, MA",
-   "url": "https://careers.mitre.org/us/en/job/R117620",
-   "posted": "2026-12-30",
-   "company": "MITRE",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "title": "US Market Data & Technology Intern",
-   "location": "Princeton, NJ",
-   "url": "https://careers.genmab.com/global/en/job/R18523",
-   "posted": "2026-12-30",
-   "company": "Genmab",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "title": "Data Engineer and Analyst Intern - Databricks",
-   "location": "Princeton, NJ",
-   "url": "https://careers.genmab.com/global/en/job/R18979",
-   "posted": "2026-12-30",
-   "company": "Genmab",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "title": "Data Analytics Engineer Intern",
-   "location": "Green Bay, WI",
-   "url": "https://careers.usventure.com/us/en/job/R8572",
-   "posted": "2026-12-30",
-   "company": "U.S. Venture",
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "title": "Applied AI Intern",
-   "location": "Winter Springs, FL",
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8bd854a2-487e-4cb7-8a54-aded80e03e26&jobId=9201885573435_1&requisitionId=9201885573435_1",
-   "posted": "2026-12-30",
-   "company": "ITI Engineering",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "title": "Data Products Intern",
-   "location": "Fort Wayne, IN",
-   "url": "https://careers.sweetwater.com/us/en/job/P-101809",
-   "posted": "2026-12-30",
-   "company": "Sweetwater",
-   "terms": [
-    "N/A"
-   ],
-   "degrees": [],
-   "category": "tech",
-   "ats": "simplify",
-   "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   }
  ]
 }

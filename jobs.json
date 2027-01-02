@@ -1,8 +1,8 @@
 {
   "lastRun": {
-    "date": "2027-01-01",
-    "found": 3,
-    "note": "3 new roles (Empower, IBM, CAPITAL Services; Summer 2027 per Simplify feed, pages didn't render so open status unconfirmed) · 0 added to browse · no new reports · closure check skipped · Problem: only 3 eligible new roles; Workday/ADP/IBM pages returned empty, McKinsey QuantumBlack fetch timed out, and the top-up candidates couldn't be confirmed open; New York Life and Intuit listings found by search were closed."
+    "date": "2027-01-02",
+    "found": 2,
+    "note": "2 new roles (MIT Lincoln Lab, Evolv; both pages loaded as open) · 0 added to browse · no new reports · closure check skipped · Problem: only 2 eligible roles; Workday/ADP/IBM pages returned empty, and Brooks, MITRE and Church roles were closed or had no summer term; discovery searches found nothing new and open."
   },
   "jobs": [
     {
@@ -3545,6 +3545,32 @@
       "found": "2027-01-01",
       "posted": "2026-12-30",
       "category": "finance"
+    },
+    {
+      "id": "mit-ll-embedded-ai-systems-summer-research-intern-2027",
+      "company": "MIT Lincoln Laboratory",
+      "title": "Summer Research Program Intern 2027 – Embedded and AI Systems (Group 10-02)",
+      "location": "Lexington, MA",
+      "source": "Company site",
+      "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Embedded-and-AI-Systems-(Group-10-02)-MA-02420/1452673700/?ats=successfactors",
+      "fit": "good",
+      "why": "Summer 2027 research internship (May–early Aug) where PyTorch, deep learning and LLM familiarity are listed as pluses, which matches your retrieval pipeline and PyFlyt/PPO work. Catch: it requires U.S. citizenship and a Secret clearance, and the posting asks for C++/Java/Python or HDL project experience.",
+      "found": "2027-01-02",
+      "posted": "2026-12-26",
+      "category": "tech"
+    },
+    {
+      "id": "evolv-applied-scientist-intern-cv-sensor-fusion-2027",
+      "company": "Evolv Technology",
+      "title": "Applied Scientist Intern, CV & Sensor Fusion (Summer 27)",
+      "location": "Waltham, MA",
+      "source": "Workable",
+      "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/",
+      "fit": "stretch",
+      "why": "Summer 2027 applied science internship; your simulated-LiDAR quadcopter navigation project is the closest tie to sensor fusion. You have no computer vision project, and the page didn't show degree level or requirements, so check eligibility before applying.",
+      "found": "2027-01-02",
+      "posted": "2026-12-24",
+      "category": "tech"
     }
   ],
   "browse": [

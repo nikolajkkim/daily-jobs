@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-01T16:54+00:00",
+ "generated": "2027-01-02T10:20+00:00",
  "feeds_ok": 82,
  "feeds_total": 88,
  "companies": {
   "Anthropic": {
    "status": "ok",
-   "open_jobs": 736,
+   "open_jobs": 737,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "anthropic"
@@ -26,7 +26,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "open_jobs": 717,
+   "open_jobs": 716,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "stripe"
@@ -68,7 +68,7 @@
   },
   "Pinterest": {
    "status": "ok",
-   "open_jobs": 136,
+   "open_jobs": 135,
    "matches": 3,
    "ats": "greenhouse",
    "slug": "pinterest"
@@ -82,14 +82,14 @@
   },
   "Coinbase": {
    "status": "ok",
-   "open_jobs": 211,
+   "open_jobs": 210,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "coinbase"
   },
   "Robinhood": {
    "status": "ok",
-   "open_jobs": 199,
+   "open_jobs": 201,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "robinhood"
@@ -110,7 +110,7 @@
   },
   "Samsara": {
    "status": "ok",
-   "open_jobs": 306,
+   "open_jobs": 311,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "samsara"
@@ -166,7 +166,7 @@
   },
   "Toast": {
    "status": "ok",
-   "open_jobs": 283,
+   "open_jobs": 282,
    "matches": 0,
    "ats": "greenhouse",
    "slug": "toast"
@@ -222,7 +222,7 @@
   },
   "Anduril": {
    "status": "ok",
-   "open_jobs": 2638,
+   "open_jobs": 2639,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "andurilindustries"
@@ -480,7 +480,7 @@
   },
   "Roblox": {
    "status": "ok",
-   "open_jobs": 251,
+   "open_jobs": 247,
    "matches": 1,
    "ats": "greenhouse",
    "slug": "roblox"
@@ -602,8 +602,8 @@
   },
   "Simplify internship list": {
    "status": "ok",
-   "open_jobs": 348,
-   "matches": 348,
+   "open_jobs": 343,
+   "matches": 343,
    "ats": "simplify",
    "slug": "SimplifyJobs/Summer2027-Internships"
   }

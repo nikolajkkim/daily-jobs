@@ -1,54 +1,68 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
     {
       "tag": "Markets",
-      "headline": "Stocks fall for a third straight day on Dec. 30, led by tech",
-      "note": "The S&P 500 fell 0.8% to 7,331.44, the Dow 1% to 49,962.51 and the Nasdaq 0.8% to 24,729.82. Alphabet fell 1.2% and Nvidia 2.5%, and trading was light at year-end. I couldn't find a report on the Dec. 31 close; markets are closed today.",
-      "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383",
-      "source": "AP via ABC News"
-    },
-    {
-      "tag": "Chips",
-      "headline": "US chip export law takes effect today without Trump's signature",
-      "note": "The Export Controls Modernization Act stops licenses for advanced AI chips to China and other countries of concern; less advanced chips like Nvidia's H200 stay eligible. Penalties rise to about $1.2 million per violation. Reuters reported China is weighing rare-earth export limits in response, which is under consideration, not announced.",
-      "url": "https://cbsnews.com/news/export-controls-modernization-act-ai-chips-china",
-      "source": "CBS News"
-    },
-    {
-      "tag": "NYC",
-      "headline": "New York's RAISE Act on frontier AI models takes effect today",
-      "note": "Developers of very large models must publish safety frameworks and transparency reports, and report critical safety incidents to a new state Department of Financial Services office within 72 hours. The Attorney General enforces it, with fines up to $1 million for a first violation. It's a local sign that AI safety work is becoming a real job category.",
-      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
-      "source": "Wiley"
+      "headline": "Stocks end 2026 with a fourth straight daily loss; S&P 500 up 6.1% for the year",
+      "note": "On Dec. 31 the S&P 500 fell 0.90%, the Nasdaq 0.96% and the Dow 0.88%. The S&P's 6.1% gain was its weakest year since 2022. Oil jumped 5.9% to $80.87 a barrel, the 10-year yield rose to 5.21%, and doubts about AI borrowing weighed on tech. Markets are closed today for New Year's Day.",
+      "url": "https://stockanalysis.com/news/sp-500-ends-2026-weakest-year-since-2022/",
+      "source": "StockAnalysis"
     },
     {
       "tag": "Economy",
-      "headline": "10-year Treasury yield stays above 5%",
-      "note": "A Xinhua report says the yield rose as high as about 5.11% on Dec. 30 before easing to around 5.06%, its ninth straight rise, amid soft demand at recent note auctions. The AP said yields mostly eased by the close. High yields tend to weigh on tech and growth stocks.",
-      "url": "https://www.chinadailyhk.com/article/644964",
-      "source": "China Daily (Xinhua)"
+      "headline": "Fed minutes: most officials expect more rate hikes in 2027",
+      "note": "The Fed raised rates a quarter point to 4%–4.25% on Dec. 9 in a 12-0 vote. Minutes released Dec. 30 show almost all participants saw further hikes as likely appropriate, with inflation risks tilted up. Higher rates raise borrowing costs and tend to pressure tech valuations, which affects hiring too.",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "source": "Federal Reserve"
+    },
+    {
+      "tag": "Chips",
+      "headline": "Nvidia fell 27.7% in 2026 as investors questioned AI financing",
+      "note": "Nvidia was one of the year's big decliners, even as the chip index (SOX) rose 31.9%. Axios reported on Nvidia's financing support for AI data-center firms, which investors are scrutinizing. It shows how much the AI boom now depends on debt.",
+      "url": "https://www.axios.com/2026/12/12/nvidia-financing-nscale-ai",
+      "source": "Axios"
+    },
+    {
+      "tag": "AI",
+      "headline": "New state AI safety laws start today, including New York's RAISE Act",
+      "note": "Law-firm trackers say New York's RAISE Act requires frontier developers with over $500 million in revenue to report critical safety incidents within 72 hours. Illinois has a similar law, and Colorado and California have chatbot and workplace-AI rules starting around now. AI governance and safety are becoming real job areas.",
+      "url": "https://fourweekmba.com/ai-3-states-ai-rules-start-jan-1-covering-1-in-5-americans/",
+      "source": "FourWeekMBA"
+    },
+    {
+      "tag": "NYC",
+      "headline": "New Year's Day brings a $20 minimum wage for NYC and new city rules",
+      "note": "A PIX11 roundup lists a $20 hourly minimum wage for NYC, Long Island and Westchester from Jan. 1, plus the city's SHIELD debt-collection rule. A rule protecting delivery workers from unjustified deactivation starts Jan. 17. It's useful for anyone budgeting or working part-time in the city.",
+      "url": "https://pix11.com/news/local-news/new-laws-going-into-effect-in-ny-in-2027-panic-buttons-insurance/amp/",
+      "source": "PIX11"
+    },
+    {
+      "tag": "Economy",
+      "headline": "10-year Treasury yield hits 5.21%, highest since mid-October",
+      "note": "The yield rose from 5.06% on Dec. 31, and futures implied about an 87% chance of another Fed hike on Jan. 27. Higher yields make safe bonds more attractive compared with stocks, especially growth stocks.",
+      "url": "https://stockanalysis.com/news/sp-500-ends-2026-weakest-year-since-2022/",
+      "source": "StockAnalysis"
     },
     {
       "tag": "AI",
       "headline": "Google says an attacker copied code from two Gemini 4 models",
-      "note": "Alphabet's Dec. 29 SEC filing says the intruder got into a cloud testing environment on Dec. 24–25 using an employee-credential weakness. Google reports no sign of tampering or access to customer or training data, but hasn't said whether model weights were taken. Model security is a growing area for ML engineers.",
+      "note": "Alphabet's Dec. 29 SEC filing says the intruder accessed a cloud testing environment on Dec. 24–25. Google reports no sign of tampering or access to customer or training data. Model security is a growing area for ML engineers.",
       "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
       "source": "BleepingComputer"
     },
     {
       "tag": "Jobs",
-      "headline": "Tech layoffs in 2026 are the worst since 2023, but software postings are recovering",
-      "note": "Layoffs.fyi counts 165,118 tech layoffs at 407 companies through Dec. 20, with about 65.6% tied to AI by the company or press. Indeed Hiring Lab data shows software postings up roughly 23% from a year ago but still below pre-pandemic levels. One Bloomberg-sourced report says data science listings are down 27%, so for internship hunting, start early and aim wide.",
+      "headline": "Data science postings are down about 27% from a year ago, Bloomberg reports",
+      "note": "The same report put software engineering listings down 24%. Other data show tech postings well below their peak while data and analytics roles have held up better. For internship hunting, start early and apply widely.",
       "url": "https://unusualwhales.com/news/software-engineering-and-data-science-job-listings-are-down-24-and-27-from-last-year",
       "source": "Unusual Whales (citing Bloomberg)"
     }
   ],
   "learn": {
-    "n": 81,
-    "term": "Tax-loss harvesting",
-    "explain": "Tax-loss harvesting means selling an investment that has lost value so the loss can cancel out taxable gains from other investments. If you sold one stock for a $1,000 gain and another for a $600 loss, you'd be taxed on only $400. Investors often do it near year-end, because the tax year closes on Dec. 31. The catch is the wash-sale rule, which disallows the loss if you buy the same or a nearly identical investment within 30 days. It only matters in taxable brokerage accounts, not 401(k)s or IRAs.",
-    "try": "Search for the IRS 'wash sale' rule and read the short definition."
+    "n": 82,
+    "term": "Credit default swap (CDS)",
+    "explain": "A credit default swap is insurance against a borrower failing to repay its debt. The buyer pays a yearly fee, and the seller pays out if the borrower defaults. The fee is quoted in basis points (100 basis points = 1%), so 1,314 basis points means about 13% of the insured amount per year. Traders read high CDS prices as a sign the market fears trouble. Recent coverage of AI financing cited record-high prices for insuring AI-linked debt.",
+    "try": "Search for 'credit default swap spread' and see how it's used as a fear gauge."
   },
   "learned": [
     "Earnings season and EPS",
@@ -131,6 +145,7 @@
     "Capital gains tax (short-term vs. long-term)",
     "The US dollar and interest rates",
     "8-K filing",
-    "Tax-loss harvesting"
+    "Tax-loss harvesting",
+    "Credit default swap (CDS)"
   ]
 }
